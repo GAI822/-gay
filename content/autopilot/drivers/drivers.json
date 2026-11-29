@@ -174,5 +174,39 @@
   ],
   "src": "https://mixkit.co/free-stock-video/boy-dancing-a-lively-choreography-in-the-street-51320/",
   "media_id": "2f08cbfb-a25f-4689-b231-2ef0ec4b283e"
+ },
+ {
+  "id": "50759",
+  "move": "stretch",
+  "ja": "両腕を大きく広げて伸び→腕のストレッチ（全身）",
+  "trim": [
+   0.0,
+   5.0
+  ],
+  "src": "https://mixkit.co/free-stock-video/a-young-man-stretches-his-arms-on-the-balcony-50759/",
+  "media_id": "d99346c6-8103-40ea-9e72-970a56e87499",
+  "note": "腕が横に広いので上下を無地で埋めた縦長"
+ },
+ {
+  "id": "725",
+  "move": "jump_rope",
+  "ja": "なわとび（全身）",
+  "trim": [
+   2.0,
+   7.0
+  ],
+  "src": "https://mixkit.co/free-stock-video/man-jumping-rope-725/",
+  "media_id": "17da283e-3471-44e4-82af-d291d970b3b3"
+ },
+ {
+  "id": "14831",
+  "move": "jump_rope2",
+  "ja": "なわとび（全身、シャツあり。725は動き移しで弾かれた）",
+  "trim": [
+   1.0,
+   6.0
+  ],
+  "src": "https://mixkit.co/free-stock-video/athlete-jumping-the-rope-14831/",
+  "media_id": "4e84496b-7eeb-4c53-802f-3444573b084e"
  }
 ]

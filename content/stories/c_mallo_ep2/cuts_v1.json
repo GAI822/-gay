@@ -1,0 +1,149 @@
+{
+ "out": "ハイ先輩とマロ_02_マロの初めての朝.mp4",
+ "teaser": {
+  "cut": 5,
+  "at": 0.8
+ },
+ "cuts": [
+  {
+   "src": "clips/e01_wake.mp4",
+   "ss": 0,
+   "t": 5.0,
+   "crop": [
+    0.46,
+    0.16,
+    0.52
+   ],
+   "note": "朝、ソファで大あくびのハイ。目を開けるとマロがすぐ横で見ている（Kling）"
+  },
+  {
+   "src": "clips/e02_hai_stretch.mp4",
+   "ss": 0.3,
+   "t": 4.0,
+   "note": "ハイの朝の伸び（50759）"
+  },
+  {
+   "src": "clips/e03_mallo_stretch.mp4",
+   "ss": 0.3,
+   "t": 4.0,
+   "note": "マロも同じ伸び（50759）"
+  },
+  {
+   "src": "../c_mallo/clips/s07_kuro_start_gstd.mp4",
+   "ss": 0.3,
+   "t": 4.5,
+   "note": "審判クロ「始め」（第1話のカットを使い回し）"
+  },
+  {
+   "src": "clips/e05_hai_rope.mp4",
+   "ss": 1.0,
+   "t": 4.0,
+   "note": "ハイのなわとび（Kling。動き移しは2回弾かれた）"
+  },
+  {
+   "src": "clips/e06_mallo_rope.mp4",
+   "ss": 0,
+   "t": 5.2,
+   "speed": 1.6,
+   "note": "マロのなわとび、1.6倍速（725）"
+  },
+  {
+   "src": "clips/e07_hai_headhold.mp4",
+   "ss": 0.5,
+   "t": 3.5,
+   "note": "ハイ、頭を抱える（4508）"
+  },
+  {
+   "src": "../c_mallo/clips/s11_kuro_judge_gstd.mp4",
+   "ss": 0,
+   "t": 5.04,
+   "note": "審判クロがマロを指さす（第1話のカットを使い回し）"
+  },
+  {
+   "src": "clips/e08_chart.mp4",
+   "ss": 0,
+   "t": 3.0,
+   "note": "壁の対戦成績: オレンジの肉球が2つ目（画像＋ズーム）"
+  },
+  {
+   "src": "clips/e09_ending.mp4",
+   "ss": 0,
+   "t": 6.0,
+   "note": "締め: 二匹が寄り添う（Kling）"
+  }
+ ],
+ "sfx": [
+  "3.6:pop",
+  "14.0:beep",
+  "18.0:steps",
+  "19.8:steps",
+  "21.7:steps",
+  "22.6:steps",
+  "23.5:steps",
+  "25.0:thud",
+  "29.6:pop",
+  "34.0:pop",
+  "34.4:land",
+  "36.8:steps",
+  "40.0:welcome"
+ ],
+ "music_segments": [
+  {
+   "file": "music.mp3",
+   "src": 2.5,
+   "at": 0,
+   "len": 13.0,
+   "vol": 0.6,
+   "fout": 0.4,
+   "note": "朝（のんびり）"
+  },
+  {
+   "file": "music_tense.mp3",
+   "src": 4.2,
+   "at": 13.0,
+   "len": 4.5,
+   "vol": 0.6,
+   "fin": 0.2,
+   "fout": 0.08,
+   "note": "審判の「始め」"
+  },
+  {
+   "file": "music.mp3",
+   "src": 29.97,
+   "at": 17.5,
+   "len": 4.0,
+   "vol": 0.6,
+   "fout": 0.1,
+   "note": "ハイのなわとび: ビート"
+  },
+  {
+   "file": "music_cute.mp3",
+   "src": 0.07,
+   "at": 21.5,
+   "len": 6.75,
+   "vol": 0.6,
+   "fout": 0.3,
+   "note": "マロのなわとび→ハイが頭を抱える: ポップ"
+  },
+  {
+   "file": "music.mp3",
+   "src": 39.57,
+   "at": 28.25,
+   "len": 3.7,
+   "vol": 0.6,
+   "fin": 0.1,
+   "fout": 1.0,
+   "note": "判定: ファンファーレ"
+  },
+  {
+   "file": "music_welcome.mp3",
+   "src": 0,
+   "at": 31.8,
+   "len": 9.4,
+   "vol": 0.75,
+   "fout": 1.0,
+   "note": "成績表→寄り添う: 歓迎曲",
+   "fin": 0.4
+  }
+ ]
+}

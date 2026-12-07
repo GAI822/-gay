@@ -1,32 +1,44 @@
 {
  "out": "ハイ先輩とマロ_02_マロの初めての朝.mp4",
  "teaser": {
-  "cut": 5,
+  "cut": 7,
   "at": 0.8
  },
  "cuts": [
   {
-   "src": "clips/e01_wake.mp4",
+   "src": "clips/e01b_mallo_wake.mp4",
    "ss": 0,
    "t": 5.0,
    "crop": [
-    0.46,
-    0.16,
+    0.42,
+    0.2,
     0.52
    ],
-   "note": "朝、ソファで大あくびのハイ。目を開けるとマロがすぐ横で見ている（Kling）"
+   "note": "朝日の中、ソファでマロが目を覚ます（Kling）"
   },
   {
-   "src": "clips/e02_hai_stretch.mp4",
-   "ss": 0.3,
+   "src": "clips/e05_hai_rope.mp4",
+   "ss": 1.0,
    "t": 4.0,
-   "note": "ハイの朝の伸び（50759）"
+   "note": "起きるとハイがなわとびをしている（Kling）"
   },
   {
-   "src": "clips/e03_mallo_stretch.mp4",
-   "ss": 0.3,
-   "t": 4.0,
-   "note": "マロも同じ伸び（50759）"
+   "src": "clips/e06_mallo_rope.mp4",
+   "ss": 0,
+   "t": 3.6,
+   "note": "それを見たマロが真似してなわとび（普通の速さ、725）"
+  },
+  {
+   "src": "clips/e10_hai_challenge.mp4",
+   "ss": 1.0,
+   "t": 3.0,
+   "note": "ハイがマロを指さして対決を仕掛ける（49581）"
+  },
+  {
+   "src": "clips/e11_mallo_accept.mp4",
+   "ss": 1.0,
+   "t": 3.5,
+   "note": "マロが力こぶで受けて立つ（33616）"
   },
   {
    "src": "../c_mallo/clips/s07_kuro_start_gstd.mp4",
@@ -36,16 +48,16 @@
   },
   {
    "src": "clips/e05_hai_rope.mp4",
-   "ss": 1.0,
-   "t": 4.0,
-   "note": "ハイのなわとび（Kling。動き移しは2回弾かれた）"
+   "ss": 1.5,
+   "t": 3.0,
+   "note": "対決: ハイのなわとび"
   },
   {
    "src": "clips/e06_mallo_rope.mp4",
    "ss": 0,
    "t": 5.2,
    "speed": 1.6,
-   "note": "マロのなわとび、1.6倍速（725）"
+   "note": "対決: マロの高速なわとび（1.6倍速）"
   },
   {
    "src": "clips/e07_hai_headhold.mp4",
@@ -63,7 +75,7 @@
    "src": "clips/e08_chart.mp4",
    "ss": 0,
    "t": 3.0,
-   "note": "壁の対戦成績: オレンジの肉球が2つ目（画像＋ズーム）"
+   "note": "壁の対戦成績: オレンジの肉球が2つ目"
   },
   {
    "src": "clips/e09_ending.mp4",
@@ -73,45 +85,53 @@
   }
  ],
  "sfx": [
-  "3.6:pop",
-  "14.0:beep",
-  "18.0:steps",
-  "19.8:steps",
-  "21.7:steps",
-  "22.6:steps",
-  "23.5:steps",
-  "25.0:thud",
-  "29.6:pop",
-  "34.0:pop",
-  "34.4:land",
-  "36.8:steps",
-  "40.0:welcome"
+  "3.0:pop",
+  "5.6:steps",
+  "7.0:steps",
+  "9.6:steps",
+  "11.0:steps",
+  "13.3:pop",
+  "16.7:pop",
+  "20.1:beep",
+  "23.9:steps",
+  "25.3:steps",
+  "26.8:steps",
+  "27.6:steps",
+  "28.4:steps",
+  "29.2:steps",
+  "30.5:thud",
+  "34.7:pop",
+  "39.1:pop",
+  "39.5:land",
+  "42.0:steps",
+  "45.0:welcome"
  ],
  "music_segments": [
   {
-   "file": "music.mp3",
-   "src": 2.5,
+   "file": "music_morning.mp3",
+   "src": 0,
    "at": 0,
-   "len": 13.0,
-   "vol": 0.6,
-   "fout": 0.4,
-   "note": "朝（のんびり）"
+   "len": 12.6,
+   "vol": 0.65,
+   "fin": 0.3,
+   "fout": 1.0,
+   "note": "朝の目覚め: 暖かい曲（新規）"
   },
   {
    "file": "music_tense.mp3",
-   "src": 4.2,
-   "at": 13.0,
-   "len": 4.5,
+   "src": 0,
+   "at": 12.6,
+   "len": 11.0,
    "vol": 0.6,
-   "fin": 0.2,
-   "fout": 0.08,
-   "note": "審判の「始め」"
+   "fin": 0.3,
+   "fout": 0.4,
+   "note": "対決を仕掛ける→受けて立つ→始め: 緊迫感"
   },
   {
    "file": "music.mp3",
    "src": 29.97,
-   "at": 17.5,
-   "len": 4.0,
+   "at": 23.6,
+   "len": 3.0,
    "vol": 0.6,
    "fout": 0.1,
    "note": "ハイのなわとび: ビート"
@@ -119,16 +139,16 @@
   {
    "file": "music_cute.mp3",
    "src": 0.07,
-   "at": 21.5,
+   "at": 26.6,
    "len": 6.75,
    "vol": 0.6,
    "fout": 0.3,
-   "note": "マロのなわとび→ハイが頭を抱える: ポップ"
+   "note": "マロの高速なわとび→ハイが頭を抱える: ポップ"
   },
   {
    "file": "music.mp3",
    "src": 39.57,
-   "at": 28.25,
+   "at": 33.35,
    "len": 3.7,
    "vol": 0.6,
    "fin": 0.1,
@@ -138,12 +158,12 @@
   {
    "file": "music_welcome.mp3",
    "src": 0,
-   "at": 31.8,
+   "at": 36.2,
    "len": 9.4,
    "vol": 0.75,
+   "fin": 0.4,
    "fout": 1.0,
-   "note": "成績表→寄り添う: 歓迎曲",
-   "fin": 0.4
+   "note": "成績表→寄り添う: 歓迎曲"
   }
  ]
 }

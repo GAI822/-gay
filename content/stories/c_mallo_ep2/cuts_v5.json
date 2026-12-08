@@ -1,0 +1,181 @@
+{
+ "out": "ハイ先輩とマロ_02_マロの初めての朝.mp4",
+ "teaser": {
+  "cut": 7,
+  "at": 0.8
+ },
+ "cuts": [
+  {
+   "src": "clips/e01b_mallo_wake.mp4",
+   "ss": 0,
+   "t": 5.0,
+   "crop": [
+    0.42,
+    0.2,
+    0.52
+   ],
+   "note": "朝日の中、ソファでマロが目を覚ます（Kling）"
+  },
+  {
+   "src": "clips/e05_hai_rope.mp4",
+   "ss": 1.0,
+   "t": 4.0,
+   "note": "起きるとハイがなわとびをしている（Kling）"
+  },
+  {
+   "src": "clips/e13_mallo_copy.mp4",
+   "ss": 1.5,
+   "t": 3.5,
+   "note": "それを見たマロが、ハイと同じ跳び方で真似（Kling）"
+  },
+  {
+   "src": "clips/e10_hai_challenge.mp4",
+   "ss": 1.0,
+   "t": 3.0,
+   "note": "ハイがマロを指さして対決を仕掛ける（49581）"
+  },
+  {
+   "src": "clips/e11_mallo_accept.mp4",
+   "ss": 1.0,
+   "t": 3.5,
+   "note": "マロが力こぶで受けて立つ（33616）"
+  },
+  {
+   "src": "../c_mallo/clips/s07_kuro_start_gstd.mp4",
+   "ss": 0.3,
+   "t": 4.5,
+   "note": "審判クロ「始め」（第1話のカットを使い回し）"
+  },
+  {
+   "src": "clips/e17_hai_double_sd.mp4",
+   "ss": 0.7,
+   "t": 4.3,
+   "speed": 1.25,
+   "note": "対決: ハイの二重跳び（Seedance 2.5。縄がはっきり見える版を1.25倍速。風切り音を1回の跳びに2回入れる）"
+  },
+  {
+   "src": "clips/e06_mallo_rope.mp4",
+   "ss": 0,
+   "t": 5.2,
+   "note": "対決: マロの高速なわとび（1.6倍速）",
+   "speed": 1.6
+  },
+  {
+   "src": "../c_mallo/clips/s11_kuro_judge_gstd.mp4",
+   "ss": 0,
+   "t": 5.04,
+   "note": "審判クロがマロを指さす（第1話のカットを使い回し）"
+  },
+  {
+   "src": "clips/e18_win_kneel2.mp4",
+   "ss": 0.3,
+   "t": 4.7,
+   "note": "勝利: マロは飛び跳ねて喜び（毛色を固定して作り直し）、ハイは膝をついて悔しがる（Kling、最後の絵を指定）"
+  },
+  {
+   "src": "clips/e08_chart.mp4",
+   "ss": 0,
+   "t": 3.0,
+   "hold": 1.0,
+   "note": "壁の対戦成績: オレンジの肉球が2つ目（ここで終わり）"
+  }
+ ],
+ "sfx": [
+  "3.0:pop",
+  "5.6:steps",
+  "7.0:steps",
+  "9.6:steps",
+  "11.0:steps",
+  "12.9:pop",
+  "16.2:pop",
+  "19.6:beep",
+  "23.54:toss",
+  "23.68:toss",
+  "23.91:toss",
+  "24.05:toss",
+  "24.28:toss",
+  "24.42:toss",
+  "24.6:toss",
+  "24.74:toss",
+  "24.97:toss",
+  "25.11:toss",
+  "25.34:toss",
+  "25.48:toss",
+  "25.71:toss",
+  "25.85:toss",
+  "26.08:toss",
+  "26.22:toss",
+  "26.44:toss",
+  "26.58:toss",
+  "27.1:steps",
+  "27.8:steps",
+  "28.5:steps",
+  "29.2:steps",
+  "29.9:steps",
+  "31.44:pop",
+  "35.6:cheer",
+  "37.4:thud",
+  "40.4:pop",
+  "40.8:land"
+ ],
+ "music_segments": [
+  {
+   "file": "music_morning.mp3",
+   "src": 0,
+   "at": 0,
+   "len": 12.5,
+   "vol": 0.65,
+   "fin": 0.3,
+   "fout": 1.0,
+   "note": "朝の目覚め: 暖かい曲"
+  },
+  {
+   "file": "music_tense.mp3",
+   "src": 0,
+   "at": 12.5,
+   "len": 11.0,
+   "vol": 0.6,
+   "fin": 0.3,
+   "fout": 0.4,
+   "note": "対決を仕掛ける→受けて立つ→始め"
+  },
+  {
+   "file": "music.mp3",
+   "src": 29.97,
+   "at": 23.5,
+   "len": 3.44,
+   "vol": 0.6,
+   "fout": 0.1,
+   "note": "ハイの二重跳び: ビート"
+  },
+  {
+   "file": "music_cute.mp3",
+   "src": 0.07,
+   "at": 26.94,
+   "len": 4.5,
+   "vol": 0.6,
+   "fout": 0.3,
+   "note": "マロの高速なわとび: ポップ"
+  },
+  {
+   "file": "music_victory.mp3",
+   "src": 0,
+   "at": 31.44,
+   "len": 8.6,
+   "vol": 0.7,
+   "fin": 0.05,
+   "fout": 0.6,
+   "note": "判定→勝利と膝をつくハイ: 勝利のファンファーレ"
+  },
+  {
+   "file": "music_welcome.mp3",
+   "src": 0,
+   "at": 39.5,
+   "len": 4.4,
+   "vol": 0.75,
+   "fin": 0.4,
+   "fout": 1.0,
+   "note": "成績表: 歓迎曲で締め"
+  }
+ ]
+}

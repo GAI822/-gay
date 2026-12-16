@@ -1,0 +1,1001 @@
+name,rank,year,company.founded,company.name,company.relationship,company.sector,company.type,demographics.age,demographics.gender,location.citizenship,location.country code,location.gdp,location.region,wealth.type,wealth.worth in billions,wealth.how.category,wealth.how.from emerging,wealth.how.industry,wealth.how.inherited,wealth.how.was founder,wealth.how.was political
+Bill Gates,1,2014,1975,Microsoft,founder, Software,new,58,male,United States,USA,0.0,North America,founder non-finance,76.0,New Sectors,True,Technology-Computer,not inherited,True,False
+Carlos Slim Helu,2,2014,1990,Telmex,founder, Communications,privatization,74,male,Mexico,MEX,0.0,Latin America,privatized and resources,72.0,Non-Traded Sectors,False,Media,not inherited,True,False
+Amancio Ortega,3,2014,1975,Zara,founder,Fashion,new,77,male,Spain,ESP,0.0,Europe,founder non-finance,64.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Warren Buffett,4,2014,1839,Berkshire Hathaway,founder, Finance,aquired,83,male,United States,USA,0.0,North America,founder non-finance,58.2,Traded Sectors,True,Consumer,not inherited,True,False
+Larry Ellison,5,2014,1977,Oracle,founder, software, new,69,male,United States,USA,0.0,North America,founder non-finance,48.0,New Sectors,True,Technology-Computer,not inherited,True,False
+Charles Koch,6,2014,1940,Koch industries,relation,  Oil refining,new,78,male,United States,USA,0.0,North America,inherited,40.0,Financial,True,Diversified financial,father,False,False
+David Koch,6,2014,1940,Koch industries,relation, Oil refining,new,73,male,United States,USA,0.0,North America,inherited,40.0,Financial,True,Diversified financial,father,False,False
+Sheldon Adelson,8,2014,1952,Las Vegas Sands,founder, casinos, acquired,80,male,United States,USA,0.0,North America,self-made finance,38.0,Financial,True,Real Estate,not inherited,True,False
+Christy Walton,9,2014,1962,Walmart,relation, retail, new,59,female,United States,USA,0.0,North America,inherited,36.7,Non-Traded Sectors,True,"Retail, Restaurant",spouse/widow,False,False
+Jim Walton,10,2014,1962,Walmart,relation,retail, new,66,male,United States,USA,0.0,North America,inherited,34.7,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Liliane Bettencourt,11,2014,1909,L'Oreal,relation,cosmetics,new,91,female,France,FRA,0.0,Europe,inherited,34.5,Traded Sectors,True,Consumer,father,False,False
+Stefan Persson,12,2014,1947, H&M,relation, fashion, new,66,male,Sweden,SWE,0.0,Europe,inherited,34.4,Traded Sectors,True,Consumer,father,False,False
+Alice Walton,13,2014,1962,Walmart,relation,retail, new,64,female,United States,USA,0.0,North America,inherited,34.3,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+S. Robson Walton,14,2014,1962,Walmart,relation,retail, new,70,male,United States,USA,0.0,North America,inherited,34.2,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Bernard Arnault,15,2014,1987,LVMH,founder,luxury goods,acquired,64,male,France,FRA,0.0,Europe,founder non-finance,33.5,Traded Sectors,True,Consumer,not inherited,True,False
+Michael Bloomberg,16,2014,1981,Bloomberg,founder, finance, new,72,male,United States,USA,0.0,North America,founder non-finance,33.0,Non-Traded Sectors,True,Media,not inherited,True,False
+Larry Page,17,2014,1998,Google,founder, technology, new,40,male,United States,USA,0.0,North America,founder non-finance,32.3,New Sectors,True,Technology-Computer,not inherited,True,False
+Jeff Bezos,18,2014,1995,Amazon,founder, technology, new,50,male,United States,USA,0.0,North America,founder non-finance,32.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Sergey Brin,19,2014,1998,Google,founder, technology, new,40,male,United States,USA,0.0,North America,founder non-finance,31.8,New Sectors,True,Technology-Computer,not inherited,True,False
+Li Ka-shing,20,2014,1950,Cheung Kong,founder,real estate,new,85,male,Hong Kong,HKG,0.0,East Asia,self-made finance,31.0,Financial,False,Diversified financial,not inherited,True,False
+Mark Zuckerberg,21,2014,2004, Facebook,founder, technology, new,29,male,United States,USA,0.0,North America,founder non-finance,28.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Michele Ferrero,22,2014,1946,Ferrero spa,relation,chocolates,new,88,male,Italy,ITA,0.0,Europe,executive,26.5,Traded Sectors,True,Consumer,not inherited,False,False
+Aliko Dangote,23,2014,1981,Dangote Group,founder and CEO,"commodities (sugar, cement flour)",new,56,male,Nigeria,NGA,0.0,Sub-Saharan Africa,founder non-finance,25.0,Non-Traded Sectors,False,Constrution,not inherited,True,False
+Karl Albrecht,23,2014,1914,Aldi Sud,relation,groceries,new,94,male,Germany,DEU,0.0,Europe,executive,25.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Carl Icahn,25,2014,1968,Icahn Enterprises,founder,investment (via holding company),new,78,male,United States,USA,0.0,North America,self-made finance,24.5,Financial,True,Diversified financial,not inherited,True,False
+George Soros,26,2014,1969,Soros Fund Management,founder,hedge funds,new,83,male,United States,USA,0.0,North America,self-made finance,23.0,Financial,True,Hedge funds,not inherited,True,False
+David Thomson,27,2014,1934,Thomson Corporation (now Thomson Reuters),relation,media,acquired,56,male,Canada,CAN,0.0,North America,inherited,22.6,Non-Traded Sectors,True,Media,father,False,False
+Lui Che Woo,28,2014,1955,K. Wah Group,founder/chairman,"construction, hotels, gaming",new,84,male,Hong Kong,HKG,0.0,East Asia,self-made finance,22.0,Financial,False,Real Estate,not inherited,True,False
+Dieter Schwarz,29,2014,1930,Schwarz Group,relation,groceries,new,74,male,Germany,DEU,0.0,Europe,inherited,21.1,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Prince Alwaleed Bin Talal Alsaud,30,2014,1980,Kingdom Holding Company,founder,construction/real estate/banking,new,58,male,Saudi Arabia,SAU,0.0,Middle East/North Africa,privatized and resources,20.4,Financial,False,Diversified financial,not inherited,True,True
+"Forrest Mars, Jr.",31,2014,1911,"Mars, Incorperated",relation,candy,new,82,male,United States,USA,0.0,North America,inherited,20.0,Traded Sectors,True,Consumer,3rd generation,False,False
+Jacqueline Mars,31,2014,1911,"Mars, Incorperated",relation,candy,new,74,female,United States,USA,0.0,North America,inherited,20.0,Traded Sectors,True,Consumer,3rd generation,False,False
+John Mars,31,2014,1911,"Mars, Incorperated",relation,candy,new,77,male,United States,USA,0.0,North America,inherited,20.0,Traded Sectors,True,Consumer,3rd generation,False,False
+Jorge Paulo Lemann,34,2014,1999,Ambev,founder,investment banking/beer,aquired,74,male,Brazil,BRA,0.0,Latin America,founder non-finance,19.7,Traded Sectors,False,Consumer,not inherited,True,False
+Lee Shau Kee,35,2014,1976,Henderson Land Development,founder/chairman,real estate,new,86,male,Hong Kong,HKG,0.0,East Asia,self-made finance,19.6,Financial,False,Diversified financial,not inherited,True,False
+Steve Ballmer,36,2014,1975,Microsoft,CEO,technology,new,57,male,United States,USA,0.0,North America,executive,19.3,New Sectors,True,Technology-Computer,not inherited,False,False
+"Theo Albrecht, Jr.",36,2014,1913,Aldi Nord,Relation,groceries,new,63,male,Germany,DEU,0.0,Europe,inherited,19.3,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Leonardo Del Vecchio,38,2014,1961,?Luxottica,founder,glasses,new,78,male,Italy,ITA,0.0,Europe,founder non-finance,19.2,Traded Sectors,True,Consumer,not inherited,True,False
+Len Blavatnik,39,2014,1990,Renova Group,founder,"aluminum, oil",new,56,male,United States,USA,0.0,North America,self-made finance,18.7,Financial,True,Diversified financial,not inherited,True,False
+Alisher Usmanov,40,2014,1999,Metalloinvest,founder,metals,new,60,male,Russia,RUS,0.0,Europe,privatized and resources,18.6,Resource Related,False,Non-consumer industrial,not inherited,True,False
+Mukesh Ambani,40,2014,1980,Reliance,relation,textiles,new,56,male,India,IND,0.0,South Asia,inherited,18.6,Resource Related,False,Energy,not inherited,False,False
+Masayoshi Son,42,2014,1981,Softbank,founder/CEO,technology,new,56,male,Japan,JPN,0.0,East Asia,founder non-finance,18.4,New Sectors,True,Technology-Computer,not inherited,True,False
+Michael Otto,42,2014,1949,Otto Group,relation,mail order retail,new,70,male,Germany,DEU,0.0,Europe,inherited,18.4,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Phil Knight,42,2014,1964,Nike,founder,apparel,new,76,male,United States,USA,0.0,North America,founder non-finance,18.4,Traded Sectors,True,Consumer,not inherited,True,False
+Tadashi Yanai,45,2014,1963,Fast Retailing/Uniqlo,founder,apparel,new,65,male,Japan,JPN,0.0,East Asia,founder non-finance,17.9,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Gina Rinehart,46,2014,1955,Hancock Prospecting,relation,mining,new,60,female,Australia,AUS,0.0,North America,inherited,17.7,Resource Related,True,Mining and metals,father,False,False
+Mikhail Fridman,47,2014,1989,Alfa Group,founder,investment banking,new,49,male,Russia,RUS,0.0,Europe,privatized and resources,17.6,Resource Related,False,Energy,not inherited,True,False
+Michael Dell,48,2014,1984,Dell,founder,technology,new,49,male,United States,USA,0.0,North America,founder non-finance,17.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Susanne Klatten,49,2014,1916,BMW,relation,cars,new,51,female,Germany,DEU,0.0,Europe,inherited,17.4,Traded Sectors,True,Consumer,father,False,False
+Abigail Johnson,50,2014,1946,Fidelity Investments,relation,investment banking,new,52,female,United States,USA,0.0,North America,inherited,17.3,Financial,True,Money Management,3rd generation,False,False
+Viktor Vekselberg,51,2014,1990,Renova Group,founder,"aluminum, oil",new,56,male,Russia,RUS,0.0,Europe,privatized and resources,17.2,Resource Related,False,Mining and metals,not inherited,True,False
+Lakshmi Mittal,52,2014,1989,ArcelorMittal,founder,steel,new,63,male,India,IND,0.0,South Asia,inherited,16.7,Resource Related,False,Non-consumer industrial,father,True,False
+Vladimir Lisin,53,2014,1992,NLMK,owner,steel,aquired,57,male,Russia,RUS,0.0,Europe,privatized and resources,16.6,Resource Related,False,Non-consumer industrial,not inherited,False,True
+Cheng Yu-tung,54,2014,1929,Chow Tai Fook Enterprises,relation,real estate,new,88,male,Hong Kong,HKG,0.0,East Asia,inherited,16.2,Financial,False,Diversified financial,father,False,False
+Joseph Safra,55,2014,1955,Banco Safra (now Saftra Group),founder,banking,new,75,male,Brazil,BRA,0.0,Latin America,self-made finance,16.0,Financial,False,Money Management,not inherited,True,False
+Paul Allen,56,2014,1975,Microsoft,founder,technology,new,61,male,United States,USA,0.0,North America,founder non-finance,15.9,New Sectors,True,Technology-Computer,not inherited,True,False
+Leonid Mikhelson,57,2014,1994,Novatek,chairman of management committee,gas,new,58,male,Russia,RUS,0.0,Europe,privatized and resources,15.6,Resource Related,False,Energy,not inherited,False,False
+Anne Cox Chambers,58,2014,1898,Cox Enterprises,relation,media,aquired,94,female,United States,USA,0.0,North America,inherited,15.5,Non-Traded Sectors,True,Media,father,False,False
+Francois Pinault,58,2014,1963,"Pinault-Printemps-Redoute (PPR), now known as Kering",founder,apparel,new,77,male,France,FRA,0.0,Europe,founder non-finance,15.5,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Iris Fontbona,58,2014,1888,Antofagasta PLC,relation,mining,aquired,71,female,Chile,CHL,0.0,Latin America,inherited,15.5,Resource Related,False,Mining and metals,spouse/widow,False,False
+Azim Premji,61,2014,1945,Wipro Limited,relation,software,new,68,male,India,IND,0.0,South Asia,inherited,15.3,New Sectors,False,Technology-Computer,father,False,False
+Gennady Timchenko,61,2014,2000,Gunvor Group,founder,oil trading,new,61,male,Russia,RUS,0.0,Europe,privatized and resources,15.3,Resource Related,False,Energy,not inherited,True,True
+Mohammad Al Amoudi,61,2014,1970,MIDROC,founder,construction/real estate,new,67,male,Saudi Arabia,SAU,0.0,Middle East/North Africa,privatized and resources,15.3,Resource Related,False,Energy,not inherited,True,False
+Wang Jianlin,64,2014,1988,Dalian Wanda Group,founder,real estate,new,59,male,China,CHN,0.0,East Asia,self-made finance,15.1,Financial,False,Real Estate,not inherited,True,False
+Charles Ergen,65,2014,1980,dish networtk,founder,media,new,61,male,United States,USA,0.0,North America,founder non-finance,15.0,Non-Traded Sectors,True,Media,not inherited,True,False
+Stefan Quandt,66,2014,1916,BMW,relation,cars,new,47,male,Germany,DEU,0.0,Europe,inherited,14.9,Traded Sectors,True,Consumer,father,False,False
+German Larrea Mota Velasco,67,2014,1978,Grupo Mexio,founder,copper,new,60,male,Mexico,MEX,0.0,Latin America,privatized and resources,14.7,Resource Related,False,Mining and metals,not inherited,True,False
+Harold Hamm,68,2014,1967,Continental Resources,founder,oil,new,68,male,United States,USA,0.0,North America,privatized and resources,14.6,Resource Related,True,Energy,not inherited,True,False
+Donald Bren,69,2014,1864,Irvine Company,owner,real estate,aquired,81,male,United States,USA,0.0,North America,self-made finance,14.4,Financial,True,Real Estate,not inherited,False,False
+Ray Dalio,69,2014,1975,Bridgewater Associates,founder,hedge funds,new,64,male,United States,USA,0.0,North America,self-made finance,14.4,Financial,True,Hedge funds,not inherited,True,False
+Georg Schaeffler,71,2014,1946,Schaeffler Group,relation,roller bearings,new,49,male,Germany,DEU,0.0,Europe,inherited,14.3,Traded Sectors,True,Non-consumer industrial,father,False,False
+Luis Carlos Sarmiento,72,2014,1971,"Grupo Aval Acciones y Valores, SA",founder,banking,aquired,81,male,Colombia,COL,0.0,Latin America,self-made finance,14.2,Financial,False,Money Management,not inherited,True,False
+Laurene Powell Jobs,73,2014,1976,Apple,relation,technology,new,50,female,United States,USA,0.0,North America,inherited,14.0,New Sectors,True,Technology-Computer,spouse/widow,False,False
+Ronald Perelman,73,2014,1980,MacAnderws and Forbes Holdings,founder,holding company,aquired,71,male,United States,USA,0.0,North America,self-made finance,14.0,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Serge Dassault,73,2014,1914,Dassault Group,relation,aviation,new,88,male,France,FRA,0.0,Europe,inherited,14.0,0,True,Other,father,False,False
+John Fredriksen,76,2014,1985,Frontline Ltd.,founder,oil tankers,aquired,69,male,Cyprus,CYP,0.0,Europe,founder non-finance,13.6,Traded Sectors,False,Other,not inherited,True,False
+Vagit Alekperov,76,2014,1990,Lukoil,founder,oil,new,63,male,Russia,RUS,0.0,Europe,privatized and resources,13.6,Resource Related,False,Energy,not inherited,True,True
+John Paulson,78,2014,1994,Paulson & Co.,founder,hedge funds,new,58,male,United States,USA,0.0,North America,self-made finance,13.5,Financial,True,Hedge funds,not inherited,True,False
+Rupert Murdoch,78,2014,1923,News Limited,relation,media,new,82,male,United States,USA,0.0,North America,inherited,13.5,Non-Traded Sectors,True,Media,father,False,False
+Ma Huateng,80,2014,1998,Tencent,founder,internet,new,42,male,China,CHN,0.0,East Asia,founder non-finance,13.4,New Sectors,False,Technology-Computer,not inherited,True,False
+Gerald Cavendish Grosvenor,81,2014,1677,Grosvenor Group,relation,real estate,new,62,male,United Kingdom,GBR,0.0,Europe,inherited,13.0,Financial,True,Real Estate,5th generation or longer,False,False
+Dilip Shanghvi,82,2014,1983,Sun Pharmaceutical Industries,founder,pharmaceuticals,new,58,male,India,IND,0.0,South Asia,founder non-finance,12.8,New Sectors,False,Technology-Medical,not inherited,True,False
+Jack Taylor,82,2014,1957,Enterprise,founder,rental cars,new,91,male,United States,USA,0.0,North America,founder non-finance,12.8,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Johanna Quandt,82,2014,1916,BMW,relation,cars,new,87,female,Germany,DEU,0.0,Europe,inherited,12.8,Traded Sectors,True,Consumer,spouse/widow,False,False
+Pallonji Mistry,82,2014,1865,?Shapoorji Pallonji Group,Relation,construction,new,84,male,Ireland,IRL,0.0,Europe,inherited,12.8,Non-Traded Sectors,True,Constrution,father,False,False
+Thomas and Raymond Kwok,86,2014,1963,Sun Hung Kai Properties,Relation,real estate,new,0,male,Hong Kong,HKG,0.0,East Asia,inherited,12.6,Financial,False,Real Estate,father,False,False
+Vladimir Potanin,86,2014,1991,Interros,founder,private investment company,new,53,male,Russia,RUS,0.0,Europe,privatized and resources,12.6,Resource Related,False,Mining and metals,not inherited,True,True
+James Simons,88,2014,1982,Renaissance Technologies,founder,hedge funds,new,75,male,United States,USA,0.0,North America,self-made finance,12.5,Financial,True,Hedge funds,not inherited,True,False
+Rinat Akhmetov,88,2014,2000,System Capital Management Group,founder,industrial manufacturing and banking,,47,male,Ukraine,UKR,0.0,Europe,privatized and resources,12.5,Resource Related,False,Non-consumer industrial,not inherited,True,True
+Alberto Bailleres Gonzalez,90,2014,1960,Penoles,relation,mining,privatization,82,male,Mexico,MEX,0.0,Latin America,inherited,12.4,Resource Related,False,Mining and metals,father,False,False
+Robin Li,91,2014,2000,Baidu,founder,internet,new,45,male,China,CHN,0.0,East Asia,founder non-finance,12.1,New Sectors,False,Technology-Computer,not inherited,True,False
+Ernesto Bertarelli,92,2014,1906,Serono,relation,pharmaceuticals,new,48,male,Switzerland,CHE,0.0,Europe,inherited,12.0,New Sectors,True,Technology-Medical,3rd generation,False,False
+Hans Rausing,92,2014,1944,Tetra Pak,relation,food packaging,new,87,male,Sweden,SWE,0.0,Europe,inherited,12.0,Traded Sectors,True,Consumer,father,False,False
+Zong Qinghou,94,2014,1987,Hangzhou Wahaha Group,founder,beverages,new,68,male,China,CHN,0.0,East Asia,founder non-finance,11.6,Traded Sectors,False,Consumer,not inherited,True,False
+David & Simon Reuben,95,2014,1990,Trans-World Metals,founder,aluminum,new,71,male,United Kingdom,GBR,0.0,Europe,self-made finance,11.5,Financial,True,Money Management,not inherited,True,False
+Robert Kuok,95,2014,1971,Shangri-La Hotels,founder,hotels,new,90,male,Malaysia,MYS,0.0,East Asia,self-made finance,11.5,Financial,False,Diversified financial,not inherited,True,False
+Andrey Melnichenko,97,2014,1993,MDM Bank,founder,banking,new,41,male,Russia,RUS,0.0,Europe,privatized and resources,11.4,Resource Related,False,Energy,not inherited,True,False
+Dhanin Chearavanont,97,2014,1921,Charoen Pokphand (CP Group),relation,retail,new,74,male,Thailand,THA,0.0,East Asia,inherited,11.4,Traded Sectors,False,Consumer,father,False,False
+Henry Sy,97,2014,1960,SM Malls,founder,retail,new,89,male,Philippines,PHL,0.0,East Asia,self-made finance,11.4,Financial,False,Diversified financial,not inherited,True,False
+Ananda Krishnan,100,2014,1984,Usaha Tegas Sdn Bhd,founder,real estate,new,75,male,Malaysia,MYS,0.0,East Asia,founder non-finance,11.3,Non-Traded Sectors,False,Media,not inherited,True,False
+German Khan,100,2014,1989,Alfa Group,founder,oil and gas,new,52,male,Russia,RUS,0.0,Europe,privatized and resources,11.3,Resource Related,False,Energy,not inherited,True,False
+Alejandro Santo Domingo Davila,102,2014,1889,Santo Domingo Group,relation,beer,aquired,37,male,Colombia,COL,0.0,Latin America,inherited,11.1,Traded Sectors,False,Consumer,father,False,False
+Lee Kun-Hee,102,2014,1938,Samsung,relation,electronics,new,72,male,South Korea,KOR,0.0,East Asia,inherited,11.1,New Sectors,True,Technology-Computer,father,False,False
+Miuccia Prada,102,2014,1913,Prada,relation,luxury goods,new,64,female,Italy,ITA,0.0,Europe,inherited,11.1,Traded Sectors,True,Consumer,father,False,False
+Shiv Nadar,102,2014,1976,HCL,founder,technology,new,68,male,India,IND,0.0,South Asia,founder non-finance,11.1,New Sectors,False,Technology-Computer,not inherited,True,False
+Petr Kellner,106,2014,1991,PPF (Prvn? privatizacn? fond),founder,investment,new,49,male,Czech Republic,CZE,0.0,Europe,self-made finance,11.0,Financial,False,Money Management,not inherited,True,False
+Robert & Philip Ng,106,2014,1970,Sino Group,relation,real estate,new,0,male,Singapore,SGP,0.0,East Asia,inherited,11.0,Financial,False,Real Estate,father,False,False
+Steve Cohen,106,2014,1992,SAC Capital Advisors,founder,hedge funds,new,58,male,United States,USA,0.0,North America,self-made finance,11.0,Financial,True,Hedge funds,not inherited,True,False
+Andrew Beal,109,2014,1988,Beal Bank,founder,real estate/banking,new,61,male,United States,USA,0.0,North America,self-made finance,10.9,Financial,True,Money Management,not inherited,True,False
+Mikhail Prokhorov,109,2014,1993,Norilsk Nickel,owner,precious metals,privatization,48,male,Russia,RUS,0.0,Europe,privatized and resources,10.9,Financial,False,Diversified financial,not inherited,False,False
+Alexei Mordashov,111,2014,1993,Severstal,general director,mining,privatization,48,male,Russia,RUS,0.0,Europe,privatized and resources,10.5,Resource Related,False,Non-consumer industrial,not inherited,False,False
+Hansjoerg Wyss,111,2014,1974,Synthes USA,founder/CEO,medical technology,new division,79,male,Switzerland,CHE,0.0,Europe,founder non-finance,10.5,New Sectors,True,Technology-Medical,not inherited,True,False
+Charlene de Carvalho-Heineken,113,2014,1864,Heineken International,relation,beer,new,59,female,Netherlands,NLD,0.0,Europe,inherited,10.4,Traded Sectors,True,Consumer,father,False,False
+Klaus-Michael Kuehne,113,2014,1890,Kuhne + Nagel,relation,transportation,new,76,male,Germany,DEU,0.0,Europe,inherited,10.4,Traded Sectors,True,Other,3rd generation,False,False
+Philip Anschutz,113,2014,1961,Circle A Drilling,investor,"oil, railroad, investments",aquired,74,male,United States,USA,0.0,North America,self-made finance,10.4,Financial,True,Diversified financial,not inherited,False,False
+Stefano Pessina,113,2014,1849,Alliance Boots,relation,pharmaceuticals,aquired,72,male,Italy,ITA,0.0,Europe,executive,10.4,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Li Hejun,117,2014,1994,Hanergy Solar,founder/chairman,energy,new,46,male,China,CHN,0.0,East Asia,privatized and resources,10.3,Resource Related,False,Energy,not inherited,True,False
+Sergei Galitsky,117,2014,1994,Magnit,founder,retail,new,46,male,Russia,RUS,0.0,Europe,founder non-finance,10.3,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Kjeld Kirk Kristiansen,119,2014,1949,Lego,relation,toys,new,66,male,Denmark,DEN,0.0,Europe,inherited,10.2,Traded Sectors,True,Consumer,3rd generation,False,False
+Marcel Herrmann Telles,119,2014,1885,Ambev,founder,investment banking/beer,aquired,64,male,Brazil,BRA,0.0,Latin America,founder non-finance,10.2,Traded Sectors,False,Consumer,not inherited,True,False
+Charles Butt,121,2014,1905,H-E-B supermarket,relation,groceries,new,76,male,United States,USA,0.0,North America,inherited,10.1,Non-Traded Sectors,True,"Retail, Restaurant",3rd generation,False,False
+Carrie Perrodo,122,2014,1975,Perenco,relation,oil,new,63,female,France,FRA,0.0,Europe,inherited,10.0,0,True,Other,spouse/widow,False,False
+David Tepper,122,2014,1993,Appaloosa Management,founder,hedge funds,new,56,male,United States,USA,0.0,North America,self-made finance,10.0,Financial,True,Hedge funds,not inherited,True,False
+George Kaiser,122,2014,1940,Kaiser-Francis Oil Company,relation,oil,new,71,male,United States,USA,0.0,North America,inherited,10.0,Resource Related,True,Energy,father,False,False
+Hinduja Brothers,122,2014,1914,Hinduja Group,relation,"media, exports",new,0,male,United Kingdom,GBR,0.0,Europe,inherited,10.0,Financial,True,Diversified financial,father,False,False
+Jack Ma,122,2014,1999,Alibaba group,founder,internet,new,49,male,China,CHN,0.0,East Asia,founder non-finance,10.0,New Sectors,False,Technology-Computer,not inherited,True,False
+Patrick Soon-Shiong,122,2014,1997,American Pharmaceutical Partners ,founder,healthcare,new,62,male,United States,USA,0.0,North America,founder non-finance,10.0,New Sectors,True,Technology-Medical,not inherited,True,False
+Stephen Schwarzman,122,2014,1985,Blackstone Group,founder,private equity,new,67,male,United States,USA,0.0,North America,self-made finance,10.0,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Giorgio Armani,129,2014,1975,Armani,founder,luxury goods,new,79,male,Italy,ITA,0.0,Europe,founder non-finance,9.9,Traded Sectors,True,Consumer,not inherited,True,False
+Richard Kinder,130,2014,1997,Kinder Morgan Energy Partners,founder,energy,new,69,male,United States,USA,0.0,North America,founder non-finance,9.5,Traded Sectors,True,Non-consumer industrial,not inherited,True,False
+Tsai Eng-Meng,130,2014,1962,Want Want China,relation,food,new,57,male,Taiwan,Taiwan,0.0,East Asia,inherited,9.5,Traded Sectors,False,Consumer,father,False,False
+"Edward Johnson, III.",132,2014,1946,Fidelity Investments,relation,investment banking,new,83,male,United States,USA,0.0,North America,inherited,9.3,Financial,True,Money Management,father,False,False
+Eric Schmidt,132,2014,1998,google,executive chairman,technology,new,58,male,United States,USA,0.0,North America,executive,9.3,New Sectors,True,Technology-Computer,not inherited,False,False
+Hiroshi Mikitani,132,2014,1997,Rakuten,founder,e-commerce,new,49,male,Japan,JPN,0.0,East Asia,founder non-finance,9.3,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+"Samuel Newhouse, Jr.",132,2014,1909,Advance Publications,relation,media,new,86,male,United States,USA,0.0,North America,inherited,9.3,Non-Traded Sectors,True,Media,father,False,False
+Dietrich Mateschitz,136,2014,1984,Red Bull,founder,beverages,new,69,male,Austria,AUT,0.0,Europe,founder non-finance,9.2,Traded Sectors,True,Consumer,not inherited,True,False
+Joao Roberto Marinho,137,2014,1925,Globo Organizations,relation,media,new,60,male,Brazil,BRA,0.0,Latin America,inherited,9.1,Non-Traded Sectors,False,Media,father,False,False
+Jose Roberto Marinho,137,2014,1925,Globo Organizations,relation,media,new,58,male,Brazil,BRA,0.0,Latin America,inherited,9.1,Non-Traded Sectors,False,Media,father,False,False
+Roberto Marinho,137,2014,1925,Globo Organizations,relation,media,new,66,male,Brazil,BRA,0.0,Latin America,inherited,9.1,Non-Traded Sectors,False,Media,father,False,False
+Roman Abramovich,137,2014,1988,Millhouse LLC,founder,private investment company,new,47,male,Russia,RUS,0.0,Europe,privatized and resources,9.1,Resource Related,False,Non-consumer industrial,not inherited,True,True
+Alain Wertheimer,141,2014,1909,Chanel,relation,luxury goods,new,65,male,France,FRA,0.0,Europe,inherited,9.0,Traded Sectors,True,Consumer,3rd generation,False,False
+Charoen Sirivadhanabhakdi,141,2014,1941,ThaiBev,founder,alcohol,privatization,69,male,Thailand,THA,0.0,East Asia,privatized and resources,9.0,Traded Sectors,False,Consumer,not inherited,True,True
+Gerard Wertheimer,141,2014,1909,Chanel,relation,luxury goods,new,63,male,France,FRA,0.0,Europe,inherited,9.0,Traded Sectors,True,Consumer,3rd generation,False,False
+Silvio Berlusconi,141,2014,1978,Fininvest,founder,media,new,77,male,Italy,ITA,0.0,Europe,privatized and resources,9.0,Non-Traded Sectors,True,Media,not inherited,True,False
+Vladimir Yevtushenkov,141,2014,1993,Sistema/Sitronics,Chairman/founder,technology,new,65,male,Russia,RUS,0.0,Europe,privatized and resources,9.0,Non-Traded Sectors,False,Media,not inherited,True,True
+Carlos Alberto Sicupira,146,2014,1999,Ambev,founder,investment banking/beer,aquired,66,male,Brazil,BRA,0.0,Latin America,founder non-finance,8.9,Traded Sectors,False,Consumer,not inherited,True,False
+Alexei Kuzmichev,147,2014,1989,Alfa Group,founder,investment banking,new,51,male,Russia,RUS,0.0,Europe,privatized and resources,8.8,Resource Related,False,Energy,not inherited,True,False
+Dmitry Rybolovlev,147,2014,1930,Uralkali,owner,fertilizer,aquired,47,male,Russia,RUS,0.0,Europe,executive,8.8,Traded Sectors,False,Consumer,not inherited,False,False
+Elaine Marshall,147,2014,1940,Koch industries,relation,  Oil refining,new,71,female,United States,USA,0.0,North America,inherited,8.8,Financial,True,Diversified financial,spouse/widow,False,False
+Hasso Plattner,147,2014,1972,SAP AG,founder,software,new,70,male,Germany,DEU,0.0,Europe,founder non-finance,8.8,New Sectors,True,Technology-Computer,not inherited,True,False
+Thomas Peterffy,147,2014,1977,Interactive Brokers,"founder, chairman, ceo",stock brokerage,new,69,male,United States,USA,0.0,North America,self-made finance,8.8,Financial,True,Money Management,not inherited,True,False
+Ludwig Merckle,152,2014,1881,Ratiopharm,relation,pharmaceuticals,new,49,male,Germany,DEU,0.0,Europe,inherited,8.6,New Sectors,True,Technology-Medical,4th generation,False,False
+Antonia Johnson,153,2014,1873,Axel Johnson Group,relation,trade investment,new,70,female,Sweden,SWE,0.0,Europe,inherited,8.5,Financial,True,Diversified financial,4th generation,False,False
+Donald Newhouse,153,2014,1909,Advance Publications,relation,media,new,84,male,United States,USA,0.0,North America,inherited,8.5,Non-Traded Sectors,True,Media,father,False,False
+Galen Weston,153,2014,1882,George Weston Limited,relation,food distribution,new,73,male,Canada,CAN,0.0,North America,inherited,8.5,Non-Traded Sectors,True,"Retail, Restaurant",3rd generation,False,False
+Hank & Doug Meijer,153,2014,1934,Meijer,relation,groceries,new,0,male,United States,USA,0.0,North America,inherited,8.5,Non-Traded Sectors,True,"Retail, Restaurant",3rd generation,False,False
+Michael Kadoorie,153,2014,1901,CLP Holdings,relation,utilities,new,72,male,Hong Kong,HKG,0.0,East Asia,inherited,8.5,Financial,False,Diversified financial,father,False,False
+Elon Musk,158,2014,1999,"Paypal, SpaceX, Tesla Motors",investor/founder,technology,new,42,male,United States,USA,0.0,North America,founder non-finance,8.4,Traded Sectors,True,Consumer,not inherited,True,False
+Joseph Lau,158,2014,1978,Chinese Estates Holdings,founder,real estate,new,62,male,Hong Kong,HKG,0.0,East Asia,self-made finance,8.4,Financial,False,Real Estate,not inherited,True,False
+August von Finck,160,2014,1890,"Allianz, Merk Finck & Co",relation,banking/insurance,new,83,male,Germany,DEU,0.0,Europe,inherited,8.3,Financial,True,Diversified financial,father,False,False
+Ricardo Salinas Pliego,160,2014,1906,Grupo Salinas/Group Elektra,relation,telecommunications,new,58,male,Mexico,MEX,0.0,Latin America,inherited,8.3,Non-Traded Sectors,False,"Retail, Restaurant",4th generation,False,False
+Andrei Skoch,162,2014,1999,Metallionvest,partner,mining,new,48,male,Russia,RUS,0.0,Europe,privatized and resources,8.2,Resource Related,False,Non-consumer industrial,not inherited,False,False
+Pierre Omidyar,162,2014,1995,Ebay,founder and chairman,e-commerce,new,46,male,United States,USA,0.0,North America,founder non-finance,8.2,New Sectors,True,Technology-Computer,not inherited,True,False
+Xavier Niel,162,2014,1999,Iliad,founder,internet service provider,new,46,male,France,FRA,0.0,Europe,founder non-finance,8.2,New Sectors,True,Technology-Computer,not inherited,True,False
+Margarita Louis-Dreyfus,165,2014,1851,Louis-Dreyfus Goup,relation,"commodities (wheat, oil, shipping)",new,50,female,Switzerland,CHE,0.0,Europe,inherited,8.1,Resource Related,True,Mining and metals,spouse/widow,False,False
+Pierre Castel,166,2014,1949,Goupe Castel,founder,beverages,new,87,male,France,FRA,0.0,Europe,founder non-finance,8.0,Traded Sectors,True,Consumer,not inherited,True,False
+Emmanuel Besnier,167,2014,1933,Lactalis,relation,cheese,new,43,male,France,FRA,0.0,Europe,inherited,7.9,Traded Sectors,True,Consumer,father,False,False
+Blair Parry-Okeden,168,2014,1898,Cox Enterprises,relation,media,aquired,63,female,United States,USA,0.0,North America,inherited,7.7,Non-Traded Sectors,True,Media,3rd generation,False,False
+David Duffield,168,2014,1987,PeopleSoft,founder,software,new,73,male,United States,USA,0.0,North America,founder non-finance,7.7,New Sectors,True,Technology-Computer,not inherited,True,False
+Jean-Claude Decaux,168,2014,1964,JCDecaux,founder,advertising,new,76,male,France,FRA,0.0,Europe,founder non-finance,7.7,Non-Traded Sectors,True,Media,not inherited,True,False
+Jim Kennedy,168,2014,1898,Cox Enterprises,relation,media,aquired,66,male,United States,USA,0.0,North America,inherited,7.7,Non-Traded Sectors,True,Media,3rd generation,False,False
+Reinhold Wuerth,168,2014,1945,Adolf Wurth Group,relation,screws,new,78,male,Germany,DEU,0.0,Europe,executive,7.7,Traded Sectors,True,Non-consumer industrial,not inherited,False,False
+Jacques Servier,173,2014,1954,Laboratories Servier,founder,pharmaceuticals,new,92,male,France,FRA,0.0,Europe,founder non-finance,7.6,New Sectors,True,Technology-Medical,not inherited,True,False
+Johann Rupert,173,2014,1940,Rembrandt Group,relation,tobacco/luxury brands,new,63,male,South Africa,ZAF,0.0,Sub-Saharan Africa,inherited,7.6,Traded Sectors,False,Consumer,father,False,False
+R Budi Hartono,173,2014,1951,Djarum,relation,tobacco,new,73,male,Indonesia,IDN,0.0,East Asia,self-made finance,7.6,Financial,False,Money Management,not inherited,False,False
+Tsai Wan-Tsai,173,2014,1961,Fubon Financial holding Company,founder,banking,new,84,male,Taiwan,Taiwan,0.0,East Asia,self-made finance,7.6,Financial,False,Money Management,not inherited,True,False
+Charles Johnson,177,2014,1947,Franklin Resources,relation,mutal funds,new,81,male,United States,USA,0.0,North America,inherited,7.5,Financial,True,Money Management,father,False,False
+James Goodnight,177,2014,1976,SAS institute,founder,software,new,71,male,United States,USA,0.0,North America,founder non-finance,7.5,New Sectors,True,Technology-Computer,not inherited,True,False
+John Malone,177,2014,1968,Tele-Communications Inc,CEO,telecommunications,merger,72,male,United States,USA,0.0,North America,executive,7.5,Non-Traded Sectors,True,Media,not inherited,False,False
+"John Menard, Jr.",177,2014,1972,Menards,founder,hardware stores,new,74,male,United States,USA,0.0,North America,founder non-finance,7.5,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Klaus Tschira,177,2014,1972,SAP AG,founder,software,new,73,male,Germany,DEU,0.0,Europe,founder non-finance,7.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Leonard Lauder,177,2014,1946,Est?Lauder,relation,makeup,new,80,male,United States,USA,0.0,North America,inherited,7.5,Traded Sectors,True,Consumer,father,False,False
+Vincent Bollore,183,2014,1822,Bollore,relation,paper manufacturing/investment,new,61,male,France,FRA,0.0,Europe,inherited,7.4,Financial,True,Diversified financial,3rd generation,False,False
+Jim Pattison,184,2014,1961,Jim Pattison Group,founder CEO owner,autos,new,85,male,Canada,CAN,0.0,North America,self-made finance,7.3,Financial,True,Diversified financial,not inherited,True,False
+Michael Hartono,184,2014,1951,Djarum,relation,tobacco,new,74,male,Indonesia,IDN,0.0,East Asia,executive,7.3,Traded Sectors,False,Consumer,not inherited,False,False
+Augusto & Giorgio Perfetti,186,2014,1946,Perfetti Van Melle,relation,candy,new,0,male,Italy,ITA,0.0,Europe,inherited,7.2,Traded Sectors,True,Consumer,father,False,False
+Heinz Hermann Thiele,186,2014,1905,Knorr-Bremse AG,Chairman/shareholder,brake systems,new,72,male,Germany,DEU,0.0,Europe,executive,7.2,Traded Sectors,True,Consumer,not inherited,False,False
+Johann Graf,186,2014,1980,Novomatic Automatenhandels AG,founder,gaming,new,67,male,Austria,AUT,0.0,Europe,founder non-finance,7.2,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Peter Woo,186,2014,1955,Worldwide Shipping Group,relation,real estate,new,68,male,Hong Kong,HKG,0.0,East Asia,inherited,7.2,Financial,False,Real Estate,father,False,False
+He Xiangjian,190,2014,1968,Midea,founder,appliances,new,71,male,China,CHN,0.0,East Asia,founder non-finance,7.1,Traded Sectors,False,Consumer,not inherited,True,False
+Dietmar Hopp,191,2014,1972,SAP AG,founder,software,new,73,male,Germany,DEU,0.0,Europe,founder non-finance,7.0,New Sectors,True,Technology-Computer,not inherited,True,False
+Eyal Ofer,191,2014,1950,Zodiac Maritime Agencies,relation,shipping,new,63,male,Israel,ISR,0.0,Middle East/North Africa,inherited,7.0,Financial,False,Real Estate,father,False,False
+Graeme Hart,191,2014,1987,Rank Group,founder,private equity,new,58,male,New Zealand,NZL,0.0,North America,self-made finance,7.0,Financial,True,Diversified financial,not inherited,True,False
+Kumar Birla,191,2014,1857,Aditya Birla Group,relation,cement,new,46,male,India,IND,0.0,South Asia,inherited,7.0,Resource Related,False,Mining and metals,4th generation,False,False
+Ralph Lauren,191,2014,1967,Ralph Lauren,founder,clothing,new,74,male,United States,USA,0.0,North America,founder non-finance,7.0,Traded Sectors,True,Consumer,not inherited,True,False
+Charles Cadogan,196,2014,1712,Cadogan Estates,relation,real estate,new,76,male,United Kingdom,GBR,0.0,Europe,inherited,6.9,Financial,True,Real Estate,5th generation or longer,False,False
+Eli Broad,196,2014,1957,"Kaufman and Broad, SunAmerica",founder,construction/insurance,new/aquired,80,male,United States,USA,0.0,North America,self-made finance,6.9,Financial,True,Diversified financial,not inherited,True,False
+Richard DeVos,196,2014,1959,Amway,founder,consumer goods,new,88,male,United States,USA,0.0,North America,founder non-finance,6.9,Traded Sectors,True,Consumer,not inherited,True,False
+Suleiman Kerimov,196,2014,1989,Gazprom,investor,oil,state owned enterprise,47,male,Russia,RUS,0.0,Europe,privatized and resources,6.9,Financial,False,Diversified financial,not inherited,False,True
+Wei Jianjun,196,2014,1984,Great Wall Motors,chairman,autos,privatization,50,male,China,CHN,0.0,East Asia,privatized and resources,6.9,Traded Sectors,False,Consumer,not inherited,False,False
+Yang Huiyan,196,2014,1997,Country Garden Holdings,relation,property development,new,32,female,China,CHN,0.0,East Asia,inherited,6.9,Financial,False,Real Estate,father,False,False
+Chung Mong-Koo,202,2014,1967,Hyundai,relation,cars,new,75,male,South Korea,KOR,0.0,East Asia,inherited,6.8,Traded Sectors,True,Consumer,father,False,False
+Dustin Moskovitz,202,2014,2004,Facebook,founder,internet,new,29,male,United States,USA,0.0,North America,founder non-finance,6.8,New Sectors,True,Technology-Computer,not inherited,True,False
+Jan Koum,202,2014,2009,WhatsApp,founder,mobile app,new,38,male,United States,USA,0.0,North America,founder non-finance,6.8,New Sectors,True,Technology-Computer,not inherited,True,False
+Nassef Sawiris,205,2014,1950,Orascom,relation,construction,new,53,male,Egypt,FIN,0.0,Europe,inherited,6.7,Non-Traded Sectors,True,Constrution,father,False,False
+Nicky Oppenheimer,205,2014,1888,De Beers,relation,diamonds,new ,68,male,South Africa,ZAF,0.0,Sub-Saharan Africa,inherited,6.7,Resource Related,False,Mining and metals,3rd generation,False,False
+Takemitsu Takizaki,207,2014,1974,Keyence,founder,technology,new,68,male,Japan,JPN,0.0,East Asia,founder non-finance,6.6,New Sectors,True,Technology-Computer,not inherited,True,False
+James Packer,208,2014,1936,Consolidated Press Holdings Limited,relation,media,aquired,46,male,Australia,AUS,0.0,North America,inherited,6.5,Financial,True,Real Estate,3rd generation,False,False
+Leonid Fedun,208,2014,1990,Lukoil,Vice President,oil,new,57,male,Russia,RUS,0.0,Europe,privatized and resources,6.5,Resource Related,False,Energy,not inherited,False,False
+Micky Arison,208,2014,1972,Carnival Corporation,relation,cruises,new,64,male,United States,USA,0.0,North America,inherited,6.5,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Oleg Deripaska,208,2014,1994,SibAl,founder,aluminum,new,46,male,Russia,RUS,0.0,Europe,privatized and resources,6.5,Resource Related,False,Mining and metals,not inherited,True,True
+Eva Gonda Rivera,212,2014,1890,FEMSA,relation,beverages,new,0,female,Mexico,MEX,0.0,Latin America,inherited,6.4,Traded Sectors,False,Consumer,spouse/widow,False,True
+Pansy Ho,212,2014,1962,Sociedade de Turismo e Divers?es de Macau,relation,gaming,new,51,female,Hong Kong,HKG,0.0,East Asia,inherited,6.4,Financial,False,Real Estate,father,False,False
+Quek Leng Chan,212,2014,1963,Hong Leong Financial Group,founder,financial services,new,70,male,Malaysia,MYS,0.0,East Asia,self-made finance,6.4,Financial,False,Money Management,not inherited,True,False
+Dannine Avara,215,2014,1968,Enterprise Products,relation,natural gas,new,50,female,United States,USA,0.0,North America,inherited,6.3,Traded Sectors,True,Non-consumer industrial,father,False,False
+"Herbert Kohler, Jr.",215,2014,1873,Kohler Company,relation,manufacturing,new,75,male,United States,USA,0.0,North America,inherited,6.3,Traded Sectors,True,Non-consumer industrial,3rd generation,False,False
+Ivan Glasenberg,215,2014,1974,Glencore Xstrata,CEO,mining,new,57,male,Australia,AUS,0.0,North America,privatized and resources,6.3,Resource Related,True,Mining and metals,not inherited,False,False
+Milane Frantz,215,2014,1968,Enterprise Products,relation,natural gas,new,44,female,United States,USA,0.0,North America,inherited,6.3,Traded Sectors,True,Non-consumer industrial,father,False,False
+Paolo & Gianfelice Mario Rocca,215,2014,1945,Techint,relation,steel,new,0,male,Italy,ITA,0.0,Europe,inherited,6.3,Traded Sectors,True,Non-consumer industrial,3rd generation,False,False
+Patrick Drahi,215,2014,1994,Altice,founder,telecommunications,new,50,male,France,FRA,0.0,Europe,founder non-finance,6.3,Non-Traded Sectors,True,Media,not inherited,True,False
+Randa Williams,215,2014,1968,Enterprise Products,relation,natural gas,new,52,female,United States,USA,0.0,North America,inherited,6.3,Traded Sectors,True,Non-consumer industrial,father,False,False
+Scott Duncan,215,2014,1968,Enterprise Products,relation,natural gas,new,31,male,United States,USA,0.0,North America,inherited,6.3,Traded Sectors,True,Non-consumer industrial,father,False,False
+"Rupert Johnson, Jr.",224,2014,1947,Franklin Resources,relation,mutal funds,new,72,male,United States,USA,0.0,North America,inherited,6.2,Financial,True,Money Management,father,False,False
+S. Truett Cathy,224,2014,1946,Chick-fil-A,founder,restaurants,new,92,male,United States,USA,0.0,North America,founder non-finance,6.2,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Sumner Redstone,224,2014,1936,National Amusements,relation,media,new,90,male,United States,USA,0.0,North America,inherited,6.2,Non-Traded Sectors,True,Media,father,False,False
+David Geffen,227,2014,1970,Asylum Records/Geffen Records/Dreamworks,founder,entertainment,new,71,male,United States,USA,0.0,North America,founder non-finance,6.1,Non-Traded Sectors,True,Media,not inherited,True,False
+Iskander Makhmudov,227,2014,1999,Ural Mining and Metallurgical Company,founder,mining,new,50,male,Russia,RUS,0.0,Europe,privatized and resources,6.1,Resource Related,False,Mining and metals,not inherited,True,False
+Lucio Tan,227,2014,1982,Asia Brewery,founder,beverages,new,79,male,Philippines,PHL,0.0,East Asia,privatized and resources,6.1,Financial,False,Diversified financial,not inherited,True,True
+Pyotr Aven,227,2014,1989,Alfa Group,chairman of the board,financial services,new,58,male,Russia,RUS,0.0,Europe,privatized and resources,6.1,Resource Related,False,Energy,not inherited,False,False
+Richard LeFrak,227,2014,1883,LeFrack ,relation,real estate,new,68,male,United States,USA,0.0,North America,inherited,6.1,Financial,True,Real Estate,4th generation,False,False
+Sandra Ortega Mera,227,2014,1975,Zara,relation,clothing,new,45,female,Spain,ESP,0.0,Europe,inherited,6.1,Traded Sectors,True,Consumer,father,False,False
+"Thomas Frist, Jr.",227,2014,1968,Hostpital Corporation of America,founder/relation,hospitals,new,75,male,United States,USA,0.0,North America,founder non-finance,6.1,New Sectors,True,Technology-Medical,not inherited,True,False
+Chan Laiwa,234,2014,1988,Fuwah International Group,founder,real estate,new,73,female,China,CHN,0.0,East Asia,self-made finance,6.0,Financial,False,Real Estate,not inherited,True,False
+Denis O'Brien,234,2014,1997,Estat Digiphone (O2),founder,telecommunications,new,55,male,Ireland,IRL,0.0,Europe,privatized and resources,6.0,Non-Traded Sectors,True,Media,not inherited,True,True
+Filaret Galchev,234,2014,1999,Rosuglesbyt,founder,coal,new,50,male,Russia,RUS,0.0,Europe,founder non-finance,6.0,Non-Traded Sectors,False,Constrution,not inherited,True,False
+Ira Rennert,234,2014,1975,Renco,founder,investment,new,79,male,United States,USA,0.0,North America,self-made finance,6.0,Financial,True,Diversified financial,not inherited,True,False
+James Irving,234,2014,1882,J.D. Irving,relation,timber,new,85,male,Canada,CAN,0.0,North America,inherited,6.0,Financial,True,Diversified financial,3rd generation,False,False
+Patrizio Bertelli,234,2014,1913,Prada,relation,luxury goods,new,68,male,Italy,ITA,0.0,Europe,inherited,6.0,Traded Sectors,True,Consumer,father,False,False
+Charles Schwab,240,2014,1971,Charles Schwab Corporation,founder,brokerage/banking,new,76,male,United States,USA,0.0,North America,self-made finance,5.8,Financial,True,Money Management,not inherited,True,False
+Dennis Washington,240,2014,1964,Washington Companies,founder,construction,new,79,male,United States,USA,0.0,North America,founder non-finance,5.8,Non-Traded Sectors,True,Constrution,not inherited,True,False
+Gayle Cook,240,2014,1963,Cook Group,founder,medical technology,new,80,female,United States,USA,0.0,North America,founder non-finance,5.8,New Sectors,True,Technology-Medical,not inherited,True,False
+Leon Black,240,2014,1990,Apollo Global management,founder,private equity,new,62,male,United States,USA,0.0,North America,self-made finance,5.8,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Hui Ka Yan,244,2014,1997,Evergrande Group,chairman,real estate,new,55,male,China,CHN,0.0,East Asia,self-made finance,5.7,Financial,False,Real Estate,not inherited,False,False
+Hui Wing Mau,244,2014,1988,Shimao Property,founder,real estate,new,63,male,Hong Kong,HKG,0.0,East Asia,self-made finance,5.7,Financial,False,Real Estate,not inherited,True,False
+Idan Ofer,244,2014,1950,Zodiac Maritime Agencies,relation,shipping,new,58,male,Israel,ISR,0.0,Middle East/North Africa,inherited,5.7,Resource Related,False,Energy,father,False,False
+Isak Andic,244,2014,1973,Mango,founder,fashion,new,60,male,Spain,ESP,0.0,Europe,founder non-finance,5.7,Traded Sectors,True,Consumer,not inherited,True,False
+Jorn Rausing,244,2014,1951,Tetra Pak,relation,food packaging,new,54,male,Sweden,SWE,0.0,Europe,inherited,5.7,0,True,Other,3rd generation,False,False
+Leslie Wexner,244,2014,1963,Limited Brands,founder,clothing,new,76,male,United States,USA,0.0,North America,founder non-finance,5.7,Traded Sectors,True,Consumer,not inherited,True,False
+Patrick McGovern,244,2014,1964,International Data Goup,founder,technology publishing,new,76,male,United States,USA,0.0,North America,founder non-finance,5.7,Non-Traded Sectors,True,Media,not inherited,True,False
+Sunil Mittal,244,2014,1980,Bharti Enterprises,founder,telecommunications,new,56,male,India,IND,0.0,South Asia,founder non-finance,5.7,Non-Traded Sectors,False,Media,not inherited,True,False
+Ray Lee Hunt,253,2014,1934,Hunt Oil. Co,relation,oil,new,71,male,United States,USA,0.0,North America,inherited,5.6,Resource Related,True,Energy,father,False,False
+Stanley Kroenke,253,2014,1991,Kroenke Sports Enterprises,founder,real estate/sports teams,new,66,male,United States,USA,0.0,North America,founder non-finance,5.6,0,True,Other,not inherited,True,False
+Teh Hong Piow,253,2014,1966,Public Bank,founder,banking,new,83,male,Malaysia,MYS,0.0,East Asia,self-made finance,5.6,Financial,False,Money Management,not inherited,True,False
+Arthur Irving,256,2014,1924,Irving Oil,relation,oil,new,84,male,Canada,CAN,0.0,North America,inherited,5.5,Resource Related,True,Energy,father,False,False
+Bruno Schroder,256,2014,1800,Schroders,relation,banking,new,81,male,United Kingdom,GBR,0.0,Europe,inherited,5.5,Financial,True,Money Management,4th generation,False,False
+Carlos and Alejandro Bulgheroni,256,2014,1948,Bridas Energy,relation,oil,new,0,male,Argentina,ARG,0.0,Latin America,inherited,5.5,Resource Related,False,Energy,father,False,False
+Jeffery Hildebrand,256,2014,1989,Hilcorp Energy Company,founder,oil,new,54,male,United States,USA,0.0,North America,privatized and resources,5.5,Resource Related,True,Energy,not inherited,True,False
+Liu Yongxing,256,2014,1982,East Hope Group,founder,agribusiness,new,65,male,China,CHN,0.0,East Asia,founder non-finance,5.5,Traded Sectors,False,Consumer,not inherited,True,False
+Michael Ashley,256,2014,1982,Sports Direct,founder,sporting goods,new,49,male,United Kingdom,GBR,0.0,Europe,founder non-finance,5.5,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Thomas Schmidheiny,256,2014,1912,Holcim,relation,cement,new,68,male,Switzerland,CHE,0.0,Europe,inherited,5.5,Non-Traded Sectors,True,Constrution,4th generation,False,False
+Melker Schorling,263,2014,1987,Melker Schorling AB (MSAB),founder,investment,new,66,male,Sweden,SWE,0.0,Europe,self-made finance,5.4,Financial,True,Diversified financial,not inherited,True,False
+Sergei Popov,263,2014,1996,MDM Bank,founder/vice chairman,banking,new,42,male,Russia,RUS,0.0,Europe,self-made finance,5.4,Financial,False,Money Management,not inherited,True,False
+Stephen Ross,263,2014,1972,The Related Companies,founder,real estate,new,73,male,United States,USA,0.0,North America,self-made finance,5.4,Financial,True,Real Estate,not inherited,True,False
+Terry Gou,263,2014,1974,Foxconn,founder,technology,new,63,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,5.4,New Sectors,False,Technology-Computer,not inherited,True,False
+Americo Amorim,267,2014,1870,Corticeira Amorim,relation,cork,new,79,male,Portugal,PRT,0.0,Europe,inherited,5.3,Resource Related,True,Energy,3rd generation,False,False
+Anders Holch Povlsen,267,2014,1975,Bestseller,relation,fashion,new,41,male,Denmark,DEN,0.0,Europe,inherited,5.3,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Stef Wertheimer,267,2014,1952,ISCAR,founder,industrial tools,new,87,male,Israel,ISR,0.0,Middle East/North Africa,founder non-finance,5.3,Traded Sectors,False,Consumer,not inherited,True,False
+Andrew Forrest,270,2014,2003,Fortescue Metals Group,Chairman,iron ore,new,52,male,Australia,AUS,0.0,North America,privatized and resources,5.2,Resource Related,True,Mining and metals,not inherited,False,False
+Bidzina Ivanishvili,270,2014,1990,Rossiysky Kredit,founder,metals/banking,new,58,male,Georgia,GEO,0.0,Europe,privatized and resources,5.2,Financial,False,Diversified financial,not inherited,True,True
+Karl-Heinz Kipp,270,2014,1965,Massa,founder,retail,new,90,male,Germany,DEU,0.0,Europe,founder non-finance,5.2,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Ken Griffin,270,2014,1990,Citadel LLC,founder,hedge funds,new,45,male,United States,USA,0.0,North America,self-made finance,5.2,Financial,True,Hedge funds,not inherited,True,False
+Kwee brothers,270,2014,1961,Pontiac Land,relation,real estate,new,69,male,Singapore,SGP,0.0,East Asia,inherited,5.2,Financial,False,Real Estate,father,False,False
+Maria Asuncion Aramburuzabala,270,2014,1925,Grupo Modelo,relation,beer,new,50,female,Mexico,MEX,0.0,Latin America,inherited,5.2,Traded Sectors,False,Consumer,3rd generation,False,False
+Wee Cho Yaw,270,2014,1935,United Overseas Bank,relation,banking,new,85,male,Singapore,SGP,0.0,East Asia,inherited,5.2,Financial,False,Money Management,father,False,False
+Finn Rausing,278,2014,1951,Tetra Pak,relation,food packaging,new,59,male,Sweden,SWE,0.0,Europe,inherited,5.1,0,True,Other,3rd generation,False,False
+Jacqueline Desmarais,278,2014,1925,Power Corporation of Canada,relation,utilities/financial services,aquired,85,female,Canada,CAN,0.0,North America,inherited,5.1,Financial,True,Money Management,spouse/widow,False,False
+Kirsten Rausing,278,2014,1951,Tetra Pak,relation,food packaging,new,61,female,Sweden,SWE,0.0,Europe,inherited,5.1,Traded Sectors,True,Consumer,3rd generation,False,False
+Anil Ambani,281,2014,1980,Reliance,relation,textiles,new,54,male,India,IND,0.0,South Asia,inherited,5.0,Financial,False,Diversified financial,not inherited,False,False
+Antonio Del Valle Ruiz,281,2014,1998,Mexichem,Honorary President for Life,chemicals,aquired,75,male,Mexico,MEX,0.0,Latin America,executive,5.0,Traded Sectors,False,Non-consumer industrial,not inherited,False,False
+Bruce Halle,281,2014,1960,Discount Tire,founder,retail,new,83,male,United States,USA,0.0,North America,founder non-finance,5.0,Traded Sectors,True,Consumer,not inherited,True,False
+David Green,281,2014,1970,Hobby Lobby,founder,retail,new,72,male,United States,USA,0.0,North America,founder non-finance,5.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Frederik Paulsen,281,2014,1950,Ferring Pharmaceuticals,relation,pharmaceuticals,new,63,male,Sweden,SWE,0.0,Europe,inherited,5.0,New Sectors,True,Technology-Medical,father,False,False
+George Roberts,281,2014,1976,Kohlberg Kravis Roberts,founder,leveraged buyouts,new,70,male,United States,USA,0.0,North America,self-made finance,5.0,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Gordon Moore,281,2014,1968,Intel ,founder,technology,new,85,male,United States,USA,0.0,North America,founder non-finance,5.0,New Sectors,True,Technology-Computer,not inherited,True,False
+Harry Triguboff,281,2014,1968,Meriton,founder,real estate,new,81,male,Australia,AUS,0.0,North America,self-made finance,5.0,Financial,True,Real Estate,not inherited,True,False
+Henry Kravis,281,2014,1976,Kohlberg Kravis Roberts,founder,leveraged buyouts,new,70,male,United States,USA,0.0,North America,self-made finance,5.0,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Joe Lewis,281,2014,1975,Tavistock Group,founder,currency trading,new,77,male,United Kingdom,GBR,0.0,Europe,self-made finance,5.0,,True,Diversified financial,not inherited,True,False
+Micky Jagtiani,281,2014,1973,Landmark Group,founder,retail,new,62,male,India,IND,0.0,South Asia,founder non-finance,5.0,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Richard Branson,281,2014,1972,Virgin Group,founder,media,new,63,male,United Kingdom,GBR,0.0,Europe,founder non-finance,5.0,Non-Traded Sectors,True,Media,not inherited,True,False
+Stein Erik Hagen,281,2014,1977,RIMI,founder,groceries,new,57,male,Norway,NOR,0.0,Europe,founder non-finance,5.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Walter Kwok,281,2014,1963,Sun Hung Kai Properties,relation,real estate,new,63,male,Hong Kong,HKG,0.0,East Asia,inherited,5.0,Financial,False,Real Estate,father,False,False
+Albert Frere,295,2014,1956,Groupe Bruxelles Lambert,founder,steel/banking,aquired,88,male,Belgium,BEL,0.0,Europe,self-made finance,4.9,Financial,True,Diversified financial,not inherited,True,False
+Cyrus Poonawalla,295,2014,1966,Serum Institute of India,founder,biotech,new,72,male,India,IND,0.0,South Asia,founder non-finance,4.9,New Sectors,False,Technology-Medical,not inherited,True,False
+Erivan Haub,295,2014,1867,Tenglemann Group,relation,retail,new,81,male,Germany,DEU,0.0,Europe,inherited,4.9,Non-Traded Sectors,True,"Retail, Restaurant",3rd generation,False,False
+Frits Goldschmeding,295,2014,1960,Randstad,founder,staffing company,new,80,male,Netherlands,NLD,0.0,Europe,founder non-finance,4.9,0,True,Other,not inherited,True,False
+George Lucas,295,2014,1971,Lucasfilm,founder,Star Wars,new,69,male,United States,USA,0.0,North America,founder non-finance,4.9,Non-Traded Sectors,True,Media,not inherited,True,False
+Heinz-Horst Deichmann,295,2014,1913,Heinrich Deichmann-Schuhe,relation,shoes,new,87,male,Germany,DEU,0.0,Europe,inherited,4.9,Traded Sectors,True,Consumer,father,False,False
+Kunio Busujima,295,2014,1950,Sankyo,founder,pachinko gaming machines,new,88,male,Japan,JPN,0.0,East Asia,founder non-finance,4.9,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Robert Rowling,295,2014,1980,Tana Exploration Company,relation,oil,new,60,male,United States,USA,0.0,North America,self-made finance,4.9,Financial,True,Diversified financial,not inherited,False,False
+Savitri Jindal,295,2014,1969,O.P. Jindal Group,relation,steel,new,63,female,India,IND,0.0,South Asia,inherited,4.9,Resource Related,False,Non-consumer industrial,spouse/widow,False,False
+Shashi and Ravi Ruia,295,2014,1969,Essar Group,founder,steel/oil,new,0,male,India,IND,0.0,South Asia,self-made finance,4.9,Financial,False,Diversified financial,not inherited,True,False
+Abdulla bin Ahmad Al Ghurair,305,2014,1960,Al-Ghurair Group,relation,industrial goods,new,0,male,United Arab Emirates,ARE,0.0,Middle East/North Africa,inherited,4.8,Financial,False,Diversified financial,father,False,False
+Ann Walton Kroenke,305,2014,1962,Walmart,relation,retail,new,65,female,United States,USA,0.0,North America,inherited,4.8,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Bruce Kovner,305,2014,1983,Caxton Associates,founder,commodities trading,new,69,male,United States,USA,0.0,North America,self-made finance,4.8,Financial,True,Hedge funds,not inherited,True,False
+Daniel Ziff,305,2014,1927,Ziff Davis Inc,relation,publishing,new,42,male,United States,USA,0.0,North America,inherited,4.8,Financial,True,Diversified financial,3rd generation,False,False
+Dirk Ziff,305,2014,1928,Ziff Davis Inc,relation,publishing,new,49,male,United States,USA,0.0,North America,inherited,4.8,Financial,True,Diversified financial,3rd generation,False,False
+Gwendolyn Sontheim Meyer,305,2014,1865,Cargill,relation,food processing/commodities,new,52,female,United States,USA,0.0,North America,inherited,4.8,Financial,True,Money Management,3rd generation,False,False
+Juan Roig,305,2014,1977,Mercadona,relation,groceries,new,64,male,Spain,ESP,0.0,Europe,inherited,4.8,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Karl Wlaschek,305,2014,1953,BILLA,founder,groceries,new,96,male,Austria,AUT,0.0,Europe,founder non-finance,4.8,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Laurence Graff,305,2014,1960,Graff Diamonds,founder,diamonds,new,75,male,United Kingdom,GBR,0.0,Europe,founder non-finance,4.8,Traded Sectors,True,Consumer,not inherited,True,False
+Liselott Persson,305,2014,1947, H&M,inherited, fashion, new,64,female,Sweden,SWE,0.0,Europe,inherited,4.8,Traded Sectors,True,Consumer,father,False,False
+Pauline MacMillan Keinath,305,2014,1865,Cargill,relation,food processing/commodities,new,80,female,United States,USA,0.0,North America,inherited,4.8,Financial,True,Money Management,3rd generation,False,False
+Robert Ziff,305,2014,1928,Ziff Davis Inc,relation,publishing,new,47,male,United States,USA,0.0,North America,inherited,4.8,Financial,True,Diversified financial,3rd generation,False,False
+Whitney MacMillan,305,2014,1865,Cargill,relation,food processing/commodities,new,85,male,United States,USA,0.0,North America,inherited,4.8,Financial,True,Money Management,3rd generation,False,False
+Zhang Zhidong,305,2014,1998,Tencent,founder,internet,new,42,male,China,CHN,0.0,East Asia,founder non-finance,4.8,New Sectors,False,Technology-Computer,not inherited,True,False
+Andrew Tan,319,2014,1993,Alliance Global Group,Chairman and Chief Executive Officer,"real estate, retail",new,61,male,Philippines,PHL,0.0,East Asia,self-made finance,4.7,Financial,False,Diversified financial,not inherited,False,False
+Arnon Milchan,319,2014,1991,New Regency Films,founder,movies,new,69,male,Israel,ISR,0.0,Middle East/North Africa,founder non-finance,4.7,Non-Traded Sectors,False,Media,not inherited,True,False
+Frank Lowy,319,2014,1960,Westfield Group,founder,shopping centers,new,83,male,Australia,AUS,0.0,North America,self-made finance,4.7,Financial,True,Real Estate,not inherited,True,False
+Horst Paulmann,319,2014,1976,Hipermercados Jumbo,founder,supermarkets,new,79,male,Chile,CHL,0.0,Latin America,founder non-finance,4.7,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Sergio Mantegazza,319,2014,1928,Globus,relation,travel company,new,86,male,Switzerland,CHE,0.0,Europe,inherited,4.7,0,True,Other,father,False,False
+Shari Arison,319,2014,1972,Carnival Corporation,relation,banking,new,56,female,Israel,ISR,0.0,Middle East/North Africa,inherited,4.7,Non-Traded Sectors,False,"Retail, Restaurant",father,False,False
+Diane Hendricks,325,2014,1982,ABC Supply,founder,roofing,new,67,female,United States,USA,0.0,North America,founder non-finance,4.6,Non-Traded Sectors,True,Constrution,not inherited,True,False
+Mike Adenuga,325,2014,1990,Conoil/Globacom,founder,oil/telecommunications,new,60,male,Nigeria,NGA,0.0,Sub-Saharan Africa,privatized and resources,4.6,Non-Traded Sectors,False,Media,not inherited,True,True
+Pierre Bellon,325,2014,1960,Sodexo,founder,catering,new,84,male,France,FRA,0.0,Europe,founder non-finance,4.6,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+David Sun,328,2014,1987,Kingston Technology,founder,technology,new,62,male,United States,USA,0.0,North America,founder non-finance,4.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Dieter Schnabel,328,2014,1950,Helm AG,relation,chemicals,aquired,68,male,Germany,DEU,0.0,Europe,inherited,4.5,Traded Sectors,True,Non-consumer industrial,father,False,False
+James Dyson,328,2014,1993,Dyson,founder,vacuum cleaners,new,66,male,United Kingdom,GBR,0.0,Europe,founder non-finance,4.5,Traded Sectors,True,Consumer,not inherited,True,False
+Jay Y. Lee,328,2014,1938,Samsung,relation,electronics,new,45,male,South Korea,KOR,0.0,East Asia,inherited,4.5,New Sectors,True,Technology-Computer,3rd generation,False,False
+John A. Sobrato,328,2014,1979,Sobrato Organization,founder,real estate,new,74,male,United States,USA,0.0,North America,self-made finance,4.5,Financial,True,Real Estate,not inherited,True,False
+John Tu,328,2014,1987,Kingston Technology,founder,technology,new,73,male,United States,USA,0.0,North America,founder non-finance,4.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Kirk Kerkorian,328,2014,1924,MGM Grand,investor,real estate,aquired,96,male,United States,USA,0.0,North America,self-made finance,4.5,Financial,True,Real Estate,not inherited,False,False
+Lynn Schusterman,328,2014,1971,Samson Investment Company,relation,oil and gas,new,75,female,United States,USA,0.0,North America,inherited,4.5,Resource Related,True,Energy,spouse/widow,False,False
+Majid Al Futtaim,328,2014,1995,Majid Al Futtaim,founder,retail,new,0,male,United Arab Emirates,ARE,0.0,Middle East/North Africa,self-made finance,4.5,Financial,False,Real Estate,not inherited,True,False
+Michael Herz,328,2014,1949,Maxingvest AG,relation,coffee,new,70,male,Germany,DEU,0.0,Europe,inherited,4.5,Traded Sectors,True,Consumer,father,False,False
+Trevor Rees-Jones,328,2014,1994,Chief Oil and Gas ,founder,oil,new,62,male,United States,USA,0.0,North America,privatized and resources,4.5,Resource Related,True,Energy,not inherited,True,False
+Wolfgang Herz,328,2014,1949,Maxingvest AG,relation,coffee,new,63,male,Germany,DEU,0.0,Europe,inherited,4.5,Traded Sectors,True,Consumer,father,False,False
+Barbara Carlson Gage,340,2014,1938,Carlson Inc,relation,hospitality,new,71,female,United States,USA,0.0,North America,inherited,4.4,Financial,True,Real Estate,father,False,False
+Guenter Herz & Family,340,2014,1949,Maxingvest AG,relation,coffee,new,73,male,Germany,DEU,0.0,Europe,inherited,4.4,Traded Sectors,True,Consumer,father,False,False
+Kelcy Warren,340,2014,1994,Energy Transfer Partners,Chairman and Chief Executive Officer,gas and propane,new,58,male,United States,USA,0.0,North America,executive,4.4,Traded Sectors,True,Non-consumer industrial,not inherited,False,False
+Luo Jye,340,2014,1967,Maxxis,founder,tires,new,88,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,4.4,Traded Sectors,False,Consumer,not inherited,True,False
+Marilyn Carlson Nelson,340,2014,1938,Carlson Inc,relation,hospitality,new,74,female,United States,USA,0.0,North America,inherited,4.4,Financial,True,Real Estate,father,False,False
+Dan Olsson,345,2014,1939,Stena Sphere,relation,shipping,new,67,male,Sweden,SWE,0.0,Europe,inherited,4.3,Financial,True,Diversified financial,father,False,False
+Emanuele (Lino) Saputo,345,2014,1954,Saputo Inc,relation,cheese,new,77,male,Canada,CAN,0.0,North America,inherited,4.3,Traded Sectors,True,Consumer,father,False,False
+Guo Guangchang,345,2014,1992,Fosun Group,founder,investment,new,47,male,China,CHN,0.0,East Asia,self-made finance,4.3,Financial,False,Diversified financial,not inherited,True,False
+Lee Shin Cheng,345,2014,1969,IOI Group,founder and chairman,palm oil/real estate,new,74,male,Malaysia,MYS,0.0,East Asia,privatized and resources,4.3,Resource Related,False,Mining and metals,not inherited,True,False
+Liang Wengen,345,2014,1989,Sany Heavy Industry,founder,heavy manufacturing,new,57,male,China,CHN,0.0,East Asia,founder non-finance,4.3,Traded Sectors,False,Non-consumer industrial,not inherited,True,False
+"Paul Tudor Jones, II.",345,2014,1980,Tudor Investment Corporation,founder,hedge funds,new,59,male,United States,USA,0.0,North America,self-made finance,4.3,Financial,True,Hedge funds,not inherited,True,False
+Sam Zell,345,2014,1968,Equity Group Investments,founder,real estate,new,72,male,United States,USA,0.0,North America,self-made finance,4.3,Financial,True,Real Estate,not inherited,True,False
+Samvel Karapetyan,345,2014,1999,Tashir Group,founder,real estate,new,48,male,Russia,RUS,0.0,Europe,founder non-finance,4.3,Financial,False,Other,not inherited,True,False
+Wang Chuanfu,345,2014,1995,BYD Company,founder,mobile phone batteries,new,48,male,China,CHN,0.0,East Asia,founder non-finance,4.3,Traded Sectors,False,Consumer,not inherited,True,False
+Akira Mori,354,2014,1959,Mori Building,relation,construction,new,77,male,Japan,JPN,0.0,East Asia,inherited,4.2,Financial,True,Real Estate,father,False,False
+Bernard Ecclestone,354,2014,1978,Formula One Group,investor and  CEO,racing,aquired,83,male,United Kingdom,GBR,0.0,Europe,executive,4.2,0,True,Other,not inherited,False,False
+Elizabeth Mohn,354,2014,1835,Bertelsmann,relation,media,new,73,female,Germany,DEU,0.0,Europe,inherited,4.2,Non-Traded Sectors,True,Media,spouse/widow,False,False
+Enrique Razon,354,2014,1940,International Containter Terminal Services,relation,port containers,new,54,male,Philippines,PHL,0.0,East Asia,inherited,4.2,Financial,False,Real Estate,father,False,False
+Friede Springer,354,2014,1946,Axel Sbringer AG,relation,publishing,new,71,female,Germany,DEU,0.0,Europe,inherited,4.2,Non-Traded Sectors,True,Media,spouse/widow,False,False
+Jeronimo Arango,354,2014,1958,Aurrera,founder,supermarkets,new,88,male,Mexico,MEX,0.0,Latin America,founder non-finance,4.2,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Leonard Stern,354,2014,1926,Hartz Group,relation,"pet supplies, real estate",new,75,male,United States,USA,0.0,North America,inherited,4.2,Financial,True,Real Estate,father,False,False
+Lin Rong San,354,2014,1989,Union Bank of Taiwan,founder,banking/publishing,new,74,male,Taiwan,Taiwan,0.0,East Asia,self-made finance,4.2,Financial,False,Real Estate,not inherited,True,False
+Malcolm Glazer,354,2014,1984,First Allied Corporation,founder,"investments/real estate, sports teams",new,85,male,United States,USA,0.0,North America,founder non-finance,4.2,Traded Sectors,True,Consumer,not inherited,True,False
+Ralph Dommermuth,354,2014,1988,United Internet,founder,internet provider,new,50,male,Germany,DEU,0.0,Europe,founder non-finance,4.2,New Sectors,True,Technology-Computer,not inherited,True,False
+Ted Lerner,354,2014,1952,Lerner Enterprises,founder,real estate,new,88,male,United States,USA,0.0,North America,self-made finance,4.2,Financial,True,Real Estate,not inherited,True,False
+Wang Wenyin,354,2014,1994,Amer International Group,owner,copper/mining,new,46,male,China,CHN,0.0,East Asia,privatized and resources,4.2,Resource Related,False,Mining and metals,not inherited,False,False
+William Ding,354,2014,1997,NetEase,founder and CEO,internet,new,42,male,China,CHN,0.0,East Asia,founder non-finance,4.2,New Sectors,False,Technology-Computer,not inherited,True,False
+Anthony Bamford,367,2014,1945,JCB,relation,"heavy equiptment (excavators, backhoes and tractors)",new,68,male,United Kingdom,GBR,0.0,Europe,inherited,4.1,Non-Traded Sectors,True,Constrution,father,False,False
+Barry Lam,367,2014,1988,Quanta Computer,founder,laptops,new,64,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,4.1,New Sectors,False,Technology-Computer,not inherited,True,False
+Beny Steinmetz,367,2014,1940,Steinmetz Diamond Group and BSGR,relation,diamonds,new,57,male,Israel,ISR,0.0,Middle East/North Africa,inherited,4.1,Resource Related,False,Mining and metals,father,False,True
+Eduardo Saverin,367,2014,2004,Facebook,founder,internet,new,31,male,Brazil,BRA,0.0,Latin America,founder non-finance,4.1,New Sectors,False,Technology-Computer,not inherited,True,False
+Francisco Ivens de Sa Dias Branco,367,2014,1927,M. Dias Branco S.A.,relation,food production,new,77,male,Brazil,BRA,0.0,Latin America,executive,4.1,Traded Sectors,False,Consumer,not inherited,False,False
+Ingvar Kamprad,367,2014,1943,IKEA,founder,furniture,new,87,male,Sweden,SWE,0.0,Europe,founder non-finance,4.1,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Nancy Walton Laurie,367,2014,1962,Walmart,relation, retail, new,62,female,United States,USA,0.0,North America,inherited,4.1,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Shahid Khan,367,2014,1956,Flex-N-Gate,owner,auto parts,aquired,63,male,United States,USA,0.0,North America,executive,4.1,Traded Sectors,True,Consumer,not inherited,False,False
+Arkady Rotenberg,375,2014,1930,"SGM Group, Mostotrest, TPS Avia",owner,construction,"new, privitization",62,male,Russia,RUS,0.0,Europe,privatized and resources,4.0,Non-Traded Sectors,False,Constrution,not inherited,False,True
+Bertil Hult,375,2014,1977,EF Education,founder,"education, language schools",new,73,male,Sweden,SWE,0.0,Europe,founder non-finance,4.0,0,True,Other,not inherited,True,False
+Chairul Tanjung,375,2014,1987,Para Group (aka CT Corp),founder,investment banking,new,51,male,Indonesia,IDN,0.0,East Asia,privatized and resources,4.0,Financial,False,Diversified financial,not inherited,True,True
+Curt Engelhorn,375,2014,1865,BASF/Boehringer Mannheim/DePuy,relation,pharmaceuticals,new,87,male,Germany,DEU,0.0,Europe,inherited,4.0,New Sectors,True,Technology-Medical,4th generation,False,False
+David & Frederick Barclay,375,2014,1968,Press Holdings,founder,media,new,80,male,United Kingdom,GBR,0.0,Europe,founder non-finance,4.0,Non-Traded Sectors,True,Media,not inherited,True,False
+Erich Kellerhals,375,2014,1963,Media Markt,founder,retail,new,75,male,Germany,DEU,0.0,Europe,founder non-finance,4.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Gustaf Douglas,375,2014,1984,Investment AB Latour,founder,security ,new,76,male,Sweden,SWE,0.0,Europe,founder non-finance,4.0,0,True,Other,not inherited,True,False
+Gustavo Cisneros,375,2014,1929,Cisneros Group,relation,media,new,68,male,Venezuela,VEN,0.0,Latin America,inherited,4.0,Non-Traded Sectors,False,Media,father,False,False
+John Morris,375,2014,1972,Bass Pro Shops,founder,sports retail,new,65,male,United States,USA,0.0,North America,founder non-finance,4.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Lars Larsen,375,2014,1979,JYSK,founder and CEO,retail,new,65,male,Denmark,DEN,0.0,Europe,founder non-finance,4.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Lei Jun,375,2014,2010,Xiaomi Tech,founder,technology,new,44,male,China,CHN,0.0,East Asia,founder non-finance,4.0,Traded Sectors,False,Consumer,not inherited,True,False
+Randal Kirk,375,2014,1984,General Injectables and Vaccines/Third Security LLC,founder,biotech investing,new,60,male,United States,USA,0.0,North America,founder non-finance,4.0,New Sectors,True,Technology-Medical,not inherited,True,False
+Wang Wei,375,2014,1993,S.F. Express,founder,express delivery services,new,0,male,China,CHN,0.0,East Asia,founder non-finance,4.0,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Bernard (Barry) Sherman,388,2014,1959,Empire Laboratories,relation,pharmaceuticals,new,72,male,Canada,CAN,0.0,North America,inherited,3.9,New Sectors,True,Technology-Medical,father,False,False
+Daniel Och,388,2014,1994,Och-Ziff Capital Management Group,"founder, chairman, ceo",hedge funds,new,53,male,United States,USA,0.0,North America,self-made finance,3.9,Financial,True,Hedge funds,not inherited,True,False
+Donald Trump,388,2014,1920,The Trump Organization,relation,real estate,new,67,male,United States,USA,0.0,North America,inherited,3.9,Non-Traded Sectors,True,Media,father,False,False
+Heinz-Georg Baus,388,2014,1960,Bauhaus,founder,home improvement retail,new,80,male,Germany,DEU,0.0,Europe,founder non-finance,3.9,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+"John Gokongwei, Jr.",388,2014,1954,JG Summit Holdings,founder,"manufacturing, real estate, aviation",new,86,male,Philippines,PHL,0.0,East Asia,self-made finance,3.9,Financial,False,Diversified financial,not inherited,True,False
+Martha Ingram,388,2014,1946,Ingram Industries,relation,transportation,new,78,female,United States,USA,0.0,North America,inherited,3.9,Non-Traded Sectors,True,"Retail, Restaurant",spouse/widow,False,False
+Riley Bechtel,388,2014,1898,Bechtel Corporation,relation and chairman,construction,new,61,male,United States,USA,0.0,North America,inherited,3.9,Non-Traded Sectors,True,Constrution,4th generation,False,False
+"Stephen Bechtel, Jr.",388,2014,1898,Bechtel Corporation,relation,construction,new,88,male,United States,USA,0.0,North America,inherited,3.9,Non-Traded Sectors,True,Constrution,4th generation,False,False
+Alain Merieux,396,2014,1897,Institut Merieux,relation,pharmaceuticals,new,76,male,France,FRA,0.0,Europe,inherited,3.8,New Sectors,True,Technology-Medical,3rd generation,False,False
+Alexander Abramov,396,2014,1992,EvrazHolding,Chairman,steel ,aquired,55,male,Russia,RUS,0.0,Europe,privatized and resources,3.8,Resource Related,False,Non-consumer industrial,not inherited,False,False
+Andreas von Bechtolsheim,396,2014,1982,Sun Microsystems,founder,microchips,new,58,male,Germany,DEU,0.0,Europe,founder non-finance,3.8,New Sectors,True,Technology-Computer,not inherited,True,False
+Jeffrey Skoll,396,2014,1995,Ebay,president,e-commerce,new,49,male,United States,USA,0.0,North America,executive,3.8,New Sectors,True,Technology-Computer,not inherited,False,False
+Mark Shoen,396,2014,1945,U-haul,relation,self storage,new,62,male,United States,USA,0.0,North America,inherited,3.8,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Mitchell Rales,396,2014,1969,Danaher,founder,venture capitalist,new,57,male,United States,USA,0.0,North America,founder non-finance,3.8,Traded Sectors,True,Technology-Medical,not inherited,True,False
+Odd Reitan,396,2014,1972,Reitan Group,founder,groceries,new,62,male,Norway,NOR,0.0,Europe,founder non-finance,3.8,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Peter Hargreaves,396,2014,1981,Hargreaves Lansdown,founder,financial services,new,67,male,United Kingdom,GBR,0.0,Europe,self-made finance,3.8,Financial,True,Money Management,not inherited,True,False
+Steve Wynn,396,2014,1973,Wynn Resorts (formarly Mirage Resorts),founder,casinos,new,72,male,United States,USA,0.0,North America,self-made finance,3.8,Financial,True,Real Estate,not inherited,True,False
+Uday Kotak,396,2014,1985,Kotak Mahindra Bank,founder,banking,new,54,male,India,IND,0.0,South Asia,self-made finance,3.8,Financial,False,Money Management,not inherited,True,False
+Walter Faria,396,2014,1994,Grupo Petropolis,owner,beer,aquired,58,male,Brazil,BRA,0.0,Latin America,executive,3.8,Traded Sectors,False,Consumer,not inherited,False,False
+William Koch,396,2014,1940,Koch industries,relation,  Oil refining,new,73,male,United States,USA,0.0,North America,inherited,3.8,Resource Related,True,Energy,father,False,False
+Aloys Wobben,408,2014,1984,Enercon,founder,wind energy,new,62,male,Germany,DEU,0.0,Europe,privatized and resources,3.7,Resource Related,True,Energy,not inherited,True,False
+Axel Oberwelland,408,2014,1903,Storck,relation,candy,new,47,male,Germany,DEU,0.0,Europe,inherited,3.7,Traded Sectors,True,Consumer,4th generation,False,False
+Charles Dolan,408,2014,1972,Cablevision and HBO,founder,media,new,87,male,United States,USA,0.0,North America,founder non-finance,3.7,Non-Traded Sectors,True,Media,not inherited,True,False
+Daniel Gilbert,408,2014,1985,Quicken Loans,founder,real estate,new,52,male,United States,USA,0.0,North America,self-made finance,3.7,Financial,True,Money Management,not inherited,True,False
+Gong Hongjia,408,2014,2001,Hikvision,owner and vice chair,security equipment,new,49,male,Hong Kong,HKG,0.0,East Asia,self-made finance,3.7,Financial,False,Diversified financial,not inherited,False,False
+Guenther Fielmann,408,2014,1972,Fielmann AG,founder,glasses,new,74,male,Germany,DEU,0.0,Europe,founder non-finance,3.7,0,True,Other,not inherited,True,False
+Igor Kesaev,408,2014,1991,Mercury Company,founder,cigarettes,new,47,male,Russia,RUS,0.0,Europe,privatized and resources,3.7,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,True
+Isabel dos Santos,408,2014,1997,Unitel Interneational Holdings,founder,telecom/investments,new,40,female,Angola,AGO,0.0,Sub-Saharan Africa,privatized and resources,3.7,Financial,False,Diversified financial,not inherited,True,True
+Jiang Bin,408,2014,2001,GoerTek,founder,electronic componants,new,47,male,China,CHN,0.0,East Asia,founder non-finance,3.7,New Sectors,False,Technology-Computer,not inherited,True,False
+John Sall,408,2014,1976,SAS institute,founder,software,new,65,male,United States,USA,0.0,North America,founder non-finance,3.7,New Sectors,True,Technology-Computer,not inherited,True,False
+Joseph Tsai,408,2014,1999,Alibaba,founder/vice chairman,e-commerce,new,50,male,Canada,CAN,0.0,North America,executive,3.7,New Sectors,True,Technology-Computer,not inherited,True,False
+Karen Pritzker,408,2014,1957,Hyatt,relation,hotels,aquired,56,female,United States,USA,0.0,North America,inherited,3.7,Financial,True,Real Estate,father,False,False
+Martin & Olivier Bouygues,408,2014,1952,Bouygues S.A.,relation,construction,new,0,male,France,FRA,0.0,Europe,inherited,3.7,Non-Traded Sectors,True,Constrution,father,False,False
+Michael Stoschek,408,2014,1919,Brose,relation,auto parts,new,66,male,Germany,DEU,0.0,Europe,inherited,3.7,Traded Sectors,True,Consumer,3rd generation,False,False
+Murat Ulker,408,2014,1944,Yildiz Holding,relation,food products,new,54,male,Turkey,TUR,0.0,Middle East/North Africa,inherited,3.7,Traded Sectors,False,Consumer,father,False,False
+Nathan Kirsh,408,2014,1990,Jetro Holdings,investor,retail,aquired,82,male,Swaziland,SWZ,0.0,Sub-Saharan Africa,executive,3.7,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,False,False
+Niels Peter Louis-Hansen,408,2014,1957,Coloplast,relation,medical devices,new,66,male,Denmark,DEN,0.0,Europe,inherited,3.7,New Sectors,True,Technology-Medical,father,False,False
+Ronald Lauder,408,2014,1946,Est?Lauder,relation,makeup,new,70,male,United States,USA,0.0,North America,inherited,3.7,Traded Sectors,True,Consumer,father,False,False
+Wu Yajun,408,2014,1995,Longfor Properties,founder,real estate,new,50,female,China,CHN,0.0,East Asia,privatized and resources,3.7,Financial,False,Real Estate,not inherited,True,True
+Zhang Jindong,408,2014,1990,Suning Group,founder/president,"retail, home appliances",new,50,male,China,CHN,0.0,East Asia,founder non-finance,3.7,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Zhang Xin,408,2014,1995,SOHO China,founder,real estate,new,48,female,China,CHN,0.0,East Asia,self-made finance,3.7,Financial,False,Real Estate,not inherited,True,False
+Vanich Chaiyawan,429,2014,1942,Thai Life,Chairman,life insurance,new,0,male,Thailand,THA,0.0,East Asia,self-made finance,3.7,Financial,False,Money Management,not inherited,False,False
+David Shaw,430,2014,1988,D.E. Shaw & Co,founder,hedge funds,new,62,male,United States,USA,0.0,North America,self-made finance,3.6,Financial,True,Hedge funds,not inherited,True,False
+God Nisanov,430,2014,0,Kiyevskaya Ploshad,founder,real estate,,41,male,Russia,RUS,0.0,Europe,self-made finance,3.6,Financial,False,Real Estate,not inherited,True,False
+Ian & Richard Livingstone,430,2014,1987,London & Regional Properties,founder,real estate,new,0,male,United Kingdom,GBR,0.0,Europe,self-made finance,3.6,Financial,True,Real Estate,not inherited,True,False
+J. Christopher Reyes,430,2014,1976,Reyes Holdings,ceo,beer and food distribution,aquired,60,male,United States,USA,0.0,North America,executive,3.6,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Jan Kulczyk,430,2014,1988,Kulczyk Investments,founder,"telecom, oil, beer",privatization,64,male,Poland,POL,0.0,Europe,privatized and resources,3.6,Non-Traded Sectors,False,Media,not inherited,True,True
+Jerry Speyer,430,2014,1978,Tishman Speyer,founder,real estate,new,73,male,United States,USA,0.0,North America,self-made finance,3.6,Financial,True,Real Estate,not inherited,True,False
+Jude Reyes,430,2014,1976,Reyes Holdings,ceo,beer and food distribution,aquired,58,male,United States,USA,0.0,North America,executive,3.6,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Maria-Elisabeth Schaeffler,430,2014,1946,Schaeffler Group,relation,roller bearings,new,72,female,Germany,DEU,0.0,Europe,inherited,3.6,Traded Sectors,True,Non-consumer industrial,spouse/widow,False,False
+Michael Platt,430,2014,2000,BlueCrest Capital Management,founder,hedge funds,new,45,male,United Kingdom,GBR,0.0,Europe,self-made finance,3.6,Financial,True,Hedge funds,not inherited,True,False
+Reid Hoffman,430,2014,2002,LinkedIn,founder,internet,new,46,male,United States,USA,0.0,North America,founder non-finance,3.6,New Sectors,True,Technology-Computer,not inherited,True,False
+Sheldon Solow,430,2014,1974,Solow Building Company,founder,real estate,aquired,85,male,United States,USA,0.0,North America,self-made finance,3.6,Financial,True,Real Estate,not inherited,True,False
+Steven Rales,430,2014,1979,Danaher,founder,venture capitalist,new,62,male,United States,USA,0.0,North America,founder non-finance,3.6,Traded Sectors,True,Non-consumer industrial,not inherited,True,False
+Steven Udvar-Hazy,430,2014,1973,International Lease Finance Corporation,founder,aircraft leasing,new,68,male,United States,USA,0.0,North America,founder non-finance,3.6,0,True,Other,not inherited,True,False
+Zarakh Iliev,430,2014,0,,founder,real estate,,47,male,Russia,RUS,0.0,Europe,self-made finance,3.6,Financial,False,Real Estate,not inherited,True,False
+Zhang Shiping,430,2014,1994,China Hongqiao,founder,aluminum,new,67,male,China,CHN,0.0,East Asia,privatized and resources,3.6,Resource Related,False,Mining and metals,not inherited,True,False
+Adi Godrej,446,2014,1897,Godrej Group,relation,security,new,71,male,India,IND,0.0,South Asia,inherited,3.5,Traded Sectors,False,Consumer,3rd generation,False,False
+Andreas Struengmann,446,2014,1986,Hexal AG,founder,pharmaceuticals,new,64,male,Germany,DEU,0.0,Europe,founder non-finance,3.5,New Sectors,True,Technology-Medical,not inherited,True,False
+Bernard Marcus,446,2014,1979,Home Depot,founder,home improvement retail,new,84,male,United States,USA,0.0,North America,founder non-finance,3.5,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Evan Williams,446,2014,2006,Twitter,founder,internet,new,41,male,United States,USA,0.0,North America,founder non-finance,3.5,New Sectors,True,Technology-Computer,not inherited,True,False
+George Bishop,446,2014,1981,GeoSouthern,founder,oil and gas,new,77,male,United States,USA,0.0,North America,privatized and resources,3.5,Resource Related,True,Energy,not inherited,True,False
+"H. Ross Perot, Sr.",446,2014,1962,Electronic Data Systems,founder,data processing,new,83,male,United States,USA,0.0,North America,founder non-finance,3.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Jamshyd Godrej,446,2014,1897,Godrej Group,relation,security,new,65,male,India,IND,0.0,South Asia,inherited,3.5,Traded Sectors,False,Consumer,3rd generation,False,False
+Keiichiro Takahara,446,2014,1961,Unicharm,founder,diapers,new,82,male,Japan,JPN,0.0,East Asia,founder non-finance,3.5,Traded Sectors,True,Consumer,not inherited,True,False
+Leon G. Cooperman,446,2014,1991,Omega Advisors,founder,asset management,new,70,male,United States,USA,0.0,North America,self-made finance,3.5,Financial,True,Hedge funds,not inherited,True,False
+Lorenzo Mendoza,446,2014,1941,Empresas Polar,relation,beer,new,48,male,Venezuela,VEN,0.0,Latin America,inherited,3.5,Traded Sectors,False,Consumer,father,False,False
+Lu Guanqiu,446,2014,1969,Wanxiang Group,founder,automotive parts,new,69,male,China,CHN,0.0,East Asia,self-made finance,3.5,Financial,False,Diversified financial,not inherited,True,False
+Masatoshi Ito,446,2014,1961,Ito-Yokado,founder,retail,new,89,male,Japan,JPN,0.0,East Asia,founder non-finance,3.5,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Prince Sultan bin Mohammed bin Saud Al Kabeer,446,2014,1997,Almarai,founder,dairy,new,60,male,Saudi Arabia,SAU,0.0,Middle East/North Africa,privatized and resources,3.5,Traded Sectors,False,Consumer,not inherited,True,True
+Rosa Anna Magno Garavoglia,446,2014,1860,Gruppo Campari,relation,spirits,new,0,female,Italy,ITA,0.0,Europe,inherited,3.5,Traded Sectors,True,Consumer,spouse/widow,False,False
+Sri Prakash Lohia,446,2014,1973,Indorama Corporation,founder,petrochemicals and textiles,new,61,male,Indonesia,IDN,0.0,East Asia,founder non-finance,3.5,Traded Sectors,False,Non-consumer industrial,not inherited,True,False
+Thomas Struengmann,446,2014,1986,Hexal AG,founder,pharmaceuticals,new,64,male,Germany,DEU,0.0,Europe,founder non-finance,3.5,New Sectors,True,Technology-Medical,not inherited,True,False
+Yvonne Bauer,446,2014,1875,Bauer Media Group,relation,media,new,36,female,Germany,DEU,0.0,Europe,inherited,3.5,Non-Traded Sectors,True,Media,5th generation or longer,False,False
+Zygmunt Solorz-Zak,446,2014,1992,Polsat,founder,television,new,57,male,Poland,POL,0.0,Europe,founder non-finance,3.5,Non-Traded Sectors,False,Media,not inherited,True,False
+Andrei Guriev,466,2014,1929,Apatit,chairman,fertilizer,privatization,53,male,Russia,RUS,0.0,Europe,privatized and resources,3.4,Traded Sectors,False,Consumer,not inherited,False,True
+Chung Eui-Sun,466,2014,1967,Hyundai,relation/vice chairman,cars,new,43,male,South Korea,KOR,0.0,East Asia,inherited,3.4,Traded Sectors,True,Consumer,3rd generation,False,False
+Daniela Herz,466,2014,1949,Maxingvest AG,relation,coffee,new,60,female,Germany,DEU,0.0,Europe,inherited,3.4,Traded Sectors,True,Consumer,father,False,False
+"Edward Roski, Jr.",466,2014,1948,Majestic Realty Co.,relation,real estate,new,75,male,United States,USA,0.0,North America,inherited,3.4,Financial,True,Real Estate,father,False,False
+Fredrik Lundberg,466,2014,1944,LE Lundbergforetagen AB,relation,construction,new,62,male,Sweden,SWE,0.0,Europe,inherited,3.4,Financial,True,Real Estate,father,False,False
+Haim Saban,466,2014,1988,Saban Entertainment,founder,media,new,69,male,United States,USA,0.0,North America,founder non-finance,3.4,Non-Traded Sectors,True,Media,not inherited,True,False
+Han Chang-Woo,466,2014,1957,Maruhan,"Chairman, CEO",gaming,new,83,male,Japan,JPN,0.0,East Asia,founder non-finance,3.4,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Jim Davis,466,2014,1972,New Balance,Chairman,shoes,aquired,70,male,United States,USA,0.0,North America,executive,3.4,Traded Sectors,True,Consumer,not inherited,False,False
+John Doerr,466,2014,1972,Kleinter Perkins Caufield & Byers,employee,venture capitalist,new,62,male,United States,USA,0.0,North America,self-made finance,3.4,Financial,True,Venture Capital,not inherited,False,False
+John Gandel,466,2014,1939,Chadstone Shopping Center,relation,real estate,aquired,79,male,Australia,AUS,0.0,North America,inherited,3.4,Financial,True,Real Estate,father,False,False
+Lin Yu-lin,466,2014,1965,Hong Tai Group,founder,real estate,new,78,male,Taiwan,Taiwan,0.0,East Asia,self-made finance,3.4,Financial,False,Real Estate,not inherited,True,False
+Rafael Del Pino y Calvo-Sotelo,466,2014,1952,Ferrovial,relation,construction,new,55,male,Spain,ESP,0.0,Europe,inherited,3.4,Non-Traded Sectors,True,Constrution,father,False,False
+Ronda Stryker,466,2014,1941,Stryker Corporation,relation,medical supplies,new,59,female,United States,USA,0.0,North America,inherited,3.4,New Sectors,True,Technology-Medical,3rd generation,False,False
+Steven Spielberg,466,2014,1994,DreamWorks,founder,movies,new,67,male,United States,USA,0.0,North America,founder non-finance,3.4,Non-Traded Sectors,True,Media,not inherited,True,False
+Sun Guangxin,466,2014,1989,Xinjiang Guanghui Industry Investment Group,founder,energy,new,51,male,China,CHN,0.0,East Asia,self-made finance,3.4,Financial,False,Diversified financial,not inherited,True,False
+Tamara Gustavson,466,2014,1972,Public Storage,relation,self storage,new,52,female,United States,USA,0.0,North America,inherited,3.4,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Wolfgang Marguerre,466,2014,1983,Octapharma,founder,biopharmaceutical,new,73,male,Germany,DEU,0.0,Europe,founder non-finance,3.4,New Sectors,True,Technology-Medical,not inherited,True,False
+Aloysio de Andrade Faria,483,2014,1925,Banco Real,relation,banking,new,93,male,Brazil,BRA,0.0,Latin America,inherited,3.3,Financial,False,Money Management,father,False,False
+Antti Herlin,483,2014,1910,Kone Corporation,relation,"elevators, escalators, engineering",aquired,57,male,Finland,FIN,0.0,Europe,inherited,3.3,Traded Sectors,True,Non-consumer industrial,4th generation,False,False
+Clayton Riddell,483,2014,1978,Paramount Resources,founder,petroleum,new,76,male,Canada,CAN,0.0,North America,privatized and resources,3.3,Resource Related,True,Energy,not inherited,True,False
+Daryl Katz,483,2014,1991,Katz Group,Chairman and Chief Executive Officer,drug stores,franchise rights,52,male,Canada,CAN,0.0,North America,executive,3.3,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+David Consunji,483,2014,1954,DMCI,founder,construction,new,92,male,Philippines,PHL,0.0,East Asia,founder non-finance,3.3,Non-Traded Sectors,False,Constrution,not inherited,True,False
+Doris Fisher,483,2014,1969,The Gap,founder,clothing ,new,82,female,United States,USA,0.0,North America,founder non-finance,3.3,Traded Sectors,True,Consumer,not inherited,True,False
+Francis Choi,483,2014,1972,Early Light International,founder,toys,new,66,male,Hong Kong,HKG,0.0,East Asia,self-made finance,3.3,Financial,False,Real Estate,not inherited,True,False
+Fu Liquan,483,2014,2001,Zhejiang Dahua Technology,chairman,security and surveillance technology,new,46,male,China,CHN,0.0,East Asia,executive,3.3,New Sectors,False,Technology-Computer,not inherited,False,False
+Israel Englander,483,2014,1989,Millennium Management LLC,founder,hedge funds,new,65,male,United States,USA,0.0,North America,self-made finance,3.3,Financial,True,Hedge funds,not inherited,True,False
+Jean Pierre Cayard,483,2014,1936,La Martiniquaise,relation,wine and spirits,new,71,male,France,FRA,0.0,Europe,inherited,3.3,Traded Sectors,True,Consumer,father,False,False
+Marc Benioff,483,2014,1999,salesforce.com,founder,cloud computing,new,49,male,United States,USA,0.0,North America,founder non-finance,3.3,New Sectors,True,Technology-Computer,not inherited,True,False
+Matthias Reimann-Andersen,483,2014,1923,Benckiser,relation,consumer goods,aquired,48,male,Germany,DEU,0.0,Europe,inherited,3.3,Traded Sectors,True,Consumer,father,False,False
+Mikhail Gutseriev,483,2014,2002,Russneft,owner,oil/investments,new,55,male,Russia,RUS,0.0,Europe,privatized and resources,3.3,Resource Related,False,Energy,not inherited,False,False
+Otto Happel,483,2014,1920,GEA Group,relation,food and energy processess,new,66,male,Germany,DEU,0.0,Europe,inherited,3.3,0,True,Other,father,False,False
+Phillip Frost,483,2014,1972,Opko Health,Chairman and Chief Executive Officer,pharmaceuticals,aquired,77,male,United States,USA,0.0,North America,executive,3.3,New Sectors,True,Technology-Medical,not inherited,False,False
+Renate Reimann-Haas,483,2014,1923,Benckiser,relation,consumer goods,aquired,62,female,Germany,DEU,0.0,Europe,inherited,3.3,Traded Sectors,True,Consumer,father,False,False
+Renzo Rosso,483,2014,1978,Diesel,founder,fashion,new,58,male,Italy,ITA,0.0,Europe,founder non-finance,3.3,Traded Sectors,True,Consumer,not inherited,True,False
+Samuel Yin,483,2014,0,Ruentex Group,,"retail, financial services, real estate",,63,male,Taiwan,Taiwan,0.0,East Asia,,3.3,Financial,False,Diversified financial,not inherited,False,False
+Sarik Tara,483,2014,1957,Enka insaat ve Sanayi,founder,construction,new,83,male,Turkey,TUR,0.0,Middle East/North Africa,founder non-finance,3.3,Non-Traded Sectors,False,Constrution,not inherited,True,False
+Stefan Reimann-Andersen,483,2014,1923,Benckiser,relation,consumer goods,aquired,50,male,Germany,DEU,0.0,Europe,inherited,3.3,Traded Sectors,True,Consumer,father,False,False
+Stephan Schmidheiny,483,2014,1912,Holcim,relation,construction,new,66,male,Switzerland,CHE,0.0,Europe,inherited,3.3,Financial,True,Diversified financial,4th generation,False,False
+Terrence Pegula,483,2014,1983,East Resources,founder,natural gas,new,63,male,United States,USA,0.0,North America,privatized and resources,3.3,Resource Related,True,Energy,not inherited,True,False
+Wolfgang Reimann,483,2014,1923,Benckiser,relation,consumer goods,aquired,61,male,Germany,DEU,0.0,Europe,inherited,3.3,Traded Sectors,True,Consumer,father,False,False
+"Austen Cargill, II.",506,2014,1865,Cargill,relation,food processing/commodities,new,63,male,United States,USA,0.0,North America,inherited,3.2,Financial,True,Money Management,3rd generation,False,False
+Christoffel Wiese,506,2014,1979,Shoprite,Exectuitve Director,consumer retail,aquired,72,male,South Africa,ZAF,0.0,Sub-Saharan Africa,executive,3.2,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,False,False
+Desh Bandhu Gupta,506,2014,1968,Lupin Limited,founder,pharmaceuticals,new,76,male,India,IND,0.0,South Asia,founder non-finance,3.2,New Sectors,False,Technology-Medical,not inherited,True,False
+Frederick Smith,506,2014,1971,FedEx,founder,shipping,new,69,male,United States,USA,0.0,North America,founder non-finance,3.2,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+George Lindemann,506,2014,1972,"Vision Cable, Metro Mobile, Southern Union",Chairman and Chief Executive Officer,"media, pipelines",new,77,male,United States,USA,0.0,North America,self-made finance,3.2,Financial,True,Diversified financial,not inherited,False,False
+Gianluigi Aponte,506,2014,1970,MSC,founder,shipping,new,0,male,Switzerland,CHE,0.0,Europe,founder non-finance,3.2,0,True,Other,not inherited,True,False
+Heidi Horten,506,2014,1936,Horten AG,relation,retail,new,73,female,Austria,AUT,0.0,Europe,inherited,3.2,Non-Traded Sectors,True,"Retail, Restaurant",spouse/widow,False,False
+Issad Rebrab,506,2014,1971,CEVITAL,founder,"manufacturing (agriculture, steel, electronics)",new,70,male,Algeria,DZA,0.0,Middle East/North Africa,founder non-finance,3.2,Traded Sectors,False,Consumer,not inherited,True,False
+"James Cargill, II.",506,2014,1865,Cargill,relation,food processing/commodities,new,64,male,United States,USA,0.0,North America,inherited,3.2,Financial,True,Money Management,3rd generation,False,False
+"Julian Robertson, Jr.",506,2014,1980,Tiger Management Corp,founder,hedge funds,new,82,male,United States,USA,0.0,North America,self-made finance,3.2,Financial,True,Hedge funds,not inherited,True,False
+Liu Yonghao,506,2014,1982,New Hope Group,founder,animal feed,new,62,male,China,CHN,0.0,East Asia,founder non-finance,3.2,Traded Sectors,False,Consumer,not inherited,True,False
+Lu Xiangyang,506,2014,1995,BYD,vice chairman,automobiles,new,51,male,China,CHN,0.0,East Asia,executive,3.2,Traded Sectors,False,Consumer,not inherited,False,False
+Marianne Liebmann,506,2014,1865,Cargill,relation,food processing/commodities,new,60,female,United States,USA,0.0,North America,inherited,3.2,Financial,True,Money Management,3rd generation,False,False
+Rafaela Aponte,506,2014,1970,MSC,founder,shipping,new,0,female,Switzerland,CHE,0.0,Europe,founder non-finance,3.2,0,True,Other,not inherited,True,False
+Spiro Latsis,506,2014,1938,EFG International,relation,shipping,new,67,male,Greece,GRC,0.0,Europe,inherited,3.2,Financial,True,Money Management,father,False,False
+Victor Pinchuk,506,2014,1983,Interpipe,founder,pipelines,new,53,male,Ukraine,UKR,0.0,Europe,privatized and resources,3.2,Resource Related,False,Non-consumer industrial,not inherited,True,True
+Alexander Svetakov,520,2014,1993,Absolut,owner,"banking, real estate",new,46,male,Russia,RUS,0.0,Europe,self-made finance,3.1,Financial,False,Money Management,not inherited,False,False
+Andre Esteves,520,2014,2008,BTG Pactual,founder,banking,new,45,male,Brazil,BRA,0.0,Latin America,self-made finance,3.1,Financial,False,Money Management,not inherited,True,False
+Anthony Pritzker,520,2014,1957,Hyatt,relation,hotels,aquired,53,male,United States,USA,0.0,North America,inherited,3.1,Financial,True,Real Estate,father,False,False
+Antonio Ermirio de Moraes,520,2014,1919,Votorantim Group,relation,"metals, paper, cement",new,85,male,Brazil,BRA,0.0,Latin America,inherited,3.1,Financial,False,Diversified financial,father,False,False
+Archie Aldis Emmerson,520,2014,1949,Sierra Pacific Industries,founder,"lumber, real estate",new,84,male,United States,USA,0.0,North America,privatized and resources,3.1,Resource Related,True,Mining and metals,not inherited,True,False
+Daniel D'Aniello,520,2014,1987,Carlyle Group,founder,private equity,new,67,male,United States,USA,0.0,North America,self-made finance,3.1,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+David Azrieli,520,2014,1985,Azrieli Group,founder,shopping centers,new,91,male,Canada,CAN,0.0,North America,self-made finance,3.1,Financial,True,Real Estate,not inherited,True,False
+David Rubenstein,520,2014,1987,Carlyle Group,founder,private equity,new,64,male,United States,USA,0.0,North America,self-made finance,3.1,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Eddie & Sol Zakay,520,2014,0,Topland Group,founder,real estate,new,63,male,United Kingdom,GBR,0.0,Europe,self-made finance,3.1,Financial,True,Real Estate,not inherited,True,False
+Ermirio Pereira de Moraes,520,2014,1919,Votorantim Group,relation,"metals, paper, cement",new,81,male,Brazil,BRA,0.0,Latin America,inherited,3.1,Financial,False,Diversified financial,father,False,False
+Hans Peter Wild,520,2014,1931,?Rudolf WILD GmbH & Co. KG,relation,natural flavors,new,72,male,Germany,DEU,0.0,Europe,inherited,3.1,Traded Sectors,True,Consumer,father,False,False
+Isaac Perlmutter,520,2014,1998,Marvel Entertainment,CEO,media,aquired,71,male,United States,USA,0.0,North America,executive,3.1,Non-Traded Sectors,True,Media,not inherited,False,False
+James Jannard,520,2014,1975,"Oakley, Inc",founder,apparel and eyewear,new,64,male,United States,USA,0.0,North America,founder non-finance,3.1,Traded Sectors,True,Consumer,not inherited,True,False
+Jay Robert (J.B.) Pritzker,520,2014,1957,Hyatt,relation,hotels,aquired,49,male,United States,USA,0.0,North America,inherited,3.1,Financial,True,Real Estate,father,False,False
+"Jeremy Jacobs, Sr.",520,2014,1915,Delaware North Companies,relation,hospitality and food service,new,74,male,United States,USA,0.0,North America,inherited,3.1,Traded Sectors,True,Consumer,father,False,False
+Judy Faulkner,520,2014,1979,Epic Systems,founder,healthcare management,new,70,female,United States,USA,0.0,North America,founder non-finance,3.1,New Sectors,True,Technology-Medical,not inherited,True,False
+Maria Helena Moraes Scripilliti,520,2014,1919,Votorantim Group,relation,"metals, paper, cement",new,83,female,Brazil,BRA,0.0,Latin America,inherited,3.1,Financial,False,Diversified financial,father,False,False
+Mohamed Mansour,520,2014,1952,Mansour Group,relation,automobiles,new,66,male,Egypt,EGY,0.0,Middle East/North Africa,inherited,3.1,Financial,False,Diversified financial,father,False,False
+Mohammed Al Issa,520,2014,1979,Savola Group,shareholder,food processing,new,89,male,Saudi Arabia,SAU,0.0,Middle East/North Africa,,3.1,Financial,False,Diversified financial,not inherited,False,False
+Najib Mikati,520,2014,1982,Investcom,founder,telecommunications,new,58,male,Lebanon,LBN,0.0,Middle East/North Africa,privatized and resources,3.1,Non-Traded Sectors,False,Media,not inherited,True,True
+Peter Kellogg,520,2014,1931,"Spear, Leeds & Kellogg",relation,investment banking,new,71,male,United States,USA,0.0,North America,inherited,3.1,Financial,True,Diversified financial,father,False,False
+Roger Wang,520,2014,1992,Golden Eagle International Group,founder,retail,new,65,male,United States,USA,0.0,North America,founder non-finance,3.1,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Shi Yuzhu,520,2014,2005,Giant Interactive,founder,software,new,51,male,China,CHN,0.0,East Asia,founder non-finance,3.1,New Sectors,False,Technology-Computer,not inherited,True,False
+Stanley Druckenmiller,520,2014,1981,Duquesne Capital,founder,hedge funds,new,60,male,United States,USA,0.0,North America,self-made finance,3.1,Financial,True,Hedge funds,not inherited,True,False
+Stelios Haji-Ioannou,520,2014,1995,Easy Jet,founder,airline,new,47,male,Cyprus,CYP,0.0,Europe,founder non-finance,3.1,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Syed Mokhtar AlBukhary,520,2014,1911,MMC Corp./DRBHicom,owner,"rice trading, mining, infrastructure",privatization,62,male,Malaysia,MYS,0.0,East Asia,privatized and resources,3.1,Financial,False,Diversified financial,not inherited,False,True
+Taha Mikati,520,2014,1982,Investcom,founder,telecommunications,new,69,male,Lebanon,LBN,0.0,Middle East/North Africa,privatized and resources,3.1,Non-Traded Sectors,False,Media,not inherited,True,True
+Theo Mueller,520,2014,1896,Muller,relation,dairy products,new,74,male,Germany,DEU,0.0,Europe,executive,3.1,Traded Sectors,True,Consumer,not inherited,False,False
+Wang Yung-Tsai,520,2014,1954,Formosa Plastics,founder,petrochemicals,new,93,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,3.1,Traded Sectors,False,Non-consumer industrial,not inherited,True,False
+"William Conway, Jr.",520,2014,1987,Carlyle Group,founder,private equity,new,64,male,United States,USA,0.0,North America,self-made finance,3.1,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Yitzhak Tshuva,520,2014,1992,El-Ad Group,founder and chairman,real estate,new,65,male,Israel,ISR,0.0,Middle East/North Africa,self-made finance,3.1,Financial,False,Real Estate,not inherited,True,False
+Alexander Nesis,551,2014,1991,ICT Group,founder,private equity,new,51,male,Russia,RUS,0.0,Europe,privatized and resources,3.0,Resource Related,False,Mining and metals,not inherited,True,False
+"Amos Hostetter, Jr.",551,2014,1964,Continental Cablevision,founder,media,new,77,male,United States,USA,0.0,North America,founder non-finance,3.0,Non-Traded Sectors,True,Media,not inherited,True,False
+Anthony Pratt,551,2014,1948,Pratt Industries/Visy Industries,relation,paper,new,53,male,Australia,AUS,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,father,False,False
+Brian Acton,551,2014,2009,WhatsApp,founder,software,new,42,male,United States,USA,0.0,North America,founder non-finance,3.0,New Sectors,True,Technology-Computer,not inherited,True,False
+Edward Lampert,551,2014,1988,ESL Investment,founder,investment banking,new,51,male,United States,USA,0.0,North America,founder non-finance,3.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Fred DeLuca,551,2014,1965,Subway,founder,restaurant,new,66,male,United States,USA,0.0,North America,founder non-finance,3.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Friedhelm Loh,551,2014,1961,Loh Group,relation,industrial software,new,67,male,Germany,DEU,0.0,Europe,inherited,3.0,Traded Sectors,True,Non-consumer industrial,father,False,False
+H. Fisk Johnson,551,2014,1886,S. C. Johnson & Son,relation,cleaning supplies,new,55,male,United States,USA,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,5th generation or longer,False,False
+Harry Stine,551,2014,1965,The Stine Seed Group,founder,seeds,new,72,male,United States,USA,0.0,North America,founder non-finance,3.0,Traded Sectors,True,Consumer,not inherited,True,False
+Helen Johnson-Leipold,551,2014,1886,S. C. Johnson & Son,relation,cleaning supplies,new,57,female,United States,USA,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,5th generation or longer,False,False
+Husnu Ozyegin,551,2014,1987,FIBA Holding,founder,finance,new,69,male,Turkey,TUR,0.0,Middle East/North Africa,self-made finance,3.0,Financial,False,Money Management,not inherited,True,False
+Imogene Powers Johnson,551,2014,1886,S. C. Johnson & Son,relation,cleaning supplies,new,84,female,United States,USA,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,4th generation,False,False
+James Leprino,551,2014,1950,Leprino Foods,relation and chairman,cheese,new,76,male,United States,USA,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,father,False,False
+Jerry Jones,551,2014,1970,Jones Oil and Land Lease,founder,oil and gas,new,71,male,United States,USA,0.0,North America,founder non-finance,3.0,0,True,Other,not inherited,True,False
+John Catsimatidis,551,2014,1971,Gristedes Foods,founder,groceries,new,65,male,United States,USA,0.0,North America,privatized and resources,3.0,Resource Related,True,Energy,not inherited,True,False
+John Paul DeJoria,551,2014,1980,John Paul Mitchell Systems/Patron Spirits Company,founder,hair care products/tequila,new,70,male,United States,USA,0.0,North America,founder non-finance,3.0,Traded Sectors,True,Consumer,not inherited,True,False
+Kerr Neilson,551,2014,1994,Platinum Asset Management,founder,asset management,new,64,male,Australia,AUS,0.0,North America,self-made finance,3.0,Financial,True,Diversified financial,not inherited,True,False
+Kushal Pal Singh,551,2014,1946,DLF Limited,relation and chairman,real estate,new,82,male,India,IND,0.0,South Asia,inherited,3.0,Financial,False,Real Estate,father,False,False
+Lawrence Ho,551,2014,1962,"Sociedade de Turismo e Divers?es de Macau, SA",relation,real estate,new,37,male,Hong Kong,HKG,0.0,East Asia,inherited,3.0,Financial,False,Real Estate,father,False,False
+Lu Zhiqiang,551,2014,1985,Oceanwide Group of Beijing,chairman,"real estate, financial services and computers",new,61,male,China,CHN,0.0,East Asia,self-made finance,3.0,Financial,False,Diversified financial,not inherited,False,False
+Michel Leclercq,551,2014,1976,Oxylane,founder,sports equipment,new,74,male,France,FRA,0.0,Europe,founder non-finance,3.0,Traded Sectors,True,Consumer,not inherited,True,False
+Paul Ramsay,551,2014,1964,Ramsay Health Care,founder,hospitals,new,78,male,Australia,AUS,0.0,North America,founder non-finance,3.0,New Sectors,True,Technology-Medical,not inherited,True,False
+Peter Buck,551,2014,1965,Subway,founder,restaurant,new,83,male,United States,USA,0.0,North America,founder non-finance,3.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+"Robert Rich, Jr.",551,2014,1945,Rich Products Corporation,relation,frozen foods,new,73,male,United States,USA,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,father,False,False
+S. Curtis Johnson,551,2014,1886,S. C. Johnson & Son,relation,cleaning supplies,new,58,male,United States,USA,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,5th generation or longer,False,False
+Samuel Tak Lee,551,2014,1958,Prudential Enterprise,relation,real estate,new,74,male,Hong Kong,HKG,0.0,East Asia,inherited,3.0,Financial,False,Real Estate,father,False,False
+Tang Yiu,551,2014,1981,Belle Holdings,founder,footwear,new,80,male,Hong Kong,HKG,0.0,East Asia,founder non-finance,3.0,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Wang Yusuo,551,2014,1992,ENN Energy Group,founder,natural gas,new,49,male,China,CHN,0.0,East Asia,privatized and resources,3.0,Resource Related,False,Energy,not inherited,True,False
+Winnie Johnson-Marquart,551,2014,1886,S. C. Johnson & Son,relation,cleaning supplies,new,54,female,United States,USA,0.0,North America,inherited,3.0,Traded Sectors,True,Consumer,5th generation or longer,False,False
+Anil Agarwal,580,2014,1986,Vedanta Resources,founder,metals and mining,new,60,male,India,IND,0.0,South Asia,privatized and resources,2.9,Resource Related,False,Mining and metals,not inherited,True,False
+Carlo Benetton,580,2014,1965,Benetton Group,founder,fashion,new,70,male,Italy,ITA,0.0,Europe,founder non-finance,2.9,Traded Sectors,True,Consumer,not inherited,True,False
+David Filo,580,2014,1994,Yahoo!,founder,software,new,47,male,United States,USA,0.0,North America,founder non-finance,2.9,New Sectors,True,Technology-Computer,not inherited,True,False
+"David Rockefeller, Sr.",580,2014,1870,Standard Oil,relation,oil,new,98,male,United States,USA,0.0,North America,inherited,2.9,Resource Related,True,Energy,3rd generation,False,False
+Do Won Chang,580,2014,1984,Forever 21,founder,fashion,new,0,male,United States,USA,0.0,North America,founder non-finance,2.9,Traded Sectors,True,Consumer,not inherited,True,False
+Farhad Moshiri,580,2014,1999,Metalloinvest,founder,metals,new,58,male,United Kingdom,GBR,0.0,Europe,privatized and resources,2.9,Resource Related,True,Mining and metals,not inherited,True,False
+Fernando Roberto Moreira Salles,580,2014,1926,Unibanco,relation,banking,new,67,male,Brazil,BRA,0.0,Latin America,inherited,2.9,Financial,False,Money Management,3rd generation,False,False
+Gilberto Benetton,580,2014,1965,Benetton Group,founder,fashion,new,72,male,Italy,ITA,0.0,Europe,founder non-finance,2.9,Traded Sectors,True,Consumer,not inherited,True,False
+Giuliana Benetton,580,2014,1965,Benetton Group,founder,fashion,new,76,female,Italy,ITA,0.0,Europe,founder non-finance,2.9,Traded Sectors,True,Consumer,not inherited,True,False
+Herbert Louis,580,2014,1886,S. C. Johnson & Son,relation,cleaning supplies,new,85,male,United States,USA,0.0,North America,inherited,2.9,Traded Sectors,True,Consumer,5th generation or longer,False,False
+Igor Olenicoff,580,2014,1973,Olen Properties,founder,real estate,new,71,male,United States,USA,0.0,North America,self-made finance,2.9,Financial,True,Real Estate,not inherited,True,False
+Jaime Gilinski Bacal,580,2014,1991,Gilinski Group,relation,"banking, real estate",aquired,56,male,Colombia,COL,0.0,Latin America,self-made finance,2.9,Financial,False,Money Management,not inherited,False,False
+Jin Sook Chang,580,2014,1984,Forever 21,founder,fashion,new,0,female,United States,USA,0.0,North America,founder non-finance,2.9,Traded Sectors,True,Consumer,not inherited,True,False
+Joao Moreira Salles,580,2014,1926,Unibanco,relation,banking,new,52,male,Brazil,BRA,0.0,Latin America,inherited,2.9,Financial,False,Money Management,3rd generation,False,False
+John Arnold,580,2014,2003,Centaurus Advisors,founder,hedge funds,new,39,male,United States,USA,0.0,North America,self-made finance,2.9,Financial,True,Hedge funds,not inherited,True,False
+John Fisher,580,2014,1969,The Gap,relation,clothing ,new,52,male,United States,USA,0.0,North America,inherited,2.9,Traded Sectors,True,Consumer,father,False,False
+Josephine Louis,580,2014,1886,S. C. Johnson & Son,relation,cleaning supplies,new,83,female,United States,USA,0.0,North America,inherited,2.9,Traded Sectors,True,Consumer,5th generation or longer,False,False
+Joshua Harris,580,2014,1990,Apollo Group Management,founder,private equity,new,49,male,United States,USA,0.0,North America,self-made finance,2.9,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Luciano Benetton,580,2014,1965,Benetton Group,founder,fashion,new,78,male,Italy,ITA,0.0,Europe,founder non-finance,2.9,Traded Sectors,True,Consumer,not inherited,True,False
+Magdalena Martullo-Blocher,580,2014,1936,EMS-Chemie,relation and ceo,petrochemicals,aquired,45,female,Switzerland,CHE,0.0,Europe,inherited,2.9,Traded Sectors,True,Non-consumer industrial,father,False,False
+Marc Rowan,580,2014,1990,Apollo Group Management,founder,private equity,new,52,male,United States,USA,0.0,North America,self-made finance,2.9,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Michael Pieper,580,2014,1911,Artemis Goup,relation,kitchen appliances,aquired,68,male,Switzerland,CHE,0.0,Europe,inherited,2.9,Traded Sectors,True,Consumer,father,False,False
+Michael Ying,580,2014,1968,Esprit Holdings Limited,former chairman and CEO,clothing,new,64,male,Hong Kong,HKG,0.0,East Asia,executive,2.9,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,False,False
+Oprah Winfrey,580,2014,1986,Harpo Productions,"founder, chairwoman, ceo",media,new,60,female,United States,USA,0.0,North America,founder non-finance,2.9,Non-Traded Sectors,True,Media,not inherited,True,False
+Pedro Moreira Salles,580,2014,1926,Unibanco,relation,banking,new,54,male,Brazil,BRA,0.0,Latin America,inherited,2.9,Financial,False,Money Management,3rd generation,False,False
+Rahel Blocher,580,2014,1936,EMS-Chemie,relation,petrochemicals,aquired,38,female,Switzerland,CHE,0.0,Europe,inherited,2.9,Traded Sectors,True,Non-consumer industrial,father,False,False
+Robert Kraft,580,2014,1972,International Forest Products,founder,paper products,new,72,male,United States,USA,0.0,North America,founder non-finance,2.9,0,True,Other,not inherited,True,False
+Thomas Pritzker,580,2014,1957,Hyatt,relation,hotels,aquired,63,male,United States,USA,0.0,North America,inherited,2.9,Financial,True,Real Estate,father,False,False
+Tom Gores,580,2014,1995,Platinum Equity,founder,private equity,new,49,male,United States,USA,0.0,North America,self-made finance,2.9,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+"Walter Scott, Jr.",580,2014,1884,Piewit Corporation,former CEO,construction,new,82,male,United States,USA,0.0,North America,executive,2.9,Non-Traded Sectors,True,Constrution,not inherited,False,False
+Walther Moreira Salles Junior,580,2014,1926,Unibanco,relation,banking,new,57,male,Brazil,BRA,0.0,Latin America,inherited,2.9,Financial,False,Money Management,3rd generation,False,False
+Abilio dos Santos Diniz,609,2014,1948,Companhia Brasileira de Distribui?ao,relation,retail,new,77,male,Brazil,BRA,0.0,Latin America,inherited,2.8,Non-Traded Sectors,False,"Retail, Restaurant",father,False,False
+Alexandra Schorghuber,609,2014,1954,Schorghuber Group,relation,real estate,new,55,female,Germany,DEU,0.0,Europe,inherited,2.8,Financial,True,Real Estate,spouse/widow,False,False
+Alexandre Soares dos Santos,609,2014,1792,Jeronimo Martins,relation,groceries,new,79,male,Portugal,PRT,0.0,Europe,inherited,2.8,Non-Traded Sectors,True,"Retail, Restaurant",3rd generation,False,False
+Alfred Taubman,609,2014,1950,Taubman Centers,founder,real estate (shopping malls),new,90,male,United States,USA,0.0,North America,self-made finance,2.8,Financial,True,Real Estate,not inherited,True,False
+Angela Leong,609,2014,1962,"Sociedade de Turismo e Divers?es de Macau, SA",relation,real estate,new,52,female,Hong Kong,HKG,0.0,East Asia,inherited,2.8,Financial,False,Real Estate,spouse/widow,False,False
+Bernard Broermann,609,2014,1984,Asklepios Kliniken GmbH,founder,hospitals,new,70,male,Germany,DEU,0.0,Europe,founder non-finance,2.8,New Sectors,True,Technology-Medical,not inherited,True,False
+Chee Chen Tung,609,2014,1969,Orient Overseas Container Line,relation,shipping,new,72,male,Hong Kong,HKG,0.0,East Asia,inherited,2.8,Traded Sectors,False,Other,father,False,True
+Dirk Rossmann,609,2014,1972,Rossmann,founder,retail,new,67,male,Germany,DEU,0.0,Europe,founder non-finance,2.8,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+"Edward DeBartolo, Jr.",609,2014,1944,Edward J. DeBartolo Corporation,relation,real estate,new,67,male,United States,USA,0.0,North America,inherited,2.8,Financial,True,Real Estate,father,False,False
+Erman Ilicak,609,2014,1994,Ronesans Construction,founder,construction,new,46,male,Turkey,TUR,0.0,Middle East/North Africa,founder non-finance,2.8,Non-Traded Sectors,False,Constrution,not inherited,True,False
+Gautam Adani,609,2014,1988,Adani Group,founder,"energy (coal, oil and gas)",new,51,male,India,IND,0.0,South Asia,privatized and resources,2.8,Resource Related,False,Mining and metals,not inherited,True,False
+Huang Rulun,609,2014,1991,Century Golden Resources Group,founder,real estate,new,62,male,China,CHN,0.0,East Asia,self-made finance,2.8,Financial,False,Real Estate,not inherited,True,False
+Joan Tisch,609,2014,1946,Loews Corporation,relation,retail,new,88,female,United States,USA,0.0,North America,inherited,2.8,Financial,True,Diversified financial,spouse/widow,False,False
+John Caudwell,609,2014,1986,Midland Mobile Phones,founder,cell phones,new,61,male,United Kingdom,GBR,0.0,Europe,founder non-finance,2.8,Traded Sectors,True,Consumer,not inherited,True,False
+Krit Ratanarak,609,2014,1945,Bank of Ayudhya/Bangkok Broadcasting and Television Company,relation,"banking, media",new,67,male,Thailand,THA,0.0,East Asia,inherited,2.8,Non-Traded Sectors,False,Media,father,False,True
+Leandro Rizzuto,609,2014,1959,Conair,founder,hair care products ,new,75,male,United States,USA,0.0,North America,founder non-finance,2.8,Traded Sectors,True,Consumer,not inherited,True,False
+Mary Alice Dorrance Malone,609,2014,1869,Campbell Soup,relation,soup,aquired,64,female,United States,USA,0.0,North America,inherited,2.8,Traded Sectors,True,Consumer,3rd generation,False,False
+Masahiro Miki,609,2014,1985,ABC-Mart,founder,shoe retail,new,58,male,Japan,JPN,0.0,East Asia,founder non-finance,2.8,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Michael & Rainer Schmidt-Ruthenbeck,609,2014,1923,Metro AG,relation,retail,new,0,male,Germany,DEU,0.0,Europe,inherited,2.8,Non-Traded Sectors,True,"Retail, Restaurant",3rd generation,False,False
+Michael Moritz,609,2014,1972,Sequoia Capital,partner,venture capitalist,new,59,male,United States,USA,0.0,North America,self-made finance,2.8,Financial,True,Venture Capital,not inherited,False,False
+Naguib Sawiris,609,2014,1950,Orascom,relation,construction,new,59,male,Egypt,EGY,0.0,Middle East/North Africa,inherited,2.8,Non-Traded Sectors,False,Media,father,False,False
+Othman Benjelloun,609,2014,1949,RMA Watanya,relation,insurance,new,81,male,Morocco,MAR,0.0,Middle East/North Africa,inherited,2.8,Financial,False,Money Management,father,False,False
+Peter Sondakh,609,2014,1980,Golden Eagle Energy,owner,coal,new,62,male,Indonesia,IDN,0.0,East Asia,self-made finance,2.8,Financial,False,Diversified financial,not inherited,False,False
+Philippe Foriel-Destezet,609,2014,1996,Adecco,owner,HR consulting,aquired,78,male,France,FRA,0.0,Europe,executive,2.8,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Robert Bass,609,2014,1919,Sid Richardson Gasoline Co,relation,oil,new,66,male,United States,USA,0.0,North America,inherited,2.8,Resource Related,True,Energy,father,False,False
+Saif Al Ghurair,609,2014,1960,Al-Ghurair Group,relation,industrial goods,new,0,male,United Arab Emirates,ARE,0.0,Middle East/North Africa,inherited,2.8,Financial,False,Diversified financial,father,False,False
+Suh Kyung-Bae,609,2014,1945,AmorePacific,relation,cosmetics,new,51,male,South Korea,KOR,0.0,East Asia,inherited,2.8,Traded Sectors,True,Consumer,father,False,False
+Viktor Rashnikov,609,2014,1925,Magnitogorsk Metallurgical Enterprise,general director,iron and steel,privatization,65,male,Russia,RUS,0.0,Europe,privatized and resources,2.8,Resource Related,False,Non-consumer industrial,not inherited,False,False
+W. Herbert Hunt,609,2014,1920,Petro-Hunt,relation,oil,new,85,male,United States,USA,0.0,North America,inherited,2.8,Resource Related,True,Energy,father,False,False
+"Wilbur Ross, Jr.",609,2014,2000,WL Ross & Co,founder,leveraged buyouts,new,76,male,United States,USA,0.0,North America,self-made finance,2.8,Financial,True,Diversified financial,not inherited,True,False
+Yang Kai,609,2014,1951,China Huishan Dairy Holding,chairman,dairy products,new,57,male,China,CHN,0.0,East Asia,executive,2.8,Traded Sectors,False,Consumer,not inherited,False,False
+Ziyad Manasir,609,2014,1992,Stroygazconsulting,founder,construction,new,48,male,Russia,RUS,0.0,Europe,privatized and resources,2.8,Non-Traded Sectors,False,Constrution,not inherited,True,True
+Richard Chandler,641,2014,1986,Chandler Corporation,founder,private equity,new,55,male,New Zealand,NZL,0.0,North America,self-made finance,2.8,Financial,True,Diversified financial,not inherited,True,False
+Dagmar Dolby,642,2014,1965,Dolby Laboratories,relation,video technology,new,72,female,United States,USA,0.0,North America,inherited,2.7,New Sectors,True,Technology-Computer,spouse/widow,False,False
+David Bonderman,642,2014,1992,TPG Capital,founder,private equity,new,71,male,United States,USA,0.0,North America,self-made finance,2.7,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Elaine Wynn,642,2014,1973,Wynn Resorts (formarly Mirage Resorts),founder,casinos,new,70,female,United States,USA,0.0,North America,self-made finance,2.7,Financial,True,Real Estate,not inherited,True,False
+Eva Maria Bucher-Haefner,642,2014,1976,CA Technologies,relation,software,new,57,female,Switzerland,CHE,0.0,Europe,inherited,2.7,New Sectors,True,Technology-Computer,father,False,False
+Hanni Toosbuy Kasprzak,642,2014,1963,ECCO,relation,shoes,new,56,female,Denmark,DEN,0.0,Europe,inherited,2.7,Traded Sectors,True,Consumer,father,False,False
+Jean-Michel Besnier,642,2014,1933,Lactalis,relation,cheese,new,46,male,France,FRA,0.0,Europe,inherited,2.7,Traded Sectors,True,Consumer,father,False,False
+Jeff Sutton,642,2014,1994,Wharton Properties,founder,real estate,new,54,male,United States,USA,0.0,North America,self-made finance,2.7,Financial,True,Real Estate,not inherited,True,False
+Johan Johannson,642,2014,1866,Joh. Johannson,relation,groceries,new,47,male,Norway,NOR,0.0,Europe,inherited,2.7,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Law Kar Po,642,2014,1961,Park Hotel Group,founder,real estate,new,66,male,Hong Kong,HKG,0.0,East Asia,self-made finance,2.7,Financial,False,Real Estate,not inherited,True,False
+Liu Qiangdong,642,2014,2004,JD.com,founder,e-commerce,new,39,male,China,CHN,0.0,East Asia,founder non-finance,2.7,New Sectors,False,Technology-Computer,not inherited,True,False
+Marie Besnier Beauvalot,642,2014,1933,Lactalis,relation,cheese,new,33,female,France,FRA,0.0,Europe,inherited,2.7,Traded Sectors,True,Consumer,father,False,False
+Michael Rubin,642,2014,1995,Kynetic/GSI,founder,e-commerce,new,41,male,United States,USA,0.0,North America,founder non-finance,2.7,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Miguel Krigsner,642,2014,1977,O Botic?rio,founder,cosmetics,new,64,male,Brazil,BRA,0.0,Latin America,founder non-finance,2.7,Traded Sectors,False,Consumer,not inherited,True,False
+Patrice Motsepe,642,2014,1997,African Rainbow Minerals,founder and executive chairman,mining,new,52,male,South Africa,ZAF,0.0,Sub-Saharan Africa,privatized and resources,2.7,Resource Related,False,Mining and metals,not inherited,True,True
+Qiu Guanghe,642,2014,1996,Zhejiang Semir Garment,chairman,retail,new,62,male,China,CHN,0.0,East Asia,founder non-finance,2.7,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,False,False
+Robert Pera,642,2014,2005,Ubiquiti Networks,founder,wireless products,new,35,male,United States,USA,0.0,North America,founder non-finance,2.7,New Sectors,True,Technology-Computer,not inherited,True,False
+Ron Burkle,642,2014,1986,Yucaipa Companies,founder,private equity,new,61,male,United States,USA,0.0,North America,founder non-finance,2.7,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Tong Jinquan,642,2014,1992,Summit,chairman,real estate,new,59,male,China,CHN,0.0,East Asia,self-made finance,2.7,Financial,False,Real Estate,not inherited,False,False
+Ye Chenghai,642,2014,1998,Shenzhen Salubris Pharmaceuticals,chairman,pharmaceuticals,new,70,male,Hong Kong,HKG,0.0,East Asia,executive,2.7,New Sectors,False,Technology-Medical,not inherited,False,False
+Yeoh Tiong Lay,642,2014,1955,YTL Corporation,founder,"construction, utilities",new,84,male,Malaysia,MYS,0.0,East Asia,founder non-finance,2.7,Non-Traded Sectors,False,Constrution,not inherited,True,False
+A. Jerrold Perenchio,663,2014,1955,Univision,former chairman and CEO,media,aquired,83,male,United States,USA,0.0,North America,executive,2.6,Non-Traded Sectors,True,Media,not inherited,False,False
+Anita Zucker,663,2014,1670,Hudson's Bay Company,relation,retail,privatization,62,female,United States,USA,0.0,North America,inherited,2.6,Traded Sectors,True,Non-consumer industrial,spouse/widow,False,False
+Cristina Green,663,2014,1903,Arcadia,owner,fashion retail,aquired,0,female,United Kingdom,GBR,0.0,Europe,executive,2.6,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Daniel Mate,663,2014,1974,Glencore Xstrata,leadership,mining,new,50,male,Spain,ESP,0.0,Europe,privatized and resources,2.6,Resource Related,True,Mining and metals,not inherited,False,False
+Danil Khachaturov,663,2014,1921,Rosgosstrakh,chairman,insurance,privatization,42,male,Russia,RUS,0.0,Europe,privatized and resources,2.6,Financial,False,Hedge funds,not inherited,False,False
+Edson de Godoy Bueno,663,2014,1972,Amil,founder,healthcare management,new,70,male,Brazil,BRA,0.0,Latin America,founder non-finance,2.6,Financial,False,Real Estate,not inherited,True,False
+Emilio Azcarraga Jean,663,2014,1955,Grupo Televisa,relation,media,new,46,male,Mexico,MEX,0.0,Latin America,inherited,2.6,Non-Traded Sectors,False,Media,father,False,False
+Helmut Sohmen,663,2014,1955,BW Group,relation,shipping,new,74,male,Austria,AUT,0.0,Europe,inherited,2.6,Traded Sectors,True,Other,father,False,False
+"Herbert Allen, Jr.",663,2014,1922,Allen & Company,relation,investment banking,new,74,male,United States,USA,0.0,North America,inherited,2.6,Financial,True,Money Management,father,False,False
+Hui Lin Chit,663,2014,1985,Hengan Internationl Group Company Limited,founder,diapers,new,61,male,China,CHN,0.0,East Asia,founder non-finance,2.6,Traded Sectors,False,Consumer,not inherited,True,False
+Jason Chang,663,2014,1984,Advanced Semiconductor Engineering,founder,electronics,new,69,male,Singapore,SGP,0.0,East Asia,founder non-finance,2.6,New Sectors,False,Technology-Computer,not inherited,True,False
+Maria Luisa Solari Falabella,663,2014,1889,SACI Falabella,relation,retail,new,73,female,Chile,CHL,0.0,Latin America,inherited,2.6,Non-Traded Sectors,False,"Retail, Restaurant",4th generation,False,False
+Mark Cuban,663,2014,1995,Broadcast.com,founder,web broadcasting,new,55,male,United States,USA,0.0,North America,founder non-finance,2.6,Non-Traded Sectors,True,Media,not inherited,True,False
+Martin Viessmann,663,2014,1917,Viessmann Group,relation,heating systems,new,60,male,Germany,DEU,0.0,Europe,inherited,2.6,Traded Sectors,True,Non-consumer industrial,3rd generation,False,False
+Pan Zhengmin,663,2014,1993,AAC Technologies,founder,electronics,new,44,male,China,CHN,0.0,East Asia,founder non-finance,2.6,New Sectors,False,Technology-Computer,not inherited,True,False
+Patrick Lee,663,2014,1994,Lee & Man Paper Manufacturing,founder,paper,new,72,male,Hong Kong,HKG,0.0,East Asia,founder non-finance,2.6,Traded Sectors,False,Consumer,not inherited,True,False
+Philip Green,663,2014,1903,Arcadia,owner,fashion retail,aquired,0,male,United Kingdom,GBR,0.0,Europe,executive,2.6,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Reinhold Schmieding,663,2014,1981,Arthrex Inc,founder,medical supplies,new,59,male,United States,USA,0.0,North America,founder non-finance,2.6,New Sectors,True,Technology-Medical,not inherited,True,False
+Richard Rainwater,663,2014,1986,ENSCO International,founder,hedge funds,new,69,male,United States,USA,0.0,North America,self-made finance,2.6,Financial,True,Real Estate,not inherited,True,False
+Sean Parker,663,2014,1999,"Napster, Plaxo, Airtime",founder,internet companies,new,34,male,United States,USA,0.0,North America,founder non-finance,2.6,New Sectors,True,Technology-Computer,not inherited,True,False
+Sze Man Bok,663,2014,1985,Hengan Internationl Group Company Limited,founder,diapers,new,64,male,China,CHN,0.0,East Asia,founder non-finance,2.6,Traded Sectors,False,Consumer,not inherited,True,False
+Torbjorn Tornqvist,663,2014,1997,Gunvor Group,founder,oil trading,new,60,male,Sweden,SWE,0.0,Europe,privatized and resources,2.6,Resource Related,True,Energy,not inherited,True,False
+Ty Warner,663,2014,1986,Ty Inc.,founder,toys,new,69,male,United States,USA,0.0,North America,self-made finance,2.6,Financial,True,Real Estate,not inherited,True,False
+Vasily Anisimov,663,2014,1999,Metalloinvest/Coalco,investor,real estate and metals,new,62,male,Russia,RUS,0.0,Europe,privatized and resources,2.6,Resource Related,False,Mining and metals,not inherited,False,False
+Vladimir Bogdanov,663,2014,1993,Surgutneftegaz,president,oil,privatization,62,male,Russia,RUS,0.0,Europe,privatized and resources,2.6,Resource Related,False,Energy,not inherited,False,False
+Yasumitsu Shigeta,663,2014,1988,Hikari Tsushin,founder,mobile phones,new,49,male,Japan,JPN,0.0,East Asia,founder non-finance,2.6,Non-Traded Sectors,True,Media,not inherited,True,False
+Abdulla Al Futtaim,687,2014,1930,Al-Futtaim Group,relation,trading,new,0,male,United Arab Emirates,ARE,0.0,Middle East/North Africa,inherited,2.5,Non-Traded Sectors,False,"Retail, Restaurant",father,False,False
+Aristotelis Mistakidis,687,2014,1974,Glencore Xstrata,"co-director of zinc, copper and lead",mining,new,52,male,Greece,GRC,0.0,Europe,privatized and resources,2.5,Resource Related,True,Mining and metals,not inherited,False,False
+Belmiro de Azevedo,687,2014,1959,Sonae SGPS,chairman,retail,aquired,75,male,Portugal,PRT,0.0,Europe,executive,2.5,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Bernardo Matte,687,2014,1920,CMPC,relation,timber and paper,new,58,male,Chile,CHL,0.0,Latin America,inherited,2.5,Traded Sectors,False,Consumer,father,False,False
+Bernd Freier,687,2014,1969,s.Oliver,founder,fashion,new,57,male,Germany,DEU,0.0,Europe,founder non-finance,2.5,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Charles Dunstone,687,2014,1989,The Carphone Warehouse,founder,cell phones,new,50,male,United Kingdom,GBR,0.0,Europe,founder non-finance,2.5,Traded Sectors,True,Consumer,not inherited,True,False
+Chey Tae-Won,687,2014,1958,SK Corporation,chariman,"petrochemicals, textiles",new,53,male,South Korea,KOR,0.0,East Asia,inherited,2.5,Traded Sectors,True,Consumer,father,False,False
+Clive Calder,687,2014,1975,Zomba Group,founder,music,new,67,male,United Kingdom,GBR,0.0,Europe,founder non-finance,2.5,Non-Traded Sectors,True,Media,not inherited,True,False
+Dan Friedkin,687,2014,1969,Gulf States Toyota Distributors,relation,automobiles,new,49,male,United States,USA,0.0,North America,inherited,2.5,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Dan Gertler,687,2014,1996,DGI Group,founder,mining,new,40,male,Israel,ISR,0.0,Middle East/North Africa,privatized and resources,2.5,Resource Related,False,Mining and metals,not inherited,True,True
+David Cheriton,687,2014,1998,Google,investor,venture capitalist,new,62,male,Canada,CAN,0.0,North America,executive,2.5,New Sectors,True,Technology-Computer,not inherited,False,False
+Eduardo Belmont Anderson,687,2014,1988,Belcorp,founder,cosmetics,new,68,male,Peru,PER,0.0,Latin America,founder non-finance,2.5,Traded Sectors,False,Consumer,not inherited,True,False
+Eliodoro Matte,687,2014,1920,CMPC,relation,timber and paper,new,68,male,Chile,CHL,0.0,Latin America,inherited,2.5,Traded Sectors,False,Consumer,father,False,False
+Ennio Doris,687,2014,1982,Mediolanum SpA,founder,asset management,new,73,male,Italy,ITA,0.0,Europe,self-made finance,2.5,Financial,True,Money Management,not inherited,True,False
+Folorunsho Alakija,687,2014,1991,Famfa Limited,founder,fashion/oil,new,63,female,Nigeria,NGA,0.0,Sub-Saharan Africa,privatized and resources,2.5,Resource Related,False,Energy,not inherited,True,True
+Francisco Jose Riberas Mera,687,2014,1958,Corporation Gestamp SL,relation,steel,new,49,male,Spain,ESP,0.0,Europe,inherited,2.5,Resource Related,True,Non-consumer industrial,father,False,False
+H. Wayne Huizenga,687,2014,1968,Waste Management,founder,waste management,new,76,male,United States,USA,0.0,North America,self-made finance,2.5,Financial,True,Diversified financial,not inherited,True,False
+Henry Hillman,687,2014,1942,Pittsburgh Coke & Chemical,relation,coal,new,95,male,United States,USA,0.0,North America,inherited,2.5,Financial,True,Diversified financial,father,False,False
+Hubert Burda,687,2014,1898,Hubert Burda Media,relation,media,new,74,male,Germany,DEU,0.0,Europe,inherited,2.5,Non-Traded Sectors,True,Media,father,False,False
+Jack Dangermond,687,2014,1969,Environmental Systems Research Institute,founder,software,new,68,male,United States,USA,0.0,North America,founder non-finance,2.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Jeff Greene,687,2014,0,,founder,real estate,,59,male,United States,USA,0.0,North America,self-made finance,2.5,Financial,True,Real Estate,not inherited,True,False
+"John Dorrance, III.",687,2014,1869,Campbell Soup,relation,soup,aquired,70,male,Ireland,IRL,0.0,Europe,inherited,2.5,Traded Sectors,True,Consumer,3rd generation,False,False
+Juan Maria Riberas Mera,687,2014,1958,Corporation Gestamp SL,relation,steel,new,0,male,Spain,ESP,0.0,Europe,inherited,2.5,Resource Related,True,Non-consumer industrial,father,False,False
+Juan-Miguel Villar Mir,687,2014,1911,Obrascon Huarte Lain S.A.,Chairman and Chief Executive Officer,construction,aquired,82,male,Spain,ESP,0.0,Europe,executive,2.5,Non-Traded Sectors,True,Constrution,not inherited,False,False
+Kjell Inge Rokke,687,2014,1841,Aker Soulutions ASA,owner,oil,aquired,55,male,Norway,NOR,0.0,Europe,executive,2.5,0,True,Other,not inherited,False,False
+Madeleine Olsson Ericksson,687,2014,1939,Stena Sphere,relation,shipping,new,69,female,Sweden,SWE,0.0,Europe,inherited,2.5,Financial,True,Diversified financial,father,False,False
+Michael Milken,687,2014,1935,Drexel Burnham Lambert,head of high-yield bond trading dept,investment banking,new,67,male,United States,USA,0.0,North America,self-made finance,2.5,Financial,True,Diversified financial,not inherited,False,False
+Min Kao,687,2014,1989,Garmin,founder,GPS technology,new,65,male,United States,USA,0.0,North America,founder non-finance,2.5,New Sectors,True,Technology-Computer,not inherited,True,False
+Mochtar Riady,687,2014,1948,Lippo Group,founder,banking,new,84,male,Indonesia,IDN,0.0,East Asia,self-made finance,2.5,Financial,False,Diversified financial,not inherited,True,False
+Neil Bluhm,687,2014,1969,JMB Realty,founder,real estate,new,76,male,United States,USA,0.0,North America,self-made finance,2.5,Financial,True,Real Estate,not inherited,True,False
+Pang Kang,687,2014,1720,Foshan Haitian Flavoring and Food,chairman,soy sauce,new,58,male,China,CHN,0.0,East Asia,executive,2.5,Traded Sectors,False,Consumer,not inherited,False,False
+Patricia Matte,687,2014,1920,CMPC,relation,timber and paper,new,70,female,Chile,CHL,0.0,Latin America,inherited,2.5,Traded Sectors,False,Consumer,father,False,False
+Philip Niarchos,687,2014,1952,Niarchos Ltd,relation,shipping,new,60,male,Greece,GRC,0.0,Europe,inherited,2.5,0,True,Other,father,False,False
+Phillip Ruffin,687,2014,1942,New Frontier Hotel and Casino,owner,casinos,aquired,78,male,United States,USA,0.0,North America,self-made finance,2.5,Financial,True,Real Estate,not inherited,False,False
+Shigenobu Nagamori,687,2014,1973,Nidec,founder,electronics,new,69,male,Japan,JPN,0.0,East Asia,founder non-finance,2.5,Traded Sectors,True,Consumer,not inherited,True,False
+Siegfried Meister,687,2014,1973,Rational AG,founder,kitchen appliances,new,76,male,Germany,DEU,0.0,Europe,founder non-finance,2.5,Traded Sectors,True,Consumer,not inherited,True,False
+Stefan Olsson,687,2014,1939,Stena Sphere,relation,shipping,new,65,male,Sweden,SWE,0.0,Europe,inherited,2.5,Financial,True,Diversified financial,father,False,False
+Teddy Sagi,687,2014,1999,Playtech,founder,gambling software,new,42,male,Israel,ISR,0.0,Middle East/North Africa,founder non-finance,2.5,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+Timothy Headington,687,2014,1978,Headington Oil,founder,oil,new,63,male,United States,USA,0.0,North America,privatized and resources,2.5,Resource Related,True,Energy,not inherited,True,False
+Valery Kogan,687,2014,1992,East Line Group,investor,airport,new,62,male,Russia,RUS,0.0,Europe,self-made finance,2.5,Financial,False,Real Estate,not inherited,False,False
+Warren Stephens,687,2014,1933,Stephans Inc.,relation,financial services,new,57,male,United States,USA,0.0,North America,inherited,2.5,Financial,True,Money Management,father,False,False
+William Erbey,687,2014,1988,Ocwen Financial,executive chairman,mortgages,new,64,male,United States,USA,0.0,North America,self-made finance,2.5,Financial,True,Money Management,not inherited,False,False
+William Fung,687,2014,1906,Li & Fung Group,relation,supply chain,new,65,male,Hong Kong,HKG,0.0,East Asia,inherited,2.5,0,False,Other,3rd generation,False,False
+"William Wrigley, Jr.",687,2014,1891,Wm Wrigley Jr. Company,relation,gum,new,50,male,United States,USA,0.0,North America,inherited,2.5,Traded Sectors,True,Consumer,4th generation,False,False
+Abdullah Al Rajhi,731,2014,1957,Al Rajhi bank,founder,Banking,new,0,male,Saudi Arabia,SAU,0.0,Middle East/North Africa,self-made finance,2.4,Financial,False,Money Management,not inherited,True,False
+Andrej Babis,731,2014,1993,Agrofert,owner and former CEO,agriculteral,new,59,male,Czech Republic,CZE,0.0,Europe,executive,2.4,Traded Sectors,False,Consumer,not inherited,False,False
+Barry Diller,731,2014,1986,IAC ,Chairman and Chief Executive Officer,media,new,72,male,United States,USA,0.0,North America,executive,2.4,Non-Traded Sectors,True,Media,not inherited,False,False
+Bharat Desai,731,2014,1980,Syntel,founder,IT Consulting,new,61,male,United States,USA,0.0,North America,founder non-finance,2.4,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Brijmohan Lall Munjal,731,2014,1947,Hero Group,founder,bicycles,new,90,male,India,IND,0.0,South Asia,founder non-finance,2.4,Traded Sectors,False,Consumer,not inherited,True,False
+Carlos Ardila Lulle,731,2014,1904,Organizacion Ardila Lulle,relation,soft drinks,aquired,83,male,Colombia,COL,0.0,Latin America,inherited,2.4,Traded Sectors,False,Consumer,father,False,False
+Edwin Leong,731,2014,1977,Tai Hung Fai Enterprise,founder,real estate,new,62,male,Hong Kong,HKG,0.0,East Asia,self-made finance,2.4,Financial,False,Real Estate,not inherited,True,False
+Esther Grether,731,2014,1899,Doetsch Grether,relation,beauty and health care products,new,78,female,Switzerland,CHE,0.0,Europe,inherited,2.4,Traded Sectors,True,Consumer,spouse/widow,False,False
+George Argyros,731,2014,1969,Arnel & Affiliates,investor,real estate,new,77,male,United States,USA,0.0,North America,self-made finance,2.4,Financial,True,Real Estate,not inherited,False,False
+Henry Fong Yun Wah,731,2014,1948,Hip Shing Hong Group,founder,real estate,new,89,male,Hong Kong,HKG,0.0,East Asia,self-made finance,2.4,Financial,False,Real Estate,not inherited,True,False
+Ingeburg Herz,731,2014,1949,Maxingvest AG,relation,coffee,new,92,female,Germany,DEU,0.0,Europe,inherited,2.4,Traded Sectors,True,Consumer,spouse/widow,False,False
+Juan Abello,731,2014,1938,Abello Laboratories,relation,pharmaceuticals,new,72,male,Spain,ESP,0.0,Europe,inherited,2.4,Financial,True,Diversified financial,father,False,False
+Ken Fisher,731,2014,1979,Fisher Investments,founder,money management,new,63,male,United States,USA,0.0,North America,self-made finance,2.4,Financial,True,Money Management,not inherited,True,False
+Kevin Plank,731,2014,1998,Under Armour,founder,apparel,new,41,male,United States,USA,0.0,North America,founder non-finance,2.4,Traded Sectors,True,Consumer,not inherited,True,False
+Kwek Leng Beng,731,2014,1948,Hong Leong Group,relation,banking,new,73,male,Singapore,SGP,0.0,East Asia,inherited,2.4,Financial,False,Diversified financial,father,False,False
+Lawrence Stroll,731,2014,1981,Michael Kors,chairman,retail,new,54,male,Canada,CAN,0.0,North America,executive,2.4,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Leszek Czarnecki,731,2014,1996,Getin Holding,founder,banking,new,52,male,Poland,POL,0.0,Europe,self-made finance,2.4,Financial,False,Money Management,not inherited,True,False
+Liang Yunchao,731,2014,1995,Guangdong By-Health Biotechnology,founder,nutrition supplements,new,45,male,China,CHN,0.0,East Asia,founder non-finance,2.4,Traded Sectors,False,Consumer,not inherited,True,False
+Louis Le Duff,731,2014,1976,Brioche Doree,founder,restaurant,new,67,male,France,FRA,0.0,Europe,founder non-finance,2.4,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Ma Jianrong,731,2014,1990,Shenzhou International,relative,textiles,new,50,male,China,CHN,0.0,East Asia,inherited,2.4,Traded Sectors,False,Consumer,father,False,False
+Maja Oeri,731,2014,1896,Roche,relative,pharmaceuticals,new,59,female,Switzerland,CHE,0.0,Europe,inherited,2.4,New Sectors,True,Technology-Medical,father,False,False
+Manuel Jove,731,2014,1980,Fadesa,founder,real estate,new,72,male,Spain,ESP,0.0,Europe,self-made finance,2.4,Financial,True,Real Estate,not inherited,True,False
+Mortimer Zuckerman,731,2014,1970,Boston Properties,founder,real estate,new,76,male,United States,USA,0.0,North America,self-made finance,2.4,Financial,True,Real Estate,not inherited,True,False
+Onsi Sawiris,731,2014,1950,Orascom,founder,construction,new,84,male,Egypt,EGY,0.0,Middle East/North Africa,founder non-finance,2.4,Non-Traded Sectors,False,Constrution,not inherited,True,False
+Pankaj Patel,731,2014,1952,Cadila Healthcare,relation,pharmaceuticals,new,60,male,India,IND,0.0,South Asia,inherited,2.4,New Sectors,False,Technology-Medical,father,False,False
+Richard Desmond,731,2014,1974,Northern & Shell,founder,media,new,62,male,United Kingdom,GBR,0.0,Europe,founder non-finance,2.4,Non-Traded Sectors,True,Media,not inherited,True,False
+Rodney Lewis,731,2014,1983,Lewis Energy,founder,oil and natural gas,new,60,male,United States,USA,0.0,North America,privatized and resources,2.4,Resource Related,True,Energy,not inherited,True,False
+Saleh Kamel,731,2014,1969,Dallah al Baraka Group,founder,airport maintenance,new,72,male,Saudi Arabia,SAU,0.0,Middle East/North Africa,self-made finance,2.4,Financial,False,Diversified financial,not inherited,True,False
+Sebastian Pinera,731,2014,1976,Bancard,founder,credit cards,new,64,male,Chile,CHL,0.0,Latin America,privatized and resources,2.4,Financial,False,Diversified financial,not inherited,True,True
+Silas Chou,731,2014,1981,Michael Kors,chairman,retail,new,67,male,Hong Kong,HKG,0.0,East Asia,executive,2.4,Traded Sectors,False,Consumer,not inherited,False,False
+Stephen Lansdown,731,2014,1981,Hargreaves Lansdown,founder,financial services,new,61,male,Guernsey,GGY,0.0,Europe,self-made finance,2.4,Financial,True,Money Management,not inherited,True,False
+Tilman Fertitta,731,2014,1980,Landry's Restaurant,founder,restaurant,aquired,56,male,United States,USA,0.0,North America,founder non-finance,2.4,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Peter Lim,763,2014,1991,Wilmar International,investor,palm oil,new,60,male,Singapore,SGP,0.0,East Asia,self-made finance,2.4,Financial,False,Diversified financial,not inherited,False,False
+Alexander Mamut,764,2014,1999,Livejournal,investor,technology,new,54,male,Russia,RUS,0.0,Europe,privatized and resources,2.3,Financial,False,Diversified financial,not inherited,False,True
+Alexander Ponomarenko,764,2014,1957,NCSP Group,chairman,port,privatization,49,male,Russia,RUS,0.0,Europe,privatized and resources,2.3,Financial,False,Real Estate,not inherited,False,False
+Alexander Skorobogatko,764,2014,1958,NCSP Group,chairman,port,privatization,46,male,Russia,RUS,0.0,Europe,privatized and resources,2.3,Financial,False,Real Estate,not inherited,False,False
+"Bernard Saul, II.",764,2014,1899,B. F. Saul Company,relation,mortgage banking,new,81,male,United States,USA,0.0,North America,inherited,2.3,Financial,True,Money Management,3rd generation,False,False
+Bill Gross,764,2014,1971,PIMCO,founder,mutual funds,new,69,male,United States,USA,0.0,North America,self-made finance,2.3,Financial,True,Diversified financial,not inherited,True,False
+Cai Kui,764,2014,1995,Longfor Properties,founder,real estate,new,51,male,China,CHN,0.0,East Asia,self-made finance,2.3,Financial,False,Real Estate,not inherited,True,False
+Caprotti Bernardo,764,2014,1957,Esselunga,founder,groceries,new,88,male,Italy,ITA,0.0,Europe,founder non-finance,2.3,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Chen Fashu,764,2014,2000,Zijin Mining Group,investor,mining,new,53,male,China,CHN,0.0,East Asia,self-made finance,2.3,Financial,False,Diversified financial,not inherited,False,False
+"Clemmie Spangler, Jr.",764,2014,1991,Bank of North Carolina,relation,banking,new,81,male,United States,USA,0.0,North America,inherited,2.3,Financial,True,Diversified financial,father,False,False
+David Murdock,764,2014,1851,Dole Food Company,Chairman and Chief Executive Officer,food,aquired,90,male,United States,USA,0.0,North America,executive,2.3,Traded Sectors,True,Consumer,not inherited,False,False
+George Ty,764,2014,1962,Metropolitan Bank and Trust Company,founder,banking,new,81,male,Philippines,PHL,0.0,East Asia,self-made finance,2.3,Financial,False,Money Management,not inherited,True,False
+Henadiy Boholyubov,764,2014,1992,Privatbank,owner,Banking,new,52,male,Ukraine,UKR,0.0,Europe,self-made finance,2.3,Financial,False,Money Management,not inherited,False,False
+Indu Jain,764,2014,1838,"Bennett, Coleman & Co Ltd.",relation,media,new,77,female,India,IND,0.0,South Asia,inherited,2.3,Non-Traded Sectors,False,Media,spouse/widow,False,False
+James France,764,2014,1947,NASCAR,relation,sports,new,69,male,United States,USA,0.0,North America,inherited,2.3,0,True,Other,father,False,False
+Jean (Gigi) Pritzker,764,2014,1957,Hyatt,relation,hotels,aquired,52,female,United States,USA,0.0,North America,inherited,2.3,Financial,True,Real Estate,father,False,False
+Jean Claude Gandur,764,2014,1994,Addax Petroleum,founder,oil,new,65,male,Switzerland,CHE,0.0,Europe,privatized and resources,2.3,Resource Related,True,Energy,not inherited,True,False
+Jia Yueting,764,2014,2000,Leshi Television,founder,entertainment,new,41,male,China,CHN,0.0,East Asia,founder non-finance,2.3,Non-Traded Sectors,False,Media,not inherited,True,False
+John Whittaker,764,2014,1971,The Peel Group,founder,real estate,aquired,71,male,United Kingdom,GBR,0.0,Europe,self-made finance,2.3,Financial,True,Real Estate,not inherited,True,False
+Julio Ponce,764,2014,1968,Quimica y Minera de Chile,chairman,mining,privatization,68,male,Chile,CHL,0.0,Latin America,privatized and resources,2.3,Traded Sectors,False,Consumer,not inherited,False,True
+Kenneth Langone,764,2014,1979,Home Depot,founder,home improvement retail,new,78,male,United States,USA,0.0,North America,self-made finance,2.3,Financial,True,Diversified financial,not inherited,True,False
+Kuok Khoon Hong,764,2014,1991,Wilmar International,founder,palm oil,new,64,male,Singapore,SGP,0.0,East Asia,privatized and resources,2.3,Resource Related,False,Mining and metals,not inherited,True,False
+Mario Moretti Polegato,764,2014,1995,Geox,founder,footwear,new,61,male,Italy,ITA,0.0,Europe,founder non-finance,2.3,Traded Sectors,True,Consumer,not inherited,True,False
+Michal Solowow,764,2014,1945,Synthos,investor,chemicals,aquired,51,male,Poland,POL,0.0,Europe,self-made finance,2.3,Financial,False,Diversified financial,not inherited,False,False
+Penny Pritzker,764,2014,1957,Hyatt,relation,hotels,aquired,54,female,United States,USA,0.0,North America,inherited,2.3,Financial,True,Real Estate,father,False,False
+Richard Marriott,764,2014,1927,Marriot,relation,hotels,new,75,male,United States,USA,0.0,North America,inherited,2.3,Financial,True,Real Estate,father,False,False
+Robert Miller CA,764,2014,1968,Future Electronics,founder,electronics,new,68,male,Canada,CAN,0.0,North America,founder non-finance,2.3,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Stanley Hubbard,764,2014,1925,Hubbard Broadcasting Inc,owner,media,new,80,male,United States,USA,0.0,North America,executive,2.3,Non-Traded Sectors,True,Media,not inherited,False,False
+Victor Fung,764,2014,1906,Li & Fung Group,relation,supply chain,new,68,male,United States,USA,0.0,North America,inherited,2.3,0,True,Other,3rd generation,False,False
+Wang Changtian,764,2014,2000,Beijing Enlight,chairman,entertainment,new,48,male,China,CHN,0.0,East Asia,founder non-finance,2.3,Non-Traded Sectors,False,Media,not inherited,False,False
+Xu Jingren,764,2014,1971,Yangtze River Pharmaceutical Group,founder,pharmaceuticals,new,69,male,China,CHN,0.0,East Asia,founder non-finance,2.3,New Sectors,False,Technology-Medical,not inherited,True,False
+Xue Xiangdong,764,2014,2001,DHC Software,founder,software,new,55,male,China,CHN,0.0,East Asia,founder non-finance,2.3,New Sectors,False,Technology-Computer,not inherited,True,False
+Youssef Mansour,764,2014,1952,Mansour Group,relation,automobiles,new,68,male,Egypt,EGY,0.0,Middle East/North Africa,inherited,2.3,Financial,False,Diversified financial,father,False,False
+Andreas Halvorsen,796,2014,1999,Viking Global Equities,founder and ceo,hedge funds,new,52,male,Norway,NOR,0.0,Europe,self-made finance,2.2,Financial,True,Hedge funds,not inherited,True,False
+Bahaa Hariri,796,2014,1978,Saudi Oger,relation,construction,aquired,47,male,Lebanon,LBN,0.0,Middle East/North Africa,inherited,2.2,Financial,False,Real Estate,father,False,False
+"Bill Marriott, Jr.",796,2014,1927,Marriot,relation,hotels,new,81,male,United States,USA,0.0,North America,inherited,2.2,Financial,True,Real Estate,father,False,False
+Bulat Utemuratov,796,2014,1995,ATF Bank,founder,banking,new,56,male,Kazakhstan,KAZ,0.0,South Asia,privatized and resources,2.2,Resource Related,False,Mining and metals,not inherited,True,False
+Chip Wilson,796,2014,1998,Lululemon Athletica,founder,apparel,new,57,male,Canada,CAN,0.0,North America,founder non-finance,2.2,Traded Sectors,True,Consumer,not inherited,True,False
+Daniel Loeb,796,2014,1995,Third Point LLC,founder,hedge funds,new,52,male,United States,USA,0.0,North America,self-made finance,2.2,Financial,True,Hedge funds,not inherited,True,False
+Giuseppe De'Longhi,796,2014,1902,De'Longhi Group,relation,aplliances,new,74,male,Italy,ITA,0.0,Europe,inherited,2.2,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Jack Dorsey,796,2014,2006,Twitter,founder,internet companies,new,37,male,United States,USA,0.0,North America,founder non-finance,2.2,New Sectors,True,Technology-Computer,not inherited,True,False
+Jean Coutu,796,2014,1969,Jean Coutu Group,founder,retail,new,86,male,Canada,CAN,0.0,North America,founder non-finance,2.2,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Jiang Rensheng,796,2014,2001,Chongqing Zhifei Biological Products,"founder, chairman",pharmaceuticals,new,60,male,China,CHN,0.0,East Asia,founder non-finance,2.2,New Sectors,False,Technology-Medical,not inherited,True,False
+Joe Mansueto,796,2014,1984,"Morningstar, Inc",founder,media,new,57,male,United States,USA,0.0,North America,self-made finance,2.2,Financial,True,Money Management,not inherited,True,False
+John de Mol,796,2014,1994,Endemol,founder,media,new,58,male,Netherlands,NLD,0.0,Europe,founder non-finance,2.2,Non-Traded Sectors,True,Media,not inherited,True,False
+Kalanithi Maran,796,2014,1993,Sun Group,"founder, chairman",media,new,48,male,India,IND,0.0,South Asia,founder non-finance,2.2,Non-Traded Sectors,False,Media,not inherited,True,False
+Lindsay Fox,796,2014,1956,Linfox,founder,trucking and logistics,new,76,male,Australia,AUS,0.0,North America,founder non-finance,2.2,0,True,Other,not inherited,True,False
+Manuel Lao Hernandez,796,2014,1978,Cirsa,founder,entertainment,new,69,male,Spain,ESP,0.0,Europe,founder non-finance,2.2,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Mark Coombs,796,2014,1998,Ashmore Group,founder,financial services,new,53,male,United Kingdom,GBR,0.0,Europe,self-made finance,2.2,Financial,True,Money Management,not inherited,True,False
+Martin Haefner,796,2014,1976,CA Technologies,relation,software,new,60,male,Switzerland,CHE,0.0,Europe,inherited,2.2,New Sectors,True,Technology-Computer,father,False,False
+Martin Naughton,796,2014,1973,Glen Dimplex Group,founder,domestic appliances,new,74,male,Ireland,IRL,0.0,Europe,founder non-finance,2.2,Traded Sectors,True,Non-consumer industrial,not inherited,True,False
+Moise Safra,796,2014,1955,Banco Safra (now Saftra Group),founder,banking,new,79,male,Brazil,BRA,0.0,Latin America,self-made finance,2.2,Financial,False,Money Management,not inherited,True,False
+Nadhmi Auchi,796,2014,1979,General Mediterranean Holding,founder,"banking, real estate",new,76,male,United Kingdom,GBR,0.0,Europe,self-made finance,2.2,Financial,True,Real Estate,not inherited,True,False
+Naruatsu Baba,796,2014,2008,Colopl,founder,software,new,36,male,Japan,JPN,0.0,East Asia,founder non-finance,2.2,New Sectors,True,Technology-Computer,not inherited,True,False
+Peter Thiel,796,2014,1998,PayPal,founder,"e-commerce, venture capital",new,46,male,United States,USA,0.0,North America,founder non-finance,2.2,New Sectors,True,Technology-Computer,not inherited,True,False
+Regina de Camargo Pires Oliveira Dias,796,2014,1939,Grupo Camargo Correra,relation,construction,new,60,female,Brazil,BRA,0.0,Latin America,inherited,2.2,Non-Traded Sectors,False,Constrution,father,False,False
+Renata de Camargo Nascimento,796,2014,1939,Grupo Camargo Correra,relation,construction,new,63,female,Brazil,BRA,0.0,Latin America,inherited,2.2,Non-Traded Sectors,False,Constrution,father,False,False
+Richard Peery,796,2014,1960,,founder,real estate,new,75,male,United States,USA,0.0,North America,self-made finance,2.2,Financial,True,Real Estate,not inherited,True,False
+Romesh T. Wadhwani,796,2014,2002,Symphony Technology Group,founder,private equity,new,66,male,United States,USA,0.0,North America,founder non-finance,2.2,New Sectors,True,Technology-Computer,not inherited,True,False
+Rossana Camargo de Arruda Botelho,796,2014,1939,Grupo Camargo Correra,relation,construction,new,64,female,Brazil,BRA,0.0,Latin America,inherited,2.2,Non-Traded Sectors,False,Constrution,father,False,False
+Semahat Arsel,796,2014,1926,Koc Holding,relation,"energy, retail, manufacturing",new,85,female,Turkey,TUR,0.0,Middle East/North Africa,inherited,2.2,Financial,False,Diversified financial,3rd generation,False,False
+Stephen Bisciotti,796,2014,1983,Allegis Group,founder,staffing company,new,53,male,United States,USA,0.0,North America,founder non-finance,2.2,0,True,Other,not inherited,True,False
+Ted Turner,796,2014,1970,CNN,founder,media,aquired,75,male,United States,USA,0.0,North America,founder non-finance,2.2,Non-Traded Sectors,True,Media,not inherited,True,False
+Tor Peterson,796,2014,1974,Glencore Xstrata,employee,mining,new,49,male,United States,USA,0.0,North America,privatized and resources,2.2,Resource Related,True,Mining and metals,not inherited,False,False
+Goh Cheng Liang,827,2014,1962,Nipsea,chairman,paint,joint venture,0,male,Singapore,SGP,0.0,East Asia,founder non-finance,2.2,Traded Sectors,False,Consumer,not inherited,False,False
+Alexander Dzhaparidze,828,2014,1995,Petroalliance,founder,oil services,new,58,male,Russia,RUS,0.0,Europe,privatized and resources,2.1,Resource Related,False,Energy,not inherited,True,False
+Alexander Knaster,828,2014,2005,Pamplona Capital Management,founder,bank,new,55,male,United States,USA,0.0,North America,privatized and resources,2.1,Resource Related,True,Energy,not inherited,True,False
+Alicia Koplowitz,828,2014,1952,Construcciones y Contratas,relation,construction,aquired,59,female,Spain,ESP,0.0,Europe,inherited,2.1,Non-Traded Sectors,True,Constrution,father,False,False
+Antonio Luiz Seabra,828,2014,1969,Natura Cosmeticos,founder,cosmetics,new,71,male,Brazil,BRA,0.0,Latin America,founder non-finance,2.1,Traded Sectors,False,Consumer,not inherited,True,False
+B. Wayne Hughes,828,2014,1972,Public Storage,founder,self-storage,new,80,male,United States,USA,0.0,North America,founder non-finance,2.1,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Charles Bronfman,828,2014,1857,Seagrams,relation,liquor,new,82,male,Canada,CAN,0.0,North America,inherited,2.1,Traded Sectors,True,Consumer,father,False,False
+David Hains,828,2014,1980,Portland House Group,founder,hedge funds,new,83,male,Australia,AUS,0.0,North America,self-made finance,2.1,Financial,True,Money Management,not inherited,True,False
+David Penaloza Sandoval,828,2014,1969,Pinfra,founder,construction,new,67,male,Mexico,MEX,0.0,Latin America,founder non-finance,2.1,Non-Traded Sectors,False,Constrution,not inherited,True,False
+Edward Bass,828,2014,1919,Sid Richardson Gasoline Co,relation,oil,new,69,male,United States,USA,0.0,North America,inherited,2.1,Resource Related,True,Energy,father,False,False
+Ferit Sahenk,828,2014,1951,Dogus Holding,relation,"construction,banking",new,49,male,Turkey,TUR,0.0,Middle East/North Africa,inherited,2.1,Financial,False,Money Management,father,False,False
+Gerald J. Ford,828,2014,1926,Golden State Bancorp,Chairman,insurance,new,69,male,United States,USA,0.0,North America,self-made finance,2.1,Financial,True,Money Management,not inherited,False,False
+Helena Revoredo,828,2014,1976,Prosegur,relation,security,new,67,female,Spain,ESP,0.0,Europe,inherited,2.1,Financial,True,Money Management,spouse/widow,False,False
+Howard Schultz,828,2014,1971,Starbucks,Chairman and Chief Executive Officer,coffee,new,60,male,United States,USA,0.0,North America,executive,2.1,Traded Sectors,True,Consumer,not inherited,False,False
+Igor Makarov,828,2014,1992,Itera,founder,gas,new,51,male,Russia,RUS,0.0,Europe,privatized and resources,2.1,Resource Related,False,Energy,not inherited,True,False
+Ihor Kolomoyskyy,828,2014,1992,Privatbank,owner,Banking,new,51,male,Ukraine,UKR,0.0,Europe,self-made finance,2.1,Financial,False,Money Management,not inherited,False,False
+James Coulter,828,2014,1992,TPG Capital,founder,private equity,new,54,male,United States,USA,0.0,North America,self-made finance,2.1,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Jerry Yang,828,2014,1994,Yahoo!,founder,software,new,45,male,United States,USA,0.0,North America,founder non-finance,2.1,New Sectors,True,Technology-Computer,not inherited,True,False
+Johnelle Hunt,828,2014,1961,J.B. Hunt Transport Services,founder,trucking ,new,82,female,United States,USA,0.0,North America,founder non-finance,2.1,0,True,Other,not inherited,True,False
+Lee Bass,828,2014,1919,Sid Richardson Gasoline Co,relation,oil,new,57,male,United States,USA,0.0,North America,inherited,2.1,Resource Related,True,Energy,father,False,False
+Liu Zhongtian,828,2014,1993,Zhongwang Holdings,founder and chairman,aluminum,new,50,male,China,CHN,0.0,East Asia,founder non-finance,2.1,Traded Sectors,False,Non-consumer industrial,not inherited,True,False
+Malvinder and Shivinder Singh,828,2014,1961,Ranbaxy Laboratories,relation,pharmaceuticals,new,0,male,India,IND,0.0,South Asia,inherited,2.1,New Sectors,False,Technology-Medical,3rd generation,False,False
+Michael Jaharis,828,2014,1988,Kos Pharmaceuticals,founder,pharmaceuticals,new,85,male,United States,USA,0.0,North America,founder non-finance,2.1,New Sectors,True,Technology-Medical,not inherited,True,False
+Mustafa Rahmi Koc,828,2014,1926,Koc Holding,relation,"energy, retail, manufacturing",new,83,male,Turkey,TUR,0.0,Middle East/North Africa,inherited,2.1,Financial,False,Diversified financial,3rd generation,False,False
+N. Murray Edwards,828,2014,1989,Canadian Natural Resources,chairman,oil,new,54,male,Canada,CAN,0.0,North America,privatized and resources,2.1,Resource Related,True,Energy,not inherited,False,False
+Raj Kumar & Kishin RK,828,2014,1947,Royal Holdings/RB Capital,relation,real estate,new,59,male,Singapore,SGP,0.0,East Asia,inherited,2.1,Financial,False,Real Estate,father,False,False
+Reinfried Pohl,828,2014,1975,Deutsche Verm?gensberatung?,founder,financial services,new,85,male,Germany,DEU,0.0,Europe,self-made finance,2.1,Financial,True,Money Management,not inherited,True,False
+Richard Schulze,828,2014,1966,Best Buy,founder,retail,new,73,male,United States,USA,0.0,North America,founder non-finance,2.1,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Sandro Veronesi,828,2014,1987,Calzedonia Group,founder,retail,new,54,male,Italy,ITA,0.0,Europe,founder non-finance,2.1,Traded Sectors,True,Consumer,not inherited,True,False
+"Stephen Mandel, Jr.",828,2014,1997,Lone Pine Capital,founder,hedge funds,new,57,male,United States,USA,0.0,North America,self-made finance,2.1,Financial,True,Hedge funds,not inherited,True,False
+Sukanto Tanoto,828,2014,1973,Royal Golden Eagle International,founder,lumber,new,64,male,Indonesia,IDN,0.0,East Asia,self-made finance,2.1,Financial,False,Diversified financial,not inherited,True,False
+Sylvia Stroher,828,2014,1927,Wella AG,relation,hair care,new,58,female,Germany,DEU,0.0,Europe,inherited,2.1,Traded Sectors,True,Consumer,3rd generation,False,False
+T.Y. Tsai,828,2014,1954,Cathay Financial,relation,financial services,new,0,male,Taiwan,Taiwan,0.0,East Asia,inherited,2.1,Financial,False,Money Management,not inherited,True,False
+Taizo Son,828,2014,2002,GungHo Online Entertainment,founder,internet companies,new,0,male,Japan,JPN,0.0,East Asia,founder non-finance,2.1,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Thomas Bruch,828,2014,1828,Globus & Co.,relation,food retail,new,63,male,Germany,DEU,0.0,Europe,inherited,2.1,Non-Traded Sectors,True,"Retail, Restaurant",5th generation or longer,False,False
+Tom Golisano,828,2014,1971,Paychex,founder,payroll processing ,new,72,male,United States,USA,0.0,North America,founder non-finance,2.1,0,True,Other,not inherited,True,False
+Vincent Lo,828,2014,1971,Shui On Group,founder,construction,new,65,male,Hong Kong,HKG,0.0,East Asia,self-made finance,2.1,Financial,False,Real Estate,not inherited,True,False
+Zhang Li,828,2014,1994,Guangzho R&F,chairman,real estate,new,61,male,China,CHN,0.0,East Asia,self-made finance,2.1,Financial,False,Real Estate,not inherited,False,False
+Zhou Hongyi,828,2014,2005,Qihoo,founder,internet companies,new,43,male,China,CHN,0.0,East Asia,founder non-finance,2.1,New Sectors,False,Technology-Computer,not inherited,True,False
+Zhu Gongshan,828,2014,2008,GCL-Poly Energy Holdings,founder,solar energy,new,56,male,China,CHN,0.0,East Asia,privatized and resources,2.1,Resource Related,False,Energy,not inherited,True,False
+Herbert Simon,868,2014,1960,Simon Property Group,founder,real estate,new,79,male,United States,USA,0.0,North America,self-made finance,2.1,Financial,True,Real Estate,not inherited,True,False
+Alec Gores,869,2014,1987,The Gores Group,founder,private equity,new,60,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Alexei Ananyev,869,2014,1992,Technoserv,founder,technology,new,49,male,Russia,RUS,0.0,Europe,self-made finance,2.0,Financial,False,Money Management,not inherited,True,False
+Arne Wilhelmsen,869,2014,1969,Royal Caribbean Cruises,relation,cruises,new,83,male,Norway,NOR,0.0,Europe,inherited,2.0,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Bachtiar Karim,869,2014,1932,Musim Mas,relation,oleochemicals and palm oil,new,57,male,Indonesia,IDN,0.0,East Asia,inherited,2.0,Traded Sectors,False,Non-consumer industrial,father,False,False
+Benjamin de Rothschild,869,2014,1953,Edmond de Rothschild Group,relation,banking,new,50,male,Switzerland,CHE,0.0,Europe,inherited,2.0,Financial,True,Money Management,father,False,False
+Bennett Dorrance,869,2014,1869,Campbell Soup,relation,soup,aquired,68,male,United States,USA,0.0,North America,inherited,2.0,Traded Sectors,True,Consumer,3rd generation,False,False
+Brad Kelley,869,2014,1991,Commonwealth Brands,founder,tobacco,new,57,male,United States,USA,0.0,North America,founder non-finance,2.0,Traded Sectors,True,Consumer,not inherited,True,False
+Bruce Karsh,869,2014,1995,Oaktree Capital Management,founder,asset management,new,58,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+Cai Dongqing,869,2014,1999,Guangdong Alpha Animation and Culture Co,chairman,animation,new,44,male,China,CHN,0.0,East Asia,executive,2.0,New Sectors,False,Technology-Computer,not inherited,False,False
+Carl Bennet,869,2014,1989,Carl Bennet AB,investor,investments,new,62,male,Sweden,SWE,0.0,Europe,self-made finance,2.0,Financial,True,Diversified financial,not inherited,False,False
+Carlo Fidani,869,2014,1948,Orlando Corp,relation,construction,new,59,male,Canada,CAN,0.0,North America,inherited,2.0,Financial,True,Real Estate,3rd generation,False,False
+Carlos Hank Rhon,869,2014,1992,Grupo Financiero Interacciones,founder,banking,new,66,male,Mexico,MEX,0.0,Latin America,privatized and resources,2.0,Financial,False,Money Management,not inherited,True,True
+Catherine Lozick,869,2014,1947,Swagelok,relation,manufacturing,new,69,female,United States,USA,0.0,North America,inherited,2.0,Traded Sectors,True,Non-consumer industrial,father,False,False
+Chanchai Ruayrungruang,869,2014,1984,Reignwood Group,founder,real estate,new,60,male,China,CHN,0.0,East Asia,founder non-finance,2.0,Traded Sectors,False,Consumer,not inherited,True,False
+Clayton Mathile,869,2014,1946,Iams,former CEO,pet food,new,73,male,United States,USA,0.0,North America,executive,2.0,Traded Sectors,True,Consumer,not inherited,False,False
+Daniel Pritzker,869,2014,1957,Hyatt,relation,hotels,aquired,55,male,United States,USA,0.0,North America,inherited,2.0,Financial,True,Real Estate,father,False,False
+Dean White,869,2014,1935,Whiteco Industries,relation,advertising,new,90,male,United States,USA,0.0,North America,inherited,2.0,Financial,True,Real Estate,father,False,False
+Dermot Desmond,869,2014,1995,International Investment and Underwriting,founder,private equity,new,63,male,Ireland,IRL,0.0,Europe,self-made finance,2.0,Financial,True,Money Management,not inherited,True,False
+Dmitry Ananyev,869,2014,1992,Technoserv,founder,technology,new,45,male,Russia,RUS,0.0,Europe,self-made finance,2.0,Financial,False,Money Management,not inherited,True,False
+Dmitry Pumpyansky,869,2014,1934,TMK Pipes,former CEO,steel,privatization,49,male,Russia,RUS,0.0,Europe,privatized and resources,2.0,Resource Related,False,Non-consumer industrial,not inherited,False,False
+"Drayton McLane, Jr.",869,2014,1894,McLane Company,relation,groceries,new,77,male,United States,USA,0.0,North America,inherited,2.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Erwin Franz Mueller,869,2014,1953,Mueller,founder,retail,new,81,male,Germany,DEU,0.0,Europe,founder non-finance,2.0,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Fiona Geminder,869,2014,1948,Visy Industries,relation,paper,new,49,female,Australia,AUS,0.0,North America,inherited,2.0,Traded Sectors,True,Consumer,3rd generation,False,False
+Florentino Perez,869,2014,1983,Actividades de Construccion y Servicios,Chairman and Chief Executive Officer,construction,aquired,66,male,Spain,ESP,0.0,Europe,executive,2.0,Non-Traded Sectors,True,Constrution,not inherited,False,False
+Georg von Opel,869,2014,1862,Opel,relation,cars,new,47,male,Germany,DEU,0.0,Europe,inherited,2.0,Financial,True,Real Estate,4th generation,False,False
+Gordon Getty,869,2014,1904,Getty ,relation,oil,new,80,male,United States,USA,0.0,North America,inherited,2.0,Resource Related,True,Energy,father,False,False
+Guy Laliberte,869,2014,1984,Cirque du Soleil,founder,entertainment,new,54,male,Canada,CAN,0.0,North America,founder non-finance,2.0,0,True,Other,not inherited,True,False
+Heloise Waislitz,869,2014,1948,Visy Industries,relation,paper,new,51,female,Australia,AUS,0.0,North America,inherited,2.0,Traded Sectors,True,Consumer,3rd generation,False,False
+Howard Marks,869,2014,1995,Oaktree Capital Management,founder,asset management,new,67,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Private equity/leveraged buyout,not inherited,True,False
+James Dinan,869,2014,1991,York Capital management,founder,hedge funds,new,54,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Hedge funds,not inherited,True,False
+Jim Breyer,869,2014,2006,Breyer Capital,founder,venture capitalist,new,52,male,United States,USA,0.0,North America,founder non-finance,2.0,New Sectors,True,Technology-Computer,not inherited,True,False
+John Farber,869,2014,1950,ICC Industries,founder,chemicals,new,88,male,United States,USA,0.0,North America,founder non-finance,2.0,Traded Sectors,True,Non-consumer industrial,not inherited,True,False
+John Pritzker,869,2014,1957,Hyatt,relation,hotels,aquired,61,male,United States,USA,0.0,North America,inherited,2.0,Financial,True,Real Estate,father,False,False
+Jorge Perez,869,2014,1979,The Related Companies,founder,real estate,new,64,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Real Estate,not inherited,True,False
+Jose and Francisco Jose Calderon Rojas,869,2014,1890,FEMSA,relation,retail,new,59,male,Mexico,MEX,0.0,Latin America,inherited,2.0,Traded Sectors,False,Consumer,father,False,False
+Li Sze Lim,869,2014,1994,Guangzho R&F,founder and chairman,real estate,new,57,male,Hong Kong,HKG,0.0,East Asia,self-made finance,2.0,Financial,False,Real Estate,not inherited,True,False
+Matt & Dan Walsh,869,2014,1898,Walsh Group,relation,construction,new,0,male,United States,USA,0.0,North America,inherited,2.0,Non-Traded Sectors,True,Constrution,3rd generation,False,False
+Meg Whitman,869,2014,1935,Hewlett-Packard,president and ceo,technology,new,57,female,United States,USA,0.0,North America,executive,2.0,New Sectors,True,Technology-Computer,not inherited,False,False
+Nicolas Berggruen,869,2014,1988,Alpha Investment Management,founder,hedge funds,new,52,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Diversified financial,not inherited,True,False
+Nicolas Puech,869,2014,1837,Hermes,relation,luxury fashion,new,71,male,France,FRA,0.0,Europe,inherited,2.0,Traded Sectors,True,Consumer,5th generation or longer,False,False
+Noam Gottesman,869,2014,1995,GLG Partners,founder,hedge funds,new,52,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Hedge funds,not inherited,True,False
+Or Wai Sheun,869,2014,1961,Kowloon Development,chairman,real estate,new,62,male,Hong Kong,HKG,0.0,East Asia,self-made finance,2.0,Financial,False,Real Estate,not inherited,False,False
+Robert Fisher,869,2014,1969,The Gap,relation,clothing ,new,60,male,United States,USA,0.0,North America,inherited,2.0,Traded Sectors,True,Consumer,father,False,False
+Robert McNair,869,2014,1983,Cogen Technologies,founder,cogeneration,new,77,male,United States,USA,0.0,North America,privatized and resources,2.0,Resource Related,True,Energy,not inherited,True,False
+Ron Baron,869,2014,1982,Baron Capital Group,founder,investment banking,new,70,male,United States,USA,0.0,North America,self-made finance,2.0,Financial,True,Money Management,not inherited,True,False
+Roustam Tariko,869,2014,1998,Russian Standard Vodka,founder,liquor,new,51,male,Russia,RUS,0.0,Europe,self-made finance,2.0,Financial,False,Money Management,not inherited,True,False
+Sam Goi,869,2014,1969,Tee Yih Jia Food Manufacturing,executive chairman,food manufacturing,aquired,65,male,Singapore,SGP,0.0,East Asia,executive,2.0,Traded Sectors,False,Consumer,not inherited,False,False
+Shen Guojun,869,2014,1988,Intime Retail,chairman,retail,new,51,male,China,CHN,0.0,East Asia,executive,2.0,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,False,False
+Shin Chang-Jae,869,2014,1958,Kyobo Life Insurance,relation,insurance,new,60,male,South Korea,KOR,0.0,East Asia,inherited,2.0,Financial,True,Hedge funds,father,False,False
+Sit Kwong Lam,869,2014,1994,Shenzhen Brightoil Group,founder,oil,new,46,male,Hong Kong,HKG,0.0,East Asia,privatized and resources,2.0,Resource Related,False,Energy,not inherited,True,False
+Sun Weijie,869,2014,1997,Yantai Jereh Oilfield Services Group,founder and chairman,oil exploration equipment,new,50,male,China,CHN,0.0,East Asia,founder non-finance,2.0,Traded Sectors,False,Non-consumer industrial,not inherited,True,False
+Thomas Siebel,869,2014,1993,Siebel Systems,founder,software,new,61,male,United States,USA,0.0,North America,founder non-finance,2.0,New Sectors,True,Technology-Computer,not inherited,True,False
+Tsai Hong-tu,869,2014,1962,Cathay Life Insurance,relation,financial services,new,61,male,Taiwan,Taiwan,0.0,East Asia,inherited,2.0,Financial,False,Money Management,father,False,False
+Vyacheslav Kantor,869,2014,1961,Acron Group,president,fertilizers,privatization,60,male,Russia,RUS,0.0,Europe,privatized and resources,2.0,Traded Sectors,False,Consumer,not inherited,False,False
+Wang Wenxue,869,2014,1998,China Fortune Land Development,chairman,real estate,new,46,male,China,CHN,0.0,East Asia,self-made finance,2.0,Financial,False,Real Estate,not inherited,False,False
+William Fisher,869,2014,1969,The Gap,relation,clothing ,new,56,male,United States,USA,0.0,North America,inherited,2.0,Traded Sectors,True,Consumer,father,False,False
+Alex Beard,925,2014,1974,Glencore Xstrata,leadership,mining,new,46,male,United Kingdom,GBR,0.0,Europe,privatized and resources,2.0,Resource Related,True,Mining and metals,not inherited,False,False
+Henry Samueli,925,2014,1991,Broadcom Corporation,founder,semiconductors,new,59,male,United States,USA,0.0,North America,founder non-finance,2.0,New Sectors,True,Technology-Computer,not inherited,True,False
+Nevaldo Rocha,925,2014,1956,Riachuelo,founder,retail,new,84,male,Brazil,BRA,0.0,Latin America,founder non-finance,2.0,Non-Traded Sectors,False,"Retail, Restaurant",not inherited,True,False
+S. Daniel Abraham,925,2014,1940,Slim-Fast,founder,beverages,new,89,male,United States,USA,0.0,North America,founder non-finance,2.0,Traded Sectors,True,Consumer,not inherited,True,False
+Shin Dong-Bin,925,2014,1948,Lotte Group,relation,retail,new,59,male,South Korea,KOR,0.0,East Asia,inherited,2.0,Non-Traded Sectors,True,"Retail, Restaurant",father,False,False
+Wu Yiling,925,2014,1992,Yiling Pharmaceuticals,founder,pharmaceuticals,new,64,male,China,CHN,0.0,East Asia,founder non-finance,2.0,New Sectors,False,Technology-Medical,not inherited,True,False
+Alvaro Saieh Bendeck,931,2014,1871,Corpbanca,Chairman,banking,new,64,male,Chile,CHL,0.0,Latin America,self-made finance,1.9,Financial,False,Money Management,not inherited,False,False
+Andrei Klyamko,931,2014,1995,Smart-Holding,owner,steel,new,52,male,Russia,RUS,0.0,Europe,privatized and resources,1.9,Resource Related,False,Non-consumer industrial,not inherited,False,False
+Andrei Kozitsyn,931,2014,1935,Urals mining and Metals Company,president,mining,privatization,53,male,Russia,RUS,0.0,Europe,privatized and resources,1.9,Resource Related,False,Mining and metals,not inherited,False,False
+Bob Parsons,931,2014,1997,Go Daddy,founder,internet domain and web hosting,new,63,male,United States,USA,0.0,North America,founder non-finance,1.9,New Sectors,True,Technology-Computer,not inherited,True,False
+Chandru Raheja,931,2014,1956,K. Raheja Corp,founder,real estate,new,73,male,India,IND,0.0,South Asia,self-made finance,1.9,Financial,False,Real Estate,not inherited,True,False
+Daniel Roullier,931,2014,1959,Groupe Roullier,founder,fertilizers,new,77,male,France,FRA,0.0,Europe,founder non-finance,1.9,Traded Sectors,True,Consumer,not inherited,True,False
+David Gottesman,931,2014,1964,First Manhattan,founder,investment banking,new,87,male,United States,USA,0.0,North America,self-made finance,1.9,Financial,True,Diversified financial,not inherited,True,False
+Donald Sterling,931,2014,1961,Lesser Towers,owner,real estate,new,78,male,United States,USA,0.0,North America,self-made finance,1.9,Financial,True,Real Estate,not inherited,False,False
+Dulce Pugliese de Godoy Bueno,931,2014,1972,Amil,founder,healthcare management,new,66,female,Brazil,BRA,0.0,Latin America,founder non-finance,1.9,Financial,False,Real Estate,not inherited,True,False
+Eduardo Eurnekian,931,2014,1988,Corporacion America,founder,airports,new,81,male,Argentina,ARG,0.0,Latin America,self-made finance,1.9,Financial,False,Real Estate,not inherited,True,False
+Fayez Sarofim,931,2014,1958,Fayez Sarofim & Co,relation,money management,new,85,male,United States,USA,0.0,North America,self-made finance,1.9,Financial,True,Money Management,not inherited,False,False
+Fritz Draexlmaier,931,2014,1958,Draxlmaier Group,relation,automotive components,new,0,male,Germany,DEU,0.0,Europe,inherited,1.9,Traded Sectors,True,Consumer,father,False,False
+Fu Meicheng,931,2014,2005,Zhejiang Huace Film & TV,chairman,media,new,56,male,China,CHN,0.0,East Asia,executive,1.9,Non-Traded Sectors,False,Media,not inherited,False,False
+Hans Melchers,931,2014,1873,HAL Investments,relation,investments,new,75,male,Netherlands,NLD,0.0,Europe,executive,1.9,Traded Sectors,True,Non-consumer industrial,not inherited,False,False
+Ian Wood,931,2014,1912,Wood Group,relation,oil,new,71,male,United Kingdom,GBR,0.0,Europe,inherited,1.9,Resource Related,True,Energy,father,False,False
+John Arrillaga,931,2014,1960,,founder,real estate,new,76,male,United States,USA,0.0,North America,self-made finance,1.9,Financial,True,Real Estate,not inherited,True,False
+John Kapoor,931,2014,1990,INSYS Thereputics,founder,pharmaceuticals,new,70,male,United States,USA,0.0,North America,founder non-finance,1.9,New Sectors,True,Technology-Medical,not inherited,True,False
+Jonathan Harmsworth,931,2014,1894,Associated Newspapers,relation,media,new,46,male,United Kingdom,GBR,0.0,Europe,inherited,1.9,Non-Traded Sectors,True,Media,4th generation,False,False
+Lev Kvetnoi,931,2014,1937,Vnukovo Airport,owner,airports,privatization,48,male,Russia,RUS,0.0,Europe,privatized and resources,1.9,Non-Traded Sectors,False,Constrution,not inherited,False,False
+Liao Long-Shing,931,2014,1949,Chang Chun Group,relation,petrochemicals,new,0,male,Taiwan,Taiwan,0.0,East Asia,inherited,1.9,Traded Sectors,False,Non-consumer industrial,father,False,False
+Lirio Parisotto,931,2014,1988,Geracao Futuro L Par,founder,invetsments,new,60,male,Brazil,BRA,0.0,Latin America,self-made finance,1.9,Financial,False,Diversified financial,not inherited,True,False
+Michael Klein,931,2014,1957,Casas Bahia,relation,retail,new,63,male,Brazil,BRA,0.0,Latin America,inherited,1.9,Non-Traded Sectors,False,"Retail, Restaurant",father,False,False
+Mikhail Balakin,931,2014,1954,SU-155,chairman,construction,privatization,52,male,Russia,RUS,0.0,Europe,privatized and resources,1.9,Non-Traded Sectors,False,Constrution,not inherited,False,False
+Miloud Chaabi,931,2014,1948,Ynna Holding,founder,hotels and supermarkets,new,85,male,Morocco,MAR,0.0,Middle East/North Africa,self-made finance,1.9,Financial,False,Diversified financial,not inherited,True,False
+Mo Tianquan,931,2014,2012,SouFun Holdings,founder,internet,new,50,male,China,CHN,0.0,East Asia,founder non-finance,1.9,New Sectors,False,Technology-Computer,not inherited,True,False
+Mohamed Al Fayed,931,2014,1849,House of Fraser,owner,retail,aquired,85,male,Egypt,EGY,0.0,Middle East/North Africa,executive,1.9,0,False,0,not inherited,False,False
+Norman Braman,931,2014,1957,Braman Enterprises,founder,retail,new,81,male,United States,USA,0.0,North America,founder non-finance,1.9,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Pat Stryker,931,2014,1941,Stryker Corporation,relation,medical supplies,new,57,female,United States,USA,0.0,North America,inherited,1.9,New Sectors,True,Technology-Medical,3rd generation,False,False
+Richard Li,931,2014,1971,Cheung Kong,relation,real estate,new,47,male,Hong Kong,HKG,0.0,East Asia,inherited,1.9,Non-Traded Sectors,False,Media,father,False,False
+Robert Duggan,931,2014,1991,Pharmacyclics,investor,pharmaceuticals,aquired,69,male,United States,USA,0.0,North America,executive,1.9,New Sectors,True,Technology-Medical,not inherited,False,False
+Ronald Southern,931,2014,1947,ATCO,founder,logistics,new,83,male,Canada,CAN,0.0,North America,privatized and resources,1.9,energy,True,Real Estate,not inherited,True,False
+Rubens Ometto Silveira Mello,931,2014,1936,Cosan,chairman,ethanol,aquired,64,male,Brazil,BRA,0.0,Latin America,privatized and resources,1.9,Resource Related,False,Energy,not inherited,False,False
+Sid Bass,931,2014,1919,Sid Richardson Gasoline Co,relation,oil,new,71,male,United States,USA,0.0,North America,inherited,1.9,Resource Related,True,Energy,father,False,False
+Song Zuowen,931,2014,1978,Nanshan Group,founder,"property, textile manufacturing",new,66,male,China,CHN,0.0,East Asia,privatized and resources,1.9,Financial,False,Diversified financial,not inherited,True,False
+Subhash Chandra,931,2014,1976,Essel Group,founder,media,new,63,male,India,IND,0.0,South Asia,founder non-finance,1.9,Non-Traded Sectors,False,Media,not inherited,True,False
+Sulaiman Al Rajhi,931,2014,1957,Al Rajhi bank,founder,Banking,new,94,male,Saudi Arabia,SAU,0.0,Middle East/North Africa,self-made finance,1.9,Financial,False,Money Management,not inherited,True,False
+Tseng Shin-Yi,931,2014,1949,Chang Chun Group,founder,petrochemicals,new,86,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,1.9,Traded Sectors,False,Non-consumer industrial,not inherited,True,False
+Wei Ing-Chou,931,2014,1991,Tingyi,founder,beverages and food,new,61,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,1.9,Traded Sectors,False,Consumer,not inherited,True,False
+Wei Yin-Chun,931,2014,1991,Tingyi,founder,beverages and food,new,57,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,1.9,Traded Sectors,False,Consumer,not inherited,True,False
+Wei Ying-Chiao,931,2014,1991,Tingyi,founder,beverages and food,new,59,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,1.9,Traded Sectors,False,Consumer,not inherited,True,False
+Wei Yin-Heng,931,2014,1991,Tingyi,founder,beverages and food,new,55,male,Taiwan,Taiwan,0.0,East Asia,founder non-finance,1.9,Traded Sectors,False,Consumer,not inherited,True,False
+Wolfgang Leitner,931,2014,1852,Andritz AG,president and ceo,processing machinary,new,60,male,Austria,AUT,0.0,Europe,executive,1.9,0,True,Other,not inherited,False,False
+Ajay Kalsi,973,2014,1998,Indusgas,founder,gas,new,53,male,India,IND,0.0,South Asia,privatized and resources,1.9,Resource Related,False,Energy,not inherited,True,False
+Ayman Asfari,973,2014,1981,Petrofac,Chief Executive,petrochemicals,new,55,male,United Kingdom,GBR,0.0,Europe,privatized and resources,1.9,Resource Related,True,Energy,not inherited,False,False
+Diego Della Valle,973,2014,1920,Tod's,relation,leather,new,60,male,Italy,ITA,0.0,Europe,executive,1.9,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,False,False
+Hans-Werner Hector,973,2014,1972,SAP AG,founder,software,new,74,male,Germany,DEU,0.0,Europe,founder non-finance,1.9,New Sectors,True,Technology-Computer,not inherited,True,False
+Kavitark Ram Shriram,973,2014,1998,Google,investor,venture capitalist,new,57,male,United States,USA,0.0,North America,self-made finance,1.9,Financial,True,Venture Capital,not inherited,False,False
+Li Shufu,973,2014,1986,Geely Automobile,founder,automobiles,new,50,male,China,CHN,0.0,East Asia,founder non-finance,1.9,Traded Sectors,False,Consumer,not inherited,True,False
+Li Zhongchu,973,2014,1995,Beijing Shiji Information Technology,founder,software,new,50,male,China,CHN,0.0,East Asia,founder non-finance,1.9,New Sectors,False,Technology-Computer,not inherited,True,False
+Marc Ladreit de Lacharriere,973,2014,1991,FIMALAC,founder and CEO,financial services,new,73,male,France,FRA,0.0,Europe,self-made finance,1.9,Financial,True,Money Management,not inherited,True,False
+Mitchell Goldhar,973,2014,1990,SmartCenters,owner,real estate,new,52,male,Canada,CAN,0.0,North America,self-made finance,1.9,Financial,True,Real Estate,not inherited,False,False
+Rahul Bajaj,973,2014,1926,Bajaj Group,relation,automobiles,new,75,male,India,IND,0.0,South Asia,inherited,1.9,Traded Sectors,False,Consumer,3rd generation,False,False
+Stewart Rahr,973,2014,1944,Kinray Inc,relation,pharmaceuticals,new,68,male,United States,USA,0.0,North America,executive,1.9,New Sectors,True,Technology-Medical,not inherited,False,False
+Sun Piaoyang,973,2014,1970,Jiangsu Hengrui Medicine,chairman,pharmaceuticals,new,55,male,China,CHN,0.0,East Asia,executive,1.9,New Sectors,False,Technology-Medical,not inherited,False,False
+Suna Kirac,973,2014,1926,Koc Holding,relation,"energy, retail, manufacturing",new,72,female,Turkey,TUR,0.0,Middle East/North Africa,inherited,1.9,Financial,False,Diversified financial,3rd generation,False,False
+Tahir family,973,2014,1986,Mayapada Group,founder,banking and real estate,new,61,male,Indonesia,IDN,0.0,East Asia,self-made finance,1.9,Financial,False,Diversified financial,not inherited,True,False
+Theodore Rachmat,973,2014,1998,Triputra Group,founder,"palm oil, mining",new,70,male,Indonesia,IDN,0.0,East Asia,self-made finance,1.9,Financial,False,Diversified financial,not inherited,True,False
+Aras Agalarov,988,2014,1998,Crocus International,founder,trade fairs,new,58,male,Russia,RUS,0.0,Europe,self-made finance,1.8,Financial,False,Real Estate,not inherited,True,False
+Arthur Blank,988,2014,1979,Home Depot,founder,retail,new,71,male,United States,USA,0.0,North America,founder non-finance,1.8,Non-Traded Sectors,True,"Retail, Restaurant",not inherited,True,False
+Carlos Rodriguez-Pastor,988,2014,1994,Interbank Group,owner,banking,privatization,54,male,Peru,PER,0.0,Latin America,privatized and resources,1.8,Financial,False,Money Management,not inherited,False,False
+Chao Teng-Hsiung,988,2014,1969,Farglory Land,founder,real estate,new,70,male,Taiwan,Taiwan,0.0,East Asia,self-made finance,1.8,Financial,False,Real Estate,not inherited,True,False
+Che Fengsheng,988,2014,2001,Sihuan Pharmaceutical,founder,pharmaceuticals,new,51,male,China,CHN,0.0,East Asia,founder non-finance,1.8,New Sectors,False,Technology-Medical,not inherited,True,False
+Chen Jinxia,988,2014,1994,Hunan Yongjin Group,relation,pharmaceuticals,new,45,female,China,CHN,0.0,East Asia,inherited,1.8,Financial,False,Diversified financial,spouse/widow,False,False
+Chu Lam Yiu,988,2014,1990,Huabao International Holdings,founder and chairwoman,flavorings,new,44,female,Hong Kong,HKG,0.0,East Asia,founder non-finance,1.8,Traded Sectors,False,Consumer,not inherited,True,False
+Craig McCaw,988,2014,1987,McCaw Cellular,founder,cell phones,new,64,male,United States,USA,0.0,North America,founder non-finance,1.8,Non-Traded Sectors,True,Media,not inherited,True,False
+David Chow,988,2014,1997,Macau Legend,Chairman and Chief Executive Officer,casinos,new,64,male,Macau,MAC,0.0,East Asia,self-made finance,1.8,Financial,False,Real Estate,not inherited,False,False
+Dinara Kulibaeva,988,2014,1923,Halyk Bank,owner,banking,privatization,46,female,Kazakhstan,KAZ,0.0,South Asia,privatized and resources,1.8,Financial,False,Money Management,not inherited,False,True
+Elisabeth Badinter,988,2014,1926,Publicis Groupe,relation,advertising,new,70,female,France,FRA,0.0,Europe,inherited,1.8,Non-Traded Sectors,True,Media,father,False,False
+Eric Lefkofsky,988,2014,2008,Groupon,founder,internet companies,new,44,male,United States,USA,0.0,North America,founder non-finance,1.8,New Sectors,True,Technology-Computer,not inherited,True,False
+Filiz Sahenk,988,2014,1951,Dogus Holding,relation,"construction,banking",new,47,female,Turkey,TUR,0.0,Middle East/North Africa,inherited,1.8,Financial,False,Money Management,father,False,False
+Gary Magness,988,2014,1968,TCI,relation,cable,new,60,male,United States,USA,0.0,North America,inherited,1.8,Non-Traded Sectors,True,Media,father,False,False
+Gil Shwed,988,2014,1993,Check Point,founder,software,new,46,male,Israel,ISR,0.0,Middle East/North Africa,founder non-finance,1.8,New Sectors,False,Technology-Computer,not inherited,True,False

@@ -1,0 +1,6 @@
+SELECT ?p (MAX(?s) AS ?cs) (SAMPLE(?org) AS ?o) WHERE {
+  VALUES ?t { wd:Q4830453 wd:Q783794 wd:Q6881511 wd:Q891723 wd:Q167037 wd:Q210167 wd:Q1589009 wd:Q219577 wd:Q18388277 wd:Q1631111 wd:Q2085381 wd:Q431289 wd:Q507619 wd:Q1137109 wd:Q163740 }
+  ?org wdt:P31 ?t ; wdt:P112 ?p ; wikibase:sitelinks ?s .
+  ?p wdt:P31 wd:Q5 .
+  FILTER(?s >= 8)
+} GROUP BY ?p

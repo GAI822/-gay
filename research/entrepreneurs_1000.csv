@@ -1,0 +1,1001 @@
+qid,name,ja,born,gender,country,n_citizenships,main_company,company_sitelinks,n_orgs_founded,age_first_founding,schools,elite_school,tech_background,notable_father,father_business,occupations
+Q181,Jimmy Wales,ジミー・ウェールズ,1966,male,United States,2,Q180,215,19,30,Auburn University; University of Alabama; Indiana University Bloomington; Indiana University; Randolph School,False,True,False,False,Wikimedian; businessperson; computer scientist; entrepreneur; merchant; orator; researcher
+Q4934,Larry Page,ラリー・ペイジ,1973,male,United States,1,Q95,212,8,24,University of Michigan; Stanford University; East Lansing High School; Interlochen Center for the Arts,True,True,True,False,computer scientist; engineer; entrepreneur
+Q92764,Sergey Brin,セルゲイ・ブリン,1973,male,Soviet Union,2,Q95,212,8,24,University of Maryland; Stanford University; Eleanor Roosevelt High School; Johns Hopkins Center for Talented Youth,True,True,True,False,author; business executive; computer scientist; entrepreneur; inventor; technology entrepreneur
+Q19837,Steve Jobs,スティーブ・ジョブズ,1955,male,United States,1,Q312,184,3,21,Reed College; Homestead High School; De Anza College,False,True,True,False,computer scientist; designer; entrepreneur; executive producer; film producer; financier; founder; general manager; inventor; technology entrepreneur
+Q483382,Steve Wozniak,スティーブ・ウォズニアック,1950,male,United States,3,Q312,184,2,26,"University of California, Berkeley; De Anza College; Homestead High School; University of Colorado; University of Colorado Boulder",True,True,False,False,actor; businessperson; computer scientist; electronics technician; engineer; entrepreneur; inventor; programmer; teacher
+Q332591,ロナルド・ウェイン,ロナルド・ウェイン,1934,male,United States,1,Q312,184,1,42,High School of Art and Design,False,True,False,False,computer scientist; engineer; entrepreneur; writer
+Q5284,Bill Gates,ビル・ゲイツ,1955,male,United States,1,Q2283,178,14,17,Lakeside School; Harvard College,True,True,True,True,bridge player; business magnate; computer scientist; entrepreneur; founder; investor; patron of the arts; philanthropist; programmer; technology entrepreneur; writer
+Q162005,Paul Allen,ポール・アレン,1953,male,United States,1,Q2283,178,17,19,Washington State University; Harvard University; Lakeside School,True,True,True,False,art collector; businessperson; co-founder; composer; computer scientist; entrepreneur; film producer; inventor; investor; musician; philanthropist; programmer; record producer; television producer
+Q358556,Kiichirō Toyoda,豊田喜一郎,1894,male,Japan,2,Q53268,149,2,43,Tokyo Imperial University; Q11494054; Meiwa High School; Second Higher School,False,False,True,True,entrepreneur; industrialist
+Q8704,Walt Disney,ウォルト・ディズニー,1901,male,United States,1,Q7414,142,13,20,Kansas City Art Institute; McKinley High School; Central High School,False,True,True,True,actor; animator; caricaturist; comics artist; designer; director; draftsperson; film actor; film director; film producer; illustrator; inventor; manufacturer; painter; producer; television presenter; voice actor; writer
+Q347432,Roy O. Disney,ロイ・O・ディズニー,1893,male,United States,1,Q7414,142,6,30,,False,False,True,True,banker; entrepreneur; film producer
+Q319648,Ray Kroc,レイ・クロック,1902,male,United States,1,Q38076,139,2,38,Chester,False,False,True,False,businessperson; entrepreneur; restaurateur; salesperson; writer
+Q918687,Col Needham,コル・ニーダム,1967,male,United Kingdom,1,Q37312,134,2,23,Audenshaw School,False,True,False,False,businessperson; computer scientist
+Q456052,Fusajirō Yamauchi,山内房治郎,1859,male,Japan,1,Q8093,133,1,30,,False,False,False,False,entrepreneur
+Q982438,Eugenio Canfari,,1877,male,Italy,2,Q1422,132,1,20,,False,False,False,False,association football player; businessperson
+Q967016,Umberto Malvano,,1884,male,Italy,2,Q1422,132,1,13,,False,True,False,False,association football player; association football referee; engineer
+Q3266451,Luigi Gibezzi,,1883,male,Italy,2,Q1422,132,1,14,,False,True,False,False,association football player; engineer
+Q312556,Jeff Bezos,ジェフ・ベゾス,1964,male,United States,1,Q3884,125,4,30,Princeton University; Miami Palmetto High School; River Oaks Elementary School,True,True,True,False,business oligarch; commercial astronaut; computer scientist; entrepreneur; programmer
+Q40224,Carl Benz,カール・ベンツ,1844,male,Republic of Baden,2,Q36008,121,4,39,University of Karlsruhe,False,True,False,False,engineer; inventor
+Q57098,Gottlieb Daimler,ゴットリープ・ダイムラー,1834,male,Kingdom of Württemberg,1,Q27539,121,4,56,University of Stuttgart,False,True,True,False,engineer; entrepreneur; industrialist; inventor
+Q77125,Wilhelm Maybach,ヴィルヘルム・マイバッハ,1846,male,Germany,1,Q36008,121,4,63,,False,True,False,False,engineer; entrepreneur; industrialist; inventor
+Q317521,Elon Musk,イーロン・マスク,1971,male,South Africa,3,Q193701,118,16,24,Smith School of Business; The Wharton School; University of Pennsylvania; Pretoria Boys High School; Waterkloof House Preparatory School; Queen's University; Stanford University; Bryanston High School; University of Pretoria,True,True,True,True,civil servant; dub actor; engineer; entrepreneur; financier; investor; philanthropist; politician; programmer; technology entrepreneur
+Q72513,Karl Rapp,,1882,male,Germany,1,Q26678,118,2,31,,False,True,False,False,engineer; entrepreneur; military flight engineer
+Q113393,Franz Josef Popp,フランツ・ヨーゼフ・ポッツ,1886,male,Austria,2,Q26678,118,1,30,Brno University of Technology; German Technical University in Brno,False,True,False,False,designer; engineer; entrepreneur
+Q66756,Gustav Otto,,1883,male,Germany,1,Q26678,118,3,32,Technical University of Munich,False,True,True,True,aircraft pilot; engineer; military flight engineer
+Q79091,Camillo Castiglioni,,1879,male,Austria,3,Q26678,118,2,35,,False,True,False,False,art collector; banker; economist; engineer; entrepreneur; financier
+Q8768,Henry Ford,ヘンリー・フォード,1863,male,United States,1,Q44294,117,16,38,Detroit Business Institute; Bryant & Stratton College,False,True,True,True,business magnate; editor; engineer; entrepreneur; industrialist; inventor; journalist; politician; racing automobile driver; writer
+Q1673265,Irv Robbins,アーヴ・ロビンス,1917,male,Canada,2,Q584601,116,1,28,Q219563; Garfield High School; Stadium High School,False,False,False,False,businessperson
+Q5000681,Burt Baskin,バート・バスキン,1913,male,United States,1,Q584601,116,1,32,University of Illinois Urbana-Champaign,False,False,False,False,entrepreneur
+Q58035,August Horch,A. ホルヒ,1868,male,Kingdom of Prussia,1,Q23317,115,4,36,,False,True,False,False,design engineer; engineer; entrepreneur; racing automobile driver; racing driver
+Q310845,Akio Morita,盛田昭夫,1921,male,Japan,2,Q41187,114,2,25,University of Osaka,False,True,False,False,businessperson; engineer; physicist; supervisor
+Q352496,Masaru Ibuka,井深大,1908,male,Japan,2,Q41187,114,2,38,Waseda University,False,True,False,False,engineer; entrepreneur; writer
+Q435716,"Thomas John Watson, Sr.",トーマス・J・ワトソン,1874,male,Canada,1,Q37156,113,2,37,Columbia University,True,False,False,False,chief executive officer; entrepreneur
+Q2960084,Charles Ranlett Flint,チャールズ・フリント,1850,male,United States,1,Q37156,113,2,61,New York University Tandon School of Engineering,False,False,True,False,entrepreneur
+Q2271104,Fredrik Idestam,フレドリク・イデスタム,1838,male,Grand Duchy of Finland,1,Q1418,112,3,27,,False,True,True,False,businessperson; engineer; entrepreneur; mining engineer
+Q1903673,Martin Eberhard,マーティン・エバーハード,1960,male,United States,1,Q478214,112,1,43,University of Illinois Urbana-Champaign; York Community High School,False,True,False,False,engineer; entrepreneur
+Q2668824,Leo Mechelin,レオ・メシュリン,1839,male,Grand Duchy of Finland,1,Q1418,112,1,26,University of Helsinki,False,False,True,False,banker; entrepreneur; politician
+Q1892831,Marc Tarpenning,マーク・ターペニング,1964,male,United States,1,Q478214,112,1,39,"University of California, Berkeley",True,True,False,False,engineer; entrepreneur
+Q297024,Dimitrios Vikelas,ディミトリオス・ヴィケラス,1835,male,Greece,1,Q40970,110,1,59,University College London,False,False,False,False,businessperson; historian; poet; politician; prose writer; scholar; translator; writer
+Q76751,Adolf Dassler,アドルフ・ダスラー,1900,male,Germany,1,Q3895,107,1,24,,False,False,False,False,entrepreneur; fashion designer; politician
+Q214826,William Boeing,ウィリアム・ボーイング,1881,male,United States,1,Q66,107,4,35,Yale University; Yale School of Engineering and Applied Science; Sheffield Scientific School,True,True,True,False,aircraft pilot; businessperson; engineer; entrepreneur
+Q313304,Soichiro Honda,本田宗一郎,1906,male,Japan,2,Q9584,105,3,42,Hamamatsu Advanced Institute of Technology; Hamamatsu Shiritsu Futamata Elementary School,False,True,False,False,businessperson; engineer; entrepreneur
+Q901670,Daniel Ek,ダニエル・エク,1983,male,Sweden,1,Q689141,105,3,23,,False,True,False,False,computer scientist; entrepreneur; manager
+Q770584,Hal Abelson,ハル・アベルソン,1947,male,United States,1,Q43449,105,1,54,Princeton University; Massachusetts Institute of Technology,True,True,False,False,artificial intelligence researcher; computer scientist; electrical engineer; mathematician
+Q62098183,Martin Lorentzon,,1969,male,Sweden,1,Q689141,105,2,37,"Chalmers University of Technology; Stockholm School of Economics; School of Business, Economics and Law; Stockholm University",False,False,False,False,entrepreneur; manager
+Q1320253,Takeo Fujisawa,藤沢武夫,1910,male,Japan,2,Q9584,105,1,38,,False,False,False,False,businessperson
+Q5386427,Eric Eldred,エリック・エルドレッド,1943,male,United States,1,Q43449,105,1,58,Harvard University; Harvard Extension School,True,False,False,False,publisher
+Q2767535,Emilio Azcárraga Milmo,,1930,male,Mexico,2,Q47099,105,2,43,Culver Academies,False,False,True,True,businessperson
+Q243969,Gordon Moore,ゴードン・ムーア,1929,male,United States,1,Q248,103,3,21,"California Institute of Technology; University of California, Berkeley; San José State University; Sequoia High School",True,True,False,False,chemist; engineer; entrepreneur; philanthropist; physicist
+Q241735,Robert Noyce,ロバート・ノイス,1927,male,United States,1,Q248,103,1,41,Grinnell College; Massachusetts Institute of Technology,True,True,True,False,businessperson; computer scientist; inventor; physicist
+Q432929,Andrew Grove,アンドルー・グローヴ,1936,male,United States,2,Q248,103,1,32,"University of California, Berkeley; City University of New York",True,True,False,False,computer scientist; engineer; entrepreneur; professor; scientist; writer
+Q216932,Ingvar Kamprad,イングヴァル・カンプラード,1926,male,Sweden,1,Q54078,101,7,17,,False,False,True,False,businessperson; designer; entrepreneur
+Q7407093,Sam Altman,サム・アルトマン,1985,male,United States,1,Q21708200,100,4,27,Stanford University; John Burroughs School,True,True,False,False,chief executive officer; entrepreneur; programmer
+Q21712134,Ilya Sutskever,イリア・スーツキヴァー,1986,male,Israel,3,Q21708200,100,2,29,Stanford University; University of Toronto; Open University of Israel,True,True,False,False,artificial intelligence researcher; computer scientist; mathematician
+Q100604534,Greg Brockman,グレッグ・ブロックマン,1987,male,United States,1,Q21708200,100,1,28,Harvard University; Massachusetts Institute of Technology; Red River High School; University of North Dakota,True,True,False,False,entrepreneur; investor; programmer; researcher
+Q56037405,Andrej Karpathy,アンドレイ・カルパシー,1986,male,Slovakia,2,Q21708200,100,1,29,Stanford University,True,True,False,False,artificial intelligence researcher; computer scientist
+Q27733815,Wojciech Zaremba,ヴォイチェフ・ザレンバ,1988,male,Poland,1,Q21708200,100,1,27,New York University; University of Warsaw; École polytechnique,True,True,False,False,computer scientist; mathematician
+Q4088422,Trevor Blackwell,トリヴァー・ブラックウェル,1969,male,Canada,1,Q2616400,100,3,32,Harvard University; Carleton University,True,True,False,False,computer scientist; engineer; entrepreneur; inventor; programmer
+Q103236782,John Schulman,ジョン・シュルマン,,male,,0,Q21708200,100,1,,"University of California, Berkeley; California Institute of Technology",True,True,False,False,computer scientist
+Q128804411,Vicki Cheung,,,female,,0,Q21708200,100,1,,,False,True,False,False,engineer
+Q135493411,Pamela Vagata,,,female,United States,1,Q21708200,100,2,,,False,True,False,False,engineer; software developer
+Q181282,Enzo Ferrari,エンツォ・フェラーリ,1898,male,Italy,2,Q27586,98,2,41,,False,False,False,False,entrepreneur; industrialist; racing automobile driver
+Q120450,Harland Sanders,カーネル・サンダース,1890,male,United States,1,Q524757,98,3,40,La Salle Extension University,False,False,False,False,brand ambassador; cook; entrepreneur; restaurateur; writer
+Q3438767,Roger Béteille,,1921,male,France,1,Q67,97,1,48,École polytechnique; Institut Supérieur de l'Aéronautique et de l'Espace; Centre des hautes études de l'Armement,True,True,False,False,aerospace engineer; engineer; military flight engineer
+Q3132187,Henri Ziegler,アンリ・ジグラー,1906,male,France,1,Q67,97,1,63,École polytechnique; Collège Stanislas de Paris; Institut Supérieur de l'Aéronautique et de l'Espace,True,True,False,False,French resistance fighter; engineer; military flight engineer
+Q70745,Felix Kracht,フェリックス・クラヒト,1912,male,Germany,1,Q67,97,1,57,,False,True,False,False,engineer; military flight engineer
+Q712802,Ren Zhengfei,任正非,1944,male,People's Republic of China,1,Q160120,96,1,43,Chongqing Jianzhu University,False,False,True,False,businessperson; entrepreneur
+Q6263262,John Watts,,1550,male,,0,Q83164,95,1,50,,False,False,False,False,businessperson
+Q93161,Edwin Catmull,エド・キャットムル,1945,male,United States,1,Q127552,94,1,41,University of Utah; Granite High School,False,True,False,False,computer scientist; engineer; executive producer; film director
+Q2761378,Alvy Ray Smith,アルヴィ・レイ・スミス,1943,male,United States,1,Q127552,94,1,43,New Mexico State University; Stanford University,True,True,False,False,computer scientist; engineer; film director; screenwriter
+Q941489,Genichi Kawakami,川上源一,1912,male,Japan,2,Q158888,94,1,43,Takachiho University,False,False,True,False,businessperson; executive producer
+Q1169061,Martin Goodman,マーティン・グッドマン,1908,male,United States,1,Q173496,93,7,31,,False,False,False,False,businessperson; editor
+Q57290,Henri Nestlé,アンリ・ネスレ,1814,male,Free City of Frankfurt,2,Q160746,92,2,52,,False,True,True,False,chemist; entrepreneur; pharmacist
+Q3182579,John Taylor Johnston,ジョン・ジョンストン,1820,male,United States,1,Q160236,92,1,50,New York University; Yale Law School,True,False,True,False,art collector; businessperson
+Q57249,Ferdinand Porsche,フェルディナント・ポルシェ,1875,male,Germany,3,Q40993,91,1,56,,False,True,False,False,automotive engineer; design engineer; entrepreneur; inventor; racing automobile driver
+Q348483,Pierre Omidyar,ピエール・オミダイア,1967,male,United States,1,Q58024,91,9,28,Tufts University; St. Andrew's Episcopal School; Potomac School; Tufts University School of Engineering,False,True,False,False,computer scientist; economist; entrepreneur; manager; philanthropist; programmer
+Q95583,Adolf Rosenberger,アドルフ・ローゼンベルガー,1900,male,Germany,2,Q40993,91,1,31,,False,False,False,False,entrepreneur; merchant; racing automobile driver
+Q71014,Paul Reuter,ポール・ジュリアス・ロイター,1816,male,Electorate of Hesse,2,Q130879,90,2,35,,False,False,False,False,banker; entrepreneur; journalist; publisher; writer
+Q381381,William Durant,ウィリアム・C・デュラント,1861,male,United States,1,Q81965,90,8,47,,False,False,False,False,entrepreneur; industrialist
+Q404867,Yoshisuke Aikawa,鮎川義介,1880,male,Japan,2,Q20165,90,4,48,University of Tokyo,True,False,False,False,entrepreneur; politician
+Q2580296,William R. Gorham,ウィリアム・R・ゴーハム,1888,male,Japan,2,Q20165,90,1,45,Heald College,False,True,False,False,engineer
+Q5082687,Charles Stewart Mott,チャールズ・ステュアート・モット,1875,male,United States,1,Q81965,90,4,33,Stevens Institute of Technology,False,False,False,False,businessperson; entrepreneur; politician
+Q557305,Phil Knight,フィル・ナイト,1938,male,United States,1,Q483915,89,3,26,University of Oregon; Stanford University; Oregon State University; Cleveland High School; Charles H. Lundquist College of Business,True,False,True,False,businessperson; entrepreneur; philanthropist; writer
+Q861967,Bill Bowerman,ビル・バウアーマン,1911,male,United States,1,Q483915,89,1,53,University of Oregon; North Medford High School; South Medford High School; Hill Military Academy; Charles H. Lundquist College of Business,False,False,True,False,athletics competitor; entrepreneur; track and field coach
+Q36215,Mark Zuckerberg,マーク・ザッカーバーグ,1984,male,United States,1,Q380,88,6,20,Harvard University; Phillips Exeter Academy; Ardsley High School; Johns Hopkins Center for Talented Youth; Mercy University; New York Medical College,True,True,True,False,chief executive officer; computer scientist; entrepreneur; patron of the arts; philanthropist; programmer
+Q312663,Eduardo Saverin,エドゥアルド・サベリン,1982,male,Brazil,3,Q380,88,2,22,Harvard University; Eliot House,True,True,False,False,computer scientist; economist; entrepreneur
+Q370217,Dustin Moskovitz,ダスティン・モスコヴィッツ,1984,male,United States,1,Q380,88,5,20,Harvard University; Vanguard High School,True,True,False,False,computer scientist; entrepreneur
+Q315610,Giovanni Agnelli,ジョヴァンニ・アニェッリ,1866,male,Kingdom of Italy,1,Q27597,88,10,33,,False,True,True,True,engineer; entrepreneur; industrialist; politician; racing automobile driver
+Q370321,Chris Hughes,クリス・ヒューズ,1983,male,United States,1,Q380,88,2,21,Harvard University; Phillips Academy; Harvard College,True,True,False,False,businessperson; computer scientist; entrepreneur
+Q9000717,Lei Jun,雷軍,1969,male,People's Republic of China,1,Q1636958,88,1,41,Wuhan University,False,True,False,False,businessperson; chief executive officer; engineer; entrepreneur; politician
+Q18745545,Lin Bin,林斌,1961,male,People's Republic of China,1,Q1636958,88,1,49,Sun Yat-sen University,False,True,False,False,engineer; entrepreneur
+Q305177,Jensen Huang,ジェンスン・フアン,1963,male,Taiwan,2,Q182477,87,1,30,Oregon State University; Stanford University; Aloha High School; Oneida Baptist Institute; Ruamrudee International School,True,True,False,False,chief executive officer; computer scientist; electrical engineer; entrepreneur; founder; manager
+Q311999,Ferruccio Lamborghini,フェルッチオ・ランボルギーニ,1916,male,Kingdom of Italy,2,Q35886,87,2,32,,False,True,False,False,engineer; entrepreneur; industrialist; mechanic; racing automobile driver
+Q92945,Brewster Kahle,ブリュースター・ケール,1960,male,United States,1,Q461,87,3,36,Massachusetts Institute of Technology; Scarsdale High School,True,True,False,False,archivist; author; computer scientist; digital librarian; entrepreneur; librarian
+Q1344392,John Warnock,ジョン・ワーノック,1940,male,United States,1,Q11463,87,1,42,University of Utah; Olympus High School,False,True,False,False,businessperson; computer scientist; engineer; entrepreneur; mathematician
+Q2959209,Charles Geschke,チャールス・ゲシキ,1939,male,United States,1,Q11463,87,1,43,Carnegie Mellon University; Xavier University,False,True,False,False,computer scientist; entrepreneur; software developer; university teacher
+Q5107317,Chris Malachowsky,クリス・マラコウスキー,1959,male,United States,1,Q182477,87,1,34,University of Florida; Santa Clara University; Ocean Township High School; SCU Leavey School of Business,False,True,False,False,engineer
+Q5195858,Curtis Priem,カーティス・プリエム,1958,male,United States,1,Q182477,87,1,35,Rensselaer Polytechnic Institute,False,True,False,False,engineer
+Q380484,David Packard,デビッド・パッカード,1912,male,United States,1,Q80978,86,4,27,Stanford University; Centennial High School,True,True,True,False,computer scientist; engineer; entrepreneur
+Q380467,Bill Hewlett,ウィリアム・ヒューレット,1913,male,United States,1,Q80978,86,6,26,Stanford University; Massachusetts Institute of Technology,True,True,False,False,computer scientist; engineer; entrepreneur
+Q497827,Sam Walton,サム・ウォルトン,1918,male,United States,1,Q483551,84,3,36,University of Missouri; David H. Hickman High School; Trulaske College of Business,False,False,True,False,businessperson; economist; entrepreneur
+Q76793,Klaus Schwab,クラウス・シュワブ,1938,male,Germany,1,Q170418,84,3,33,ETH Zurich; University of Fribourg; John F. Kennedy School of Government; Spohn-Gymnasium Ravensburg,False,True,True,False,economist; engineer; pedagogue; scientist
+Q7439,リチャード・ストールマン,リチャード・ストールマン,1953,male,United States,1,Q48413,83,5,30,Harvard University; Massachusetts Institute of Technology; Harvard School of Engineering and Applied Sciences,True,True,False,False,activist; blogger; computer scientist; engineer; inventor; programmer
+Q131847088,Liang Wenfeng,梁文鋒,1985,male,People's Republic of China,1,Q131577453,83,2,30,Zhejiang University; Zhejiang University,False,True,False,False,artificial intelligence researcher; engineer; entrepreneur; hedge fund manager; trader
+Q1045031,Liu Chuanzhi,柳伝志,1944,male,People's Republic of China,2,Q14799,83,2,40,Xidian University,False,True,False,False,businessperson; computer scientist; engineer; entrepreneur; politician
+Q6837925,Michio Suzuki,鈴木道雄,1887,male,Japan,2,Q181642,83,1,22,Q28682293,False,True,False,False,businessperson; engineer; inventor
+Q3274710,Jujiro Matsuda,松田重次郎,1875,male,Japan,2,Q35996,82,1,45,,False,False,False,False,entrepreneur
+Q16602077,Tom Preston-Werner,トム・プレストン・ワーナー,1979,male,United States,1,Q364,82,3,28,Dubuque Senior High School; Harvey Mudd College,False,True,False,False,business executive; businessperson; computer scientist; programmer; software developer; software engineer
+Q27940879,クリス・ワンストラス,クリス・ワンストラス,1985,male,United States,1,Q364,82,2,22,St. Xavier High School; University of Cincinnati,False,False,False,False,entrepreneur; software developer
+Q55760767,P. J. Hyett,P.J.ハイエット,1985,male,,0,Q364,82,1,22,North Central College,False,True,False,False,businessperson; programmer
+Q218630,Michael Dell,マイケル・デル,1965,male,United States,1,Q30873,81,7,19,University of Texas at Austin; Memorial High School,False,True,False,False,businessperson; chief executive officer; computer scientist; entrepreneur; financier; investor; philanthropist
+Q375126,Emil Škoda,エミール・フォン・シュコーダ,1839,male,Cisleithania,1,Q29637,80,3,20,Czech Technical University in Prague; Karlsruhe Institute of Technology,False,True,True,False,engineer; entrepreneur; industrialist; mechanical engineer; politician; technician; university teacher
+Q706093,Václav Laurin,,1865,male,Austria–Hungary,1,Q29637,80,2,30,,False,True,False,False,engineer; entrepreneur; factory owner; inventor; mechanic; technician
+Q1348741,Václav Klement,,1868,male,Austria–Hungary,1,Q29637,80,2,27,,False,True,False,False,bookseller; businessperson; economist; entrepreneur; factory owner; industrialist; inventor; mechanic; merchant
+Q92759,Larry Ellison,ラリー・エリソン,1944,male,United States,1,Q19900,79,7,33,University of Illinois Urbana-Champaign; University of Chicago; South Shore High School,False,True,False,False,actor; aircraft pilot; businessperson; computer scientist; entrepreneur
+Q58577,Werner von Siemens,ヴェルナー・フォン・ジーメンス,1816,male,German Reich,1,Q81230,79,6,31,Katharineum,False,True,True,False,engineer; entrepreneur; industrialist; inventor; military engineer; physicist; politician; railway engineer; technician
+Q252785,Kōnosuke Matsushita,松下幸之助,1894,male,Japan,2,Q53247,79,9,24,,False,True,False,False,businessperson; entrepreneur; industrialist; inventor; politician
+Q1687865,Jerry Sanders,ジェリー・サンダース,1936,male,United States,1,Q128896,79,1,33,University of Illinois Urbana-Champaign; Robert Lindblom Math & Science Academy,False,True,False,False,computer scientist; entrepreneur
+Q930948,Edwin Turney,,1929,male,United States,1,Q128896,79,1,40,,False,False,False,False,entrepreneur
+Q2744012,Bob Miner,,1941,male,United States,1,Q19900,79,1,36,University of Illinois Urbana-Champaign,False,True,False,False,businessperson; computer scientist
+Q5335240,Ed Oates,,1946,male,United States,1,Q19900,79,1,31,San José State University; Campbell High School,False,True,False,False,computer scientist
+Q116785477,William Henry Donaldson,,1864,male,United States,1,Q485240,79,1,30,,False,False,True,True,publisher
+Q725825,Nicola Romeo,ニコラ・ロメオ,1876,male,Kingdom of Italy,1,Q26921,78,2,34,University of Naples Federico II,False,True,False,False,businessperson; engineer; entrepreneur; politician
+Q1351930,Gerard Philips,ヘラルド・フィリップス,1858,male,Kingdom of the Netherlands,1,Q170416,78,2,33,Delft University of Technology,False,True,True,True,art collector; businessperson; engineer; industrialist; instrument maker
+Q3371277,Paul Galvin,,1895,male,United States,1,Q259011,78,1,33,Illinois Institute of Technology,False,False,False,False,businessperson; entrepreneur
+Q1453131,Frederik Philips,,1830,male,Kingdom of the Netherlands,1,Q170416,78,1,61,,False,False,True,True,businessperson; instrument maker
+Q112036597,Joseph Galvin,,,male,United States,1,Q259011,78,1,,,False,False,False,False,businessperson
+Q468467,Jeong Ju-yung,鄭周永,1915,male,South Korea,1,Q55931,77,10,32,George Washington University; Waseda University,False,False,True,False,autobiographer; entrepreneur; industrialist; politician
+Q1373662,Marcus Loew,マーカス・ロウ,1870,male,United States,1,Q179200,77,2,34,,False,False,False,False,entrepreneur; film producer; impresario
+Q5495661,Fred Kilgour,フレッド・キルゴア,1914,male,United States,1,Q190593,77,1,53,Harvard University; Harvard College,True,False,False,False,businessperson; librarian; military officer
+Q347418,Gabe Newell,ゲイブ・ニューウェル,1962,male,United States,1,Q193559,76,2,34,Harvard University; Davis Senior High School,True,True,False,False,computer scientist; entrepreneur; game designer; programmer; video game designer
+Q658774,Mike Harrington,マイク・ハリントン,1964,male,United States,1,Q193559,76,2,32,,False,True,False,False,computer scientist; engineer; manager; programmer
+Q71055,Charles Pfizer,チャールズ・ファイザー,1824,male,Kingdom of Württemberg,2,Q206921,76,1,25,,False,True,False,False,chemist; entrepreneur
+Q648454,Henri Deterding,,1866,male,Kingdom of the Netherlands,1,Q154950,76,1,24,,False,False,False,False,art collector; entrepreneur
+Q336224,"Marcus Samuel, 1st Viscount Bearsted",マーカス・サミュエル,1853,male,United Kingdom,1,Q154950,76,3,23,,False,False,True,True,entrepreneur; politician
+Q18748980,Charles F. Erhart,チャールズ・F・エアハート,1821,male,Germany,1,Q206921,76,1,28,,False,True,False,False,businessperson; chemist
+Q76780,Matthias Ettrich,マティアス・エトリッヒ,1972,male,Germany,1,Q1431,75,2,24,University of Tübingen,False,True,False,False,computer scientist; engineer; programmer; software engineer
+Q717411,Tanaka Hisashige,田中久重,1799,male,Japan,1,Q49125,75,1,76,,False,True,False,False,inventor
+Q639725,Tony Ryan,トニー・ライアン,1936,male,Ireland,1,Q170614,75,2,39,"Trinity College, Dublin; CBS Thurles; Northwestern University",False,False,False,False,businessperson; entrepreneur
+Q335047,Bill Joy,ビル・ジョイ,1954,male,United States,1,Q14647,74,1,28,"University of Michigan; University of California, Berkeley; North Farmington High School",True,True,False,False,businessperson; computer scientist; engineer; programmer
+Q738005,Vinod Khosla,ビノッド・コースラ,1955,male,United States,1,Q14647,74,3,27,Indian Institute of Technology Delhi; Carnegie Mellon University; Stanford Graduate School of Business; Stanford University; Mount St Mary's School (New Delhi),True,False,False,False,businessperson
+Q4123823,Arkady Volozh,アルカジー・ヴォロジ,1964,male,Soviet Union,4,Q5281,74,1,36,Gubkin University,False,True,True,False,computer scientist; entrepreneur; mathematician
+Q65344,Andy Bechtolsheim,アンディ・ベクトルシャイム,1955,male,Germany,1,Q14647,74,2,27,Stanford University; Carnegie Mellon University; Technical University of Munich; Deutsche Schule Rom; Bodensee-Gymnasium Lindau,True,True,False,False,businessperson; computer scientist; electrical engineer; engineer; inventor
+Q4412749,Ilya Segalovich,イリア・セガロビッチ,1964,male,Soviet Union,2,Q5281,74,1,36,Russian State Geological Prospecting University; National School of Physics and Math,False,True,False,False,chief technology officer; computer scientist; entrepreneur; programmer
+Q1668164,Scott McNealy,スコット・マクネリ,1954,male,United States,1,Q14647,74,1,28,Harvard University; Stanford University; Stanford Graduate School of Business; Cranbrook Educational Community,True,True,False,False,businessperson; computer scientist
+Q215959,John Pemberton,ジョン・ペンバートン,1831,male,United States,1,Q3295867,73,1,55,Wesleyan College,False,True,True,False,businessperson; inventor; pharmaceutical industry
+Q7836291,Travis Kalanick,トラビス・カラニック,1976,male,United States,1,Q780442,73,3,25,"University of California, Los Angeles; Granada Hills Charter High School",False,True,False,False,businessperson; computer scientist; entrepreneur
+Q744866,Asa Griggs Candler,エイサ・G・キャンドラー,1851,male,United States,1,Q3295867,73,2,35,,False,False,False,False,entrepreneur; politician
+Q5523871,Garrett Camp,ギャレット・キャンプ,1978,male,Canada,1,Q780442,73,3,23,University of Calgary; Haskayne School of Business,False,False,False,False,entrepreneur
+Q16230682,Bruce Gilliat,ブルース・ギリアット,1959,male,United States,1,Q230051,73,1,37,,False,True,False,False,businessperson; computer scientist
+Q34286,Alexander Graham Bell,アレクサンダー・グラハム・ベル,1847,male,United States,2,Q35476,72,8,30,"University of Edinburgh; University College London; Royal High School, Bath; Royal High School",False,True,True,False,businessperson; electrical engineer; inventor; physicist; physiologist; professor; scientist; teacher of the deaf
+Q314419,Ettore Bugatti,エットーレ・ブガッティ,1881,male,Italy,3,Q2308012,72,2,28,,False,True,True,False,engineer; entrepreneur; industrialist; inventor; racing automobile driver
+Q92985,Robin Li,李彦宏,1968,male,People's Republic of China,1,Q14772,71,2,32,Peking University; University at Buffalo,True,True,False,False,businessperson; computer scientist; entrepreneur; inventor; software developer; software engineer
+Q380105,Iwasaki Yatarō,岩崎弥太郎,1835,male,Japan,1,Q183275,71,6,35,,False,False,True,False,entrepreneur; factory owner
+Q460459,Trip Hawkins,トリップ・ホーキンス,1953,male,United States,1,Q173941,71,3,29,Harvard University; Stanford Graduate School of Business; La Jolla High School,True,False,False,False,entrepreneur
+Q432639,David Karp,デイヴィッド・カープ,1986,male,United States,1,Q384060,71,1,21,Bronx High School of Science; Calhoun School,False,True,True,False,businessperson; computer scientist; entrepreneur; programmer
+Q11489093,Takeshi Mitarai,御手洗毅,1901,male,Japan,2,Q62621,71,1,36,Hokkaido University,False,False,False,False,businessperson; physician
+Q1137062,Jack Ma,馬雲,1964,male,People's Republic of China,1,Q493556,70,8,21,Hangzhou Normal University; Cheung Kong Graduate School of Business,False,False,True,False,businessperson; entrepreneur; philanthropist
+Q61237,Rudolf Dassler,ルドルフ・ダスラー,1898,male,Germany,1,Q157064,70,1,50,,False,False,False,False,entrepreneur
+Q900947,James Smithson,ジェームズ・スミソン,1765,male,United Kingdom of Great Britain and Ireland,1,Q131626,70,1,81,Pembroke College,False,True,True,False,chemist; mineralogist; philanthropist
+Q984061,Sam Houser,サム・ハウザー,1971,male,United Kingdom,2,Q94912,70,2,27,St Paul's School; University of London; University of Cambridge,True,False,False,False,businessperson; screenwriter; video game developer; video game producer; writer
+Q18165291,Joseph Tsai,ジョセフ・ツァイ,1964,male,Canada,2,Q1359568,70,2,35,Yale Law School; Yale College; Lawrenceville School,True,False,True,False,entrepreneur
+Q3229666,Leonard Bosack,レナード・ボサック,1952,male,United States,1,Q173395,70,2,32,Stanford University; The Wharton School; La Salle College High School,True,True,False,False,computer scientist; entrepreneur
+Q3544628,Erling Persson,,1917,male,Sweden,1,Q188326,70,1,30,,False,False,False,False,businessperson
+Q7549,Sandra Lerner,,1955,female,United States,1,Q173395,70,2,29,"California State University, Chico; Claremont Graduate University; Stanford University",True,True,False,False,businessperson; computer scientist; entrepreneur; philanthropist
+Q325565,Lionel Martin,ライオネル・マーティン,1878,male,United Kingdom,1,Q27074,68,1,,Eton College; Brasenose College,False,False,False,False,businessperson; racing automobile driver
+Q7341843,Robert Bamford,ロバート・バンフォード,1883,male,United Kingdom,2,Q27074,68,1,,,False,True,False,False,engineer; entrepreneur
+Q71032,Robert Bosch,ロバート・ボッシュ,1861,male,Kingdom of Württemberg,1,Q234021,67,2,25,,False,True,True,False,artisan; entrepreneur; factory owner; industrial engineer; industrialist; inventor
+Q2846695,Andrew Y. Ng,アンドリュー・ング,1976,male,United States,2,Q499962,67,3,35,"Carnegie Mellon University; Massachusetts Institute of Technology; University of California, Berkeley; Raffles Institution",True,True,False,False,artificial intelligence researcher; computer scientist; entrepreneur; university teacher
+Q11755,Daphne Koller,ダフニー・コラー,1968,female,Israel,2,Q499962,67,1,44,Stanford University; Hebrew University of Jerusalem,True,True,True,False,artificial intelligence researcher; computer scientist; engineer; university teacher
+Q1494134,Gardiner Greene Hubbard,ガーディナー・グリーン・ハバード,1822,male,United States,1,Q167186,67,3,55,Dartmouth College; Harvard Law School; Phillips Academy,True,False,True,False,businessperson; financier; jurist; lawyer
+Q28901,Hans Wilsdorf,ハンス・ヴィルスドルフ,1881,male,United Kingdom,2,Q62288,67,3,24,,False,False,False,False,entrepreneur; watchmaker
+Q700913,Cher Wang,,1958,female,Taiwan,1,Q186012,67,2,29,"The College Preparatory School; University of California, Berkeley",True,False,True,True,entrepreneur; philanthropist
+Q2007295,Mario Prada,マリオ・プラダ,1894,male,Italy,1,Q193136,67,1,19,,False,False,False,False,entrepreneur
+Q1356462,Ernest Mercier,,1878,male,France,1,Q154037,67,4,26,École polytechnique; Supélec,True,True,True,False,engineer; entrepreneur; industrialist
+Q7173267,Peter Chou,,1954,male,Myanmar,1,Q186012,67,1,43,National Chengchi University; Harvard Business School,True,False,False,False,businessperson
+Q15994925,Charles J. Bell,チャールズ・J・ベル,1858,male,United States,2,Q167186,67,1,30,Wesley College,False,False,True,False,businessperson
+Q16140407,Paiboon Damrongchaitham,,1949,male,Thailand,1,Q4923294,67,1,34,"Suankularb Wittayalai School; Faculty of Communication Arts, Chulalongkorn University",False,False,False,False,businessperson; executive producer; film producer
+Q706204,Caleb Bradham,ケイレブ・ブラッドハム,1867,male,United States,1,Q334800,66,1,,University of North Carolina at Chapel Hill; University of Maryland School of Medicine,False,True,False,False,businessperson; inventor; pharmacist
+Q2142803,William Knox D'Arcy,ウィリアム・ノックス・ダーシー,1849,male,United Kingdom of Great Britain and Ireland,1,BP,66,1,60,Westminster School,False,False,True,False,art collector; businessperson
+Q119721378,Daniela Amodei,ダニエラ・アモデイ,1987,female,United States,1,Q116758847,66,1,34,"University of California, Santa Cruz",False,False,False,False,entrepreneur
+Q68613,Friedrich Bayer,,1825,male,Kingdom of Prussia,1,Q152051,66,1,38,,False,True,True,False,chemist; entrepreneur
+Q50358648,Chris Olah,クリス・オラー,1992,male,,0,Q116758847,66,1,29,,False,True,False,False,mathematician; programmer; researcher
+Q5249916,Dee Hock,ディー・ホック,1929,male,,0,Q328840,66,1,29,Weber State University,False,False,False,False,businessperson; manager
+Q5078411,"Charles Greenway, 1st Baron Greenway",,1857,male,United Kingdom,2,BP,66,1,52,BP,False,False,True,False,businessperson; politician
+Q1989190,"William Lever, 1st Viscount Leverhulme",ウィリアム・リーヴァー,1851,male,United Kingdom of Great Britain and Ireland,1,Q157062,65,3,,,False,False,True,False,aristocrat; businessperson; entrepreneur; industrialist; philanthropist; politician; soap maker
+Q95830,Peter Eigen,,1938,male,Germany,1,Q174240,65,1,55,,False,False,False,False,economist; jurist; university teacher
+Q1872862,Samuel van den Bergh,サミュエル・ファン・デン・ベルフ,1864,male,Kingdom of the Netherlands,1,Q157062,65,1,65,,False,False,True,True,entrepreneur; politician
+Q45661,Coco Chanel,ココ・シャネル,1883,female,France,1,Q218115,64,2,16,,False,False,True,False,business executive; costume designer; entrepreneur; fashion designer; grand couturier; modiste; textile designer
+Q189147,George Eastman,ジョージ・イーストマン,1854,male,United States,1,Q486269,64,4,26,,False,True,True,False,entrepreneur; inventor; patron of the arts; philanthropist; photographer
+Q3276951,Tadashi Yanai,柳井正,1949,male,Japan,1,Q26070,64,2,14,Waseda University,False,False,False,False,businessperson; entrepreneur; general manager
+Q52994,Michael Morhaime,マイケル・モーハイム,1967,male,United States,1,Q178824,64,2,24,"University of California, Los Angeles; Granada Hills Charter High School",False,True,False,False,computer scientist; entrepreneur; executive producer; video game developer
+Q62543,Dietmar Hopp,ディートマー・ホップ,1940,male,Germany,1,Q552581,64,2,32,TH Karlsruhe,False,False,False,False,chairperson of the executive board; entrepreneur; financier; patron of the arts
+Q71074,Hasso Plattner,ハッソ・プラットナー,1944,male,Germany,1,Q552581,64,5,28,University of Karlsruhe,False,True,False,False,business informatician; computer scientist; engineer; entrepreneur; manager; patron of the arts; philanthropist
+Q95452,Klaus Tschira,,1940,male,Germany,1,Q552581,64,1,32,Karlsruhe Institute of Technology,False,True,False,False,entrepreneur; patron of the arts; physicist
+Q108783,Claus Wellenreuther,,1935,male,Germany,1,Q552581,64,1,37,University of Mannheim,False,False,False,False,businessperson; entrepreneur
+Q5717043,Henry A. Strong,ヘンリー・A・ストロング,1838,male,United States,1,Q486269,64,1,42,,False,False,True,False,businessperson
+Q1578305,Hans-Werner Hector,,1940,male,Germany,1,Q552581,64,1,32,,False,True,False,False,entrepreneur; mathematician; patron of the arts
+Q454138,Arthur Guinness,アーサー・ギネス,1725,male,,0,Q194297,63,3,34,,False,False,True,False,brewer; entrepreneur; philanthropist
+Q3611086,Alfieri Maserati,アルフィエリ・マセラティ,1887,male,Kingdom of Italy,1,Q35962,63,1,27,,False,True,False,False,engineer; racing automobile driver; racing driver
+Q556367,James Gamble,ジェームズ・ギャンブル,1803,male,United States,1,Q212405,63,1,34,Kenyon College,False,False,False,False,entrepreneur
+Q556384,William Procter,ウィリアム・プロクター,1801,male,United States,1,Q212405,63,1,36,,False,False,False,False,entrepreneur; factory owner
+Q3573697,Yves Guillemot,イヴ・ギユモ,1969,male,France,1,Q188273,63,2,17,,False,False,False,False,entrepreneur
+Q4796766,Art Davie,アート・デイビー,1947,male,United States,1,Q186471,63,1,46,New York Military Academy,False,False,False,False,businessperson
+Q4933404,Bob Meyrowitz,ボブ・メイロウィッツ,,male,,0,Q186471,63,1,,,False,False,False,False,businessperson
+Q64215045,クロード・ギユモ,クロード・ギユモ,1956,male,France,1,Q188273,63,1,30,,False,False,False,False,entrepreneur
+Q7348118,Robert Oscar Peterson,ロバート・O・ピータースン,1916,male,United States,1,Q1538507,63,1,35,Hoover High School,False,False,False,False,businessperson; military officer; philanthropist
+Q3309843,Michel Guillemot,,1959,male,France,1,Q188273,63,2,27,,False,False,False,False,businessperson
+Q516276,Henry Royce,フレデリック・ヘンリー・ロイス,1863,male,United Kingdom,2,Q234803,62,2,43,,False,True,False,False,car designer; engineer; entrepreneur; inventor
+Q313074,Charles Rolls,チャールズ・ロールズ,1877,male,United Kingdom of Great Britain and Ireland,1,Q234803,62,3,29,Eton College; Trinity College,False,True,True,False,aircraft pilot; balloonist; car designer; engineer; entrepreneur; sport cyclist
+Q445643,Lee Byung-chul,李秉喆,1910,male,South Korea,1,Q20718,62,9,28,Waseda University; George Washington University; Joongdong High School,False,False,False,False,entrepreneur
+Q382573,André Michelin,アンドレ・ミシュラン,1853,male,France,1,Q151107,62,2,36,École Centrale Paris; Lycée Louis-le-Grand,False,True,True,False,engineer; entrepreneur; industrialist; racing automobile driver
+Q214085,Marcus Goldman,マーカス・ゴールドマン,1821,male,United States,1,Q193326,62,1,48,,False,False,False,False,banker; businessperson; emigrant; entrepreneur; financier
+Q274389,Édouard Michelin,,1859,male,France,1,Q151107,62,1,30,,False,False,True,False,entrepreneur; industrialist
+Q375988,Samuel Sachs,サミュエル・サックス,1851,male,United States,1,Q193326,62,1,18,,False,False,True,False,banker; entrepreneur; investment banker
+Q701438,Thomas Sutherland,トーマス・サザーランド,1834,male,United Kingdom of Great Britain and Ireland,1,Q190464,62,3,31,University of Aberdeen,False,False,False,False,banker; entrepreneur; politician
+Q1797281,Ozires Silva,,1931,male,Brazil,1,Q105557,62,1,38,Aeronautics Institute of Technology,False,True,False,False,aircraft pilot; business executive; engineer; politician
+Q264490,Gianni Versace,ジャンニ・ヴェルサーチ,1946,male,Italy,1,Q696376,61,2,32,,False,False,False,False,costume designer; designer; dressmaker; entrepreneur; fashion designer
+Q450951,Vincenzo Lancia,ヴィンチェンツォ・ランチャ,1881,male,Kingdom of Italy,1,Q35896,61,1,25,,False,True,True,True,engineer; entrepreneur; racing automobile driver
+Q561420,W. O. Bentley,ウォルター・オーウェン・ベントレー,1888,male,United Kingdom,2,Q27224,61,1,31,Clifton College; King's College London,False,True,True,False,automotive engineer; car designer; engineer; entrepreneur; inventor; racing automobile driver
+Q2637693,Amadeo Giannini,アマデオ・ジアニーニ,1870,male,United States,1,Q487907,61,5,34,Heald College,False,False,False,False,banker; entrepreneur
+Q711309,Lars Magnus Ericsson,,1846,male,Sweden,1,Q52618,61,1,30,,False,True,False,False,entrepreneur; industrialist; inventor; railway worker
+Q652540,Stelios Haji-Ioannou,ステリオス・ハジ=イオアヌ,1967,male,United Kingdom,1,Q191551,61,9,28,"Bayes Business School; London School of Economics and Political Science; City, University of London",False,False,True,True,businessperson
+Q716952,Stan Shih,施振栄,1944,male,Taiwan,1,Q481778,61,1,32,National Chiao Tung University; National Changhua Senior High School,False,True,False,False,computer scientist; entrepreneur
+Q104109,Mary Pickford,メアリー・ピックフォード,1892,female,Canada,1,Q219400,60,4,27,,False,False,True,False,actor; businessperson; director; film actor; film director; film producer; film screenwriter; producer; screenwriter; stage actor; writer
+Q104127,Douglas Fairbanks,ダグラス・フェアバンクス,1883,male,United States,1,Q219400,60,2,36,Harvard University; East High School,True,False,True,False,actor; businessperson; director; film actor; film director; film producer; film screenwriter; filmmaker; producer; screenwriter; stage actor; stunt performer; writer
+Q1739008,Ma Huateng,馬化騰,1971,male,People's Republic of China,1,Q860580,60,1,27,Shenzhen University; Shenzhen Middle School,False,True,True,False,businessperson; computer scientist; entrepreneur; politician
+Q446858,Andrew W. Mellon,アンドルー・メロン,1855,male,United States,1,Q135325,60,5,15,University of Pittsburgh,False,False,True,True,art collector; banker; diplomat; entrepreneur; finance minister; politician
+Q23412,Roy Raymond,ロイ・レイモンド,1947,male,United States,1,Q332477,60,1,30,Stanford University; Tufts University; Stanford Graduate School of Business,True,False,False,False,entrepreneur
+Q2717411,Bob Young,ボブ・ヤング (ビジネスマン),1954,male,Canada,1,Q485593,60,2,39,University of Toronto; Trinity College School,False,True,False,False,computer scientist; entrepreneur
+Q15934341,Zhang Zhidong,張志東,1971,male,People's Republic of China,1,Q860580,60,1,27,South China University of Technology; Shenzhen University,False,False,False,False,businessperson
+Q6138039,Namihei Odaira,小平浪平,1874,male,Japan,2,Q53238,60,2,36,University of Tokyo; Tokyo University,True,True,False,False,entrepreneur; inventor
+Q3288011,Marc Ewing,,1969,male,United States,1,Q485593,60,1,24,Carnegie Mellon University,False,True,False,False,computer scientist; engineer
+Q5040417,Carl Karcher,カール・カーチャー,1917,male,United States,1,Q1043486,60,2,24,,False,False,False,False,entrepreneur
+Q20689208,Chen Yidan,陳一丹,1971,male,,0,Q860580,60,5,27,Shenzhen University; Shenzhen Middle School,False,False,False,False,businessperson
+Q6759580,Margaret Karcher,マーガレット・カーチャー,1915,female,United States,1,Q1043486,60,1,26,,False,False,False,False,entrepreneur
+Q18653685,Zeng Liqing,曽李青,1970,,,0,Q860580,60,1,28,Xidian University,False,False,False,False,businessperson
+Q471472,Sal Khan,サルマン・カーン,1976,male,United States,1,Q94887,59,2,32,Massachusetts Institute of Technology; Harvard Business School; Harvard University; Grace King High School; LSU New Orleans; University of Edinburgh,True,True,False,False,YouTuber; computer scientist; electrical engineer; entrepreneur; head teacher; mathematician; pedagogue; television producer; university teacher; writer
+Q86159,Friedrich Engelhorn,フリードリヒ・エンゲルホルン,1821,male,Grand Duchy of Baden,1,Q9401,59,1,44,,False,False,True,False,entrepreneur
+Q3524312,Thierry Hermès,ティエリー・エルメス,1801,male,France,1,Q843887,59,1,36,,False,False,False,False,businessperson; fashion designer
+Q11359112,Kagemasa Kozuki,上月景正,1940,male,Japan,1,Q45700,59,1,29,Kansai University,False,False,False,False,businessperson
+Q550426,Jeffrey Katzenberg,ジェフリー・カッツェンバーグ,1950,male,United States,1,Q500088,58,6,44,Ethical Culture Fieldston School; New York University,False,False,False,False,actor; businessperson; entrepreneur; film director; film producer
+Q115055,David Geffen,デヴィッド・ゲフィン,1943,male,United States,1,Q500088,58,9,28,University of Texas at Austin; New Utrecht High School; Santa Monica College; Brooklyn College,False,False,False,False,art collector; businessperson; film producer; music executive; record producer; talent agent; television producer; theatrical producer
+Q958364,Torakusu Yamaha,山葉寅楠,1851,male,Japan,1,Q188454,58,1,,,False,True,False,False,engineer; entrepreneur
+Q78308,Dieter Schwarz,,1939,male,Germany,1,Q151954,58,2,34,,False,False,False,False,businessperson; entrepreneur
+Q863316,Fred DeLuca,フレッド・デルーカ,1947,male,United States,1,Q244457,58,1,18,University of Bridgeport; Central High School,False,False,False,False,businessperson; entrepreneur; restaurateur
+Q722643,Tokuji Hayakawa,早川徳次,1893,male,Japan,2,Q53227,58,1,19,,False,True,False,False,businessperson; entrepreneur; inventor
+Q7173039,Peter Buck,ピーター・バック,1930,male,United States,1,Q244457,58,1,35,Bowdoin College; Columbia University; Bowdoin College,True,False,False,False,businessperson; entrepreneur; nuclear physicist; restaurateur
+Q11638233,Kenzō Tsujimoto,辻本憲三,1940,male,Japan,1,Q14428,58,1,39,Nara Prefectural Unebi High School,False,False,False,False,businessperson
+Q3022141,Demis Hassabis,デミス・ハサビス,1976,male,United Kingdom,1,Q15733006,57,2,22,"University College London; Queens' College; University of Cambridge; Christ's College, Finchley",True,True,False,False,artificial intelligence researcher; businessperson; chess player; computer scientist; data scientist; engineer; entrepreneur; game programmer; neuroscientist; poker player; software developer; technology entrepreneur; video game developer
+Q16847797,Mustafa Suleyman,ムスタファ・シュリーマン,1984,male,United Kingdom,1,Q15733006,57,2,26,"University of Oxford; Thornhill Primary School; Queen Elizabeth's School, Barnet",True,False,False,False,AI ethicist; academic; artificial intelligence researcher; business executive; entrepreneur; founder; researcher; university teacher; writer
+Q944733,Tom Monaghan,トム・モナハン,1937,male,United States,1,Q839466,57,3,23,University of Michigan,False,False,False,False,art collector; entrepreneur; philanthropist
+Q1174091,David Crane,デヴィッド・クレーン,1953,male,United States,1,Q200491,57,2,26,DeVry University,False,True,False,False,engineer
+Q353582,Larry Kaplan,,1949,male,United States,1,Q200491,57,1,30,"University of California, Berkeley",True,True,False,False,computer scientist; engineer; game designer; programmer
+Q888318,Bob Whitehead,,1953,male,United States,1,Q200491,57,2,26,,False,True,False,False,programmer
+Q4811902,Roy Farrell,ロイ・ファレル,1912,male,United States,1,Q32141,57,1,34,,False,False,False,False,businessperson
+Q159694,Christian Dior,クリスチャン・ディオール,1905,male,France,1,Q542767,56,1,41,Collège Stanislas de Paris; École Libre des Sciences Politiques,False,False,True,False,businessperson; costume designer; fashion designer; grand couturier
+Q151556,Richard Owen,リチャード・オーウェン,1804,male,United Kingdom of Great Britain and Ireland,1,Q309388,56,2,,University of Edinburgh; Lancaster Royal Grammar School; Barts and The London School of Medicine and Dentistry,False,True,False,False,anatomist; biologist; curator; naturalist; paleoanthropologist; paleontologist; pharmacist; surgeon; university teacher; writer; zoologist
+Q3218882,Larry Fink,ローレンス・フィンク,1952,male,United States,1,Q219635,56,1,36,"University of California, Los Angeles; UCLA Anderson School of Management",False,False,False,False,economist; financier; manager; politician
+Q716830,Terry Gou,郭台銘,1950,male,Taiwan,1,Q463094,56,4,24,Taipei University of Marine Technology; Puqian Elementary School; New Taipei Municipal Banqiao Senior High School,False,True,True,False,business magnate; computer scientist; entrepreneur; politician
+Q173014,Peter Sauber,ペーター・ザウバー,1943,male,Switzerland,1,Q171335,56,1,27,,False,False,False,False,design engineer; entrepreneur; racing automobile driver; racing driver
+Q505358,Andrew Viterbi,アンドルー・ヴィタービ,1935,male,Italy,2,Q544847,56,1,50,"University of Southern California; Massachusetts Institute of Technology; University of California, Los Angeles",True,True,False,False,computer scientist; electrical engineer; engineer; entrepreneur; inventor
+Q6075105,Irwin M. Jacobs,アーウィン・M・ジェイコブス,1933,male,United States,1,Q544847,56,1,52,Massachusetts Institute of Technology; Cornell University; Cornell University College of Engineering; New Bedford High School,True,False,False,False,academic; businessperson
+Q4208213,Adam D'Angelo,アダム・ディアンジェロ,1984,male,United States,1,Q51711,56,1,25,California Institute of Technology; Phillips Exeter Academy,True,False,False,False,businessperson
+Q323682,William Fargo,ウィリアム・ファーゴ,1818,male,United States,1,Q194360,56,3,32,,False,False,True,False,entrepreneur; politician
+Q364220,Henry Wells,ヘンリー・ウェルズ,1805,male,United States,1,Q194360,56,3,45,,False,False,True,False,entrepreneur
+Q4208435,Charlie Cheever,チャーリー・シーヴァー,1981,male,United States,1,Q51711,56,1,28,Harvard College; Harvard School of Engineering and Applied Sciences; Shady Side Academy; Harvard University,True,True,False,False,businessperson; engineer
+Q7349476,Rob Kapito,,1957,male,United States,1,Q219635,56,1,31,Harvard Business School; Harvard University; The University of the Arts; The Wharton School,True,False,False,False,financier
+Q17388808,Susan Wagner,,1961,female,United States,1,Q219635,56,1,27,University of Chicago; Wellesley College; Booth School of Business,False,False,False,False,businessperson; economist
+Q19583075,Tadao Kashio,樫尾忠雄,1917,male,Japan,2,Q217338,56,1,40,Waseda University,False,False,False,False,businessperson; entrepreneur
+Q3350645,Oliver Chace,,1769,male,United States,1,Q217583,56,2,,,False,False,True,False,financier
+Q5504856,Jack Cohen,,1898,male,United Kingdom,2,Q487494,56,2,21,,False,False,False,False,businessperson; entrepreneur
+Q16221414,Jake Lodwick,ジェイコブ・ロドウィック,1981,male,United States,1,Q156376,56,1,23,Rochester Institute of Technology,False,False,False,False,entrepreneur
+Q58215022,Henry Racamier,,1912,male,France,1,Q504998,56,1,75,HEC Paris,False,False,False,False,businessperson
+Q8063812,Zach Klein,ザック・クライン,1982,male,United States,1,Q156376,56,2,22,Q392667; Bishop Luers High School,False,False,False,False,entrepreneur
+Q6263105,John Warren Butterfield,,1801,male,United States,1,Q194360,56,1,49,,False,False,False,False,investor; operator; pioneer
+Q58214823,Alain Chevalier,,1931,male,France,1,Q504998,56,2,45,École nationale d'administration; Paris Institute of Political Studies,False,False,False,False,business executive; economist; entrepreneur
+Q194419,Richard Branson,リチャード・ブランソン,1950,male,United Kingdom,1,Q32277,55,38,20,Stowe School; Scaitcliffe,False,False,True,False,aircraft pilot; autobiographer; balloonist; businessperson; entrepreneur; film producer; investor; secondary school teacher; television producer; writer
+Q537061,Georges Claude,ジョルジュ・クロード,1870,male,France,1,Q407448,55,1,32,"ESPCI Paris, PSL University",False,True,False,False,businessperson; chemist; engineer; inventor; physicist
+Q4745214,Morris Chang,モリス・チャン,1931,male,United States,1,Q713418,55,2,56,Massachusetts Institute of Technology; Stanford University; Harvard University; Chongqing Nankai Secondary School; Nanyang Model High School; Pui Ying Secondary School; Massachusetts Institute of Technology,True,True,False,False,engineer; entrepreneur
+Q15970997,Paul Delorme,,1868,male,France,1,Q407448,55,1,34,"ESPCI Paris, PSL University",False,True,False,False,chemist; chief executive officer; physicist
+Q8017766,William Rosenberg,ウィリアム・ローゼンバーグ,1916,male,United States,1,Q847743,55,1,34,Chomedey Polyvalent High School,False,False,False,False,entrepreneur
+Q1806069,Larry Hillblom,,1943,male,United States,1,Q489815,55,1,26,"University of California, Berkeley; Kingsburg High School; California State University, Fresno; Reedley College",True,False,False,False,businessperson
+Q2634674,Adrian Dalsey,,1914,male,United States,1,Q489815,55,1,55,,False,False,False,False,businessperson
+Q2158105,Robert Lynn,,1922,male,United States,1,Q489815,55,1,47,,False,False,False,False,entrepreneur
+Q4706851,Alan Hellary,,1923,male,United Kingdom,2,Q32277,55,1,61,,False,False,False,False,aircraft pilot; businessperson
+Q7291823,Randolph Fields,,1952,male,,0,Q32277,55,1,32,,False,False,False,False,businessperson
+Q323671,Tim Sweeney,ティム・スウィーニー (ゲームクリエイター),1970,male,United States,1,Q739711,54,1,21,University of Maryland; Winston Churchill High School,False,False,False,False,businessperson; video game developer
+Q499167,David Dunbar Buick,デイヴィッド・ダンバー・ビュイック,1854,male,United Kingdom of Great Britain and Ireland,2,Q27415,54,1,45,,False,True,False,False,artisan; engineer; entrepreneur; industrialist; inventor
+Q719753,J. C. Jacobsen,ヤコブ・クリスチャン・ヤコブセン,1811,male,Kingdom of Denmark,1,Q113215,54,2,36,,False,False,False,False,artisan; brewer; entrepreneur; member of the Folketing; patron of the arts; politician; soldier
+Q1346488,Horace Elgin Dodge,ホレス・エルジン・ドッジ,1868,male,United States,1,Q27564,54,1,32,,False,True,True,False,businessperson; engineer; entrepreneur
+Q1361117,John Francis Dodge,ジョン・フランシス・ダッジ,1864,male,United States,1,Q27564,54,2,36,,False,True,True,False,businessperson; engineer; entrepreneur
+Q739266,Assar Gabrielsson,アッサール・ガブリエルソン,1891,male,Sweden,1,Q52846,54,2,16,Stockholm School of Economics,False,False,False,False,entrepreneur
+Q1393629,Gustaf Larson,グスタフ・ラーソン,1887,male,Sweden,1,Q215293,54,1,40,Royal Institute of Technology,False,True,False,False,businessperson; mechanical engineer
+Q764247,Herb Kelleher,ハーバート・ケレハー,1931,male,United States,1,Q503308,54,1,36,Wesleyan University; New York University; New York University School of Law; Haddon Heights High School,False,False,False,False,businessperson; chairperson; chief executive officer; founder; lawyer
+Q901134,Ragnar Sohlman,ラグナル・ソールマン,1870,male,Sweden,1,Q1781959,54,1,30,Royal Institute of Technology,False,True,True,False,architect; businessperson; chemical engineer; chemist; civil engineer
+Q4357288,Cecil Howard Green,セシル・ハワード・グリーン,1900,male,United States,1,Q193412,54,2,30,Massachusetts Institute of Technology,True,True,False,False,businessperson; electrical engineer; entrepreneur; geophysicist; philanthropist
+Q16163642,Koo In-hwoi,具仁会,1907,male,South Korea,1,Q162345,54,2,40,Choongang High School,False,False,False,False,entrepreneur
+Q3725987,Enrico Piaggio,,1905,male,Italy,2,Q217673,54,2,41,University of Genoa,False,False,True,True,businessperson; entrepreneur
+Q15502537,Joseph C. Wilson,,1909,male,United States,1,Q152433,54,1,,University of Rochester; Harvard Business School,True,True,False,False,businessperson; entrepreneur; inventor
+Q16735112,Mark Rein,マーク・レイン,,male,Canada,1,Q739711,54,1,,,False,False,False,False,businessperson
+Q5952368,Rudolf Lilljeqvist,,1855,male,Sweden,1,Q1781959,54,1,45,Royal Institute of Technology,False,True,False,False,engineer
+Q7361158,,,1931,male,United States,1,Q503308,54,1,36,Harvard Business School; Cornell University,True,False,False,False,businessperson; financial adviser
+Q266224,Markus Persson,マルクス・パーション,1979,male,Sweden,1,Q1129295,53,3,30,,False,True,False,False,designer; game programmer; programmer; video game producer
+Q115569,Alfred Escher,アルフレッド・エッシャー,1819,male,Switzerland,1,Q372657,53,2,34,University of Zurich,False,False,True,True,banker; entrepreneur; jurist; politician
+Q63306804,Zhang Yiming,張一鳴,1983,male,People's Republic of China,1,Q55606242,53,1,33,Nankai University,False,False,False,False,businessperson; computer science; entrepreneur
+Q571646,Bill W.,ビル・ウィルソン,1895,male,United States,1,Q18231,53,1,40,Norwich University; Burr and Burton Academy,False,False,True,False,stockbroker
+Q4963341,Brian Chesky,ブライアン・チェスキー,1981,male,United States,1,Q63327,53,1,27,Rhode Island School of Design; Niskayuna High School,False,True,False,False,computer scientist; entrepreneur
+Q731108,Giovanni Battista Alberto Pirelli,,1848,male,Kingdom of Italy,1,Q207770,53,1,24,Polytechnic University of Milan,False,True,False,False,businessperson; engineer; mathematician; politician; statesperson
+Q562917,Steve Case,スティーブ・ケース,1958,male,United States,1,Q27585,53,3,25,Williams College; Hawaii Preparatory Academy,False,False,False,False,businessperson; chief executive officer; entrepreneur; financier
+Q19560551,Joe Gebbia,ジョー・ゲビア,1981,male,United States,1,Q63327,53,1,27,Rhode Island School of Design; Brookwood High School,False,True,False,False,computer scientist
+Q19538950,Nathan Blecharczyk,,1983,male,United States,1,Q63327,53,1,25,Harvard University; Boston Latin Academy,True,True,False,False,business executive; businessperson; computer scientist
+Q16043515,Robert Wood Johnson I,ロバート・ウッド・ジョンソン1世,1845,male,United States,1,Q333718,53,1,41,Wyoming Seminary,False,False,True,False,businessperson
+Q7287704,Ralph J. Roberts,,1920,male,United States,1,Q1113804,53,1,43,The Wharton School; University of Pennsylvania,True,False,False,False,businessperson
+Q5344421,Edward Mead Johnson,エドワード・ミード・ジョンソン,1852,male,United States,1,Q333718,53,2,34,University of Michigan; University of Michigan Law School,False,False,True,False,businessperson
+Q6145783,James Wood Johnson,ジェームス・ウッド・ジョンソン,1856,male,United States,1,Q333718,53,1,30,,False,False,True,False,businessperson
+Q16122598,Marc Seriff,,1948,male,,0,Q27585,53,1,35,Massachusetts Institute of Technology; University of Texas at Austin,True,True,False,False,engineer
+Q364571,Ole Kirk Christiansen,オーレ・キアク・クリスチャンセン,1891,male,Kingdom of Denmark,1,Q1063455,52,1,41,,False,False,False,False,carpenter; designer; entrepreneur; founder
+Q451455,Vagit Alekperov,ヴァギト・アレクペロフ,1950,male,Soviet Union,3,Q329347,52,3,41,Azerbaijan State Oil and Industrial University,False,True,False,False,economist; engineer; entrepreneur
+Q380575,Kikunae Ikeda,池田菊苗,1864,male,Japan,1,Q412826,52,1,53,University of Tokyo; Kaisei Junior & Senior High School,True,True,False,False,chemist; inventor; professor
+Q557018,Ken Kutaragi,久夛良木健,1950,male,Japan,1,Q18594,52,2,43,University of Electro-Communications,False,True,False,False,businessperson; computer scientist; inventor; university teacher
+Q725940,Sumner Redstone,サムナー・レッドストーン,1923,male,United States,1,Q214346,52,2,48,Georgetown University Law Center; Harvard Law School; Harvard College,True,False,True,True,businessperson; entrepreneur
+Q2409479,Gerard Adriaan Heineken,ジェラルド・アドリアン・ハイネケン,1841,male,Kingdom of the Netherlands,1,Q180855,52,2,23,,False,False,False,False,brewer; collector; entrepreneur; merchant
+Q2616561,Thomas Burberry,トーマス・バーバリー,1835,male,United Kingdom,1,Q390107,52,1,21,,False,False,False,False,entrepreneur; fashion designer
+Q4476873,Shōjirō Ishibashi,石橋正二郎,1889,male,Japan,2,Q179433,52,5,42,Kurume Commercial High School,False,False,False,False,art collector; entrepreneur
+Q6768303,Mark Jung,,,male,United States,1,Q207708,52,1,,Princeton University,True,False,False,False,business executive
+Q156343,Levi Strauss,リーヴァイ・ストラウス,1829,male,United States,1,Q127962,51,1,24,,False,True,True,False,designer; entrepreneur; inventor
+Q4897472,,,1960,female,United States,1,Q1630304,51,1,47,College of William & Mary,False,False,False,False,businessperson
+Q3181530,John Francis Queeny,ジョン・F・クイーニイ,1859,male,United States,1,Q207983,51,1,42,,False,False,False,False,businessperson
+Q371312,Jason Kilar,ジェイソン・キラール,1971,male,United States,1,Q1630304,51,2,36,Harvard Business School; Harvard University; University of North Carolina at Chapel Hill; Spanish River Community High School; Kenan–Flagler Business School,True,False,False,False,businessperson
+Q53944,Rupert Murdoch,ルパート・マードック,1931,male,United States,2,Q185278,50,16,43,Worcester College; University of Oxford; Geelong Grammar School,True,False,True,True,businessperson; entrepreneur; financier; media proprietor; publisher
+Q227030,Mark Shuttleworth,マーク・シャトルワース,1973,male,South Africa,2,Q39064,50,5,22,Western Province Preparatory School; Rondebosch Boys' High School; Diocesan College; University of Cape Town; Brooks School,False,True,False,False,astronaut; blogger; businessperson; computer scientist; engineer; entrepreneur; inventor; philanthropist; software developer; space tourist
+Q71004,Emile Berliner,エミール・ベルリナー,1851,male,Kingdom of Hanover,2,Q168407,50,11,38,Cooper Union,False,True,False,False,electrical engineer; engineer; entrepreneur; industrialist; inventor; musician; voice actor
+Q335039,Nolan Bushnell,ノーラン・ブッシュネル,1943,male,United States,1,Q207922,50,5,29,University of Utah; Utah State University; Davis High School,False,True,False,False,computer scientist; engineer; entrepreneur; inventor; video game developer
+Q698714,Wendell Willkie,ウェンデル・L・ウィルキー,1892,male,United States,1,Q242424,50,1,49,Indiana University; Indiana University Maurer School of Law,False,False,False,False,businessperson; jurist; lawyer; politician; writer
+Q775671,Aurelio Peccei,アウレリオ・ペッチェイ,1908,male,Italy,2,Q107569,50,1,60,University of Turin,False,False,False,False,businessperson; economist; entrepreneur; partisan; writer
+Q3982507,Ted Dabney,テッド・ダブニー,1937,male,United States,1,Q207922,50,2,35,San Mateo High School; San Francisco State University,False,True,False,False,businessperson; computer scientist; electronic engineer
+Q370171,Eldridge R. Johnson,,1867,male,United States,1,Q202585,50,3,33,Spring Garden College,False,True,False,False,entrepreneur; inventor
+Q118056,Daniel Borel,,1950,male,Switzerland,1,Q223127,50,1,31,Stanford University; École polytechnique fédérale de Lausanne,True,True,False,False,computer scientist; engineer; entrepreneur
+Q2221592,Sanford I. Weill,サンフォード・I・ワイル,1933,male,United States,1,Q219508,50,3,,Cornell University,True,False,False,False,banker; economist; financier
+Q1810364,Henry Lehman,ヘンリー・リーマン,1822,male,United States,1,Q212900,50,1,28,,False,False,False,False,banker; businessperson; merchant
+Q5728838,Henry Sturgis Morgan,ヘンリー・スタージス・モルガン,1900,male,United States,1,Q334204,50,2,24,Harvard University,True,False,True,True,art collector; banker
+Q14340339,Harold Stanley,ハロルド・スタンレー,1885,male,United States,1,Q334204,50,1,39,Yale University; Hotchkiss School,True,False,True,True,entrepreneur
+Q3762176,Giacomo Marini,ジャコモ・マリーニ,1951,male,Italy,1,Q223127,50,2,30,University of Pisa,False,True,False,False,computer scientist; entrepreneur
+Q3903138,Pierluigi Zappacosta,,1950,male,Italy,1,Q223127,50,1,31,,False,True,False,False,engineer; entrepreneur
+Q15080210,Emanuel Lehman,エマニュエル・リーマン,1827,male,United States,1,Q212900,50,1,23,,False,False,False,False,banker
+Q15080212,Mayer Lehman,,1830,male,United States,1,Q212900,50,1,20,,False,False,False,False,banker; businessperson; financier; investment banker; merchant
+Q5246161,Dean G. Witter,,1887,male,United States,1,Q334204,50,2,37,"University of California, Berkeley",True,False,False,False,businessperson; financier; investment banker; stockbroker
+Q113328748,Richard Samuel Reynolds Jr.,,1908,male,United States,1,Q334204,50,1,16,,False,False,True,True,business executive
+Q297469,Leo Fender,レオ・フェンダー,1909,male,United States,1,Q175391,49,2,37,Fullerton Union High School,False,True,False,False,businessperson; guitar maker; inventor; luthier; musical instrument maker
+Q92605,ジョン・カーマック,ジョン・カーマック,1970,male,United States,1,Q204474,49,2,21,University of Missouri–Kansas City; Shawnee Mission East High School; Raytown South High School,False,True,False,False,businessperson; chief technology officer; computer scientist; engineer; military flight engineer; programmer; television actor; video game developer; video game director
+Q280045,John Romero,ジョン・ロメロ,1967,male,United States,1,Q204474,49,5,24,,False,True,False,False,businessperson; computer scientist; film actor; game programmer; modder; television actor; video game developer; video game director
+Q717785,Li Shufu,李書福,1963,male,People's Republic of China,1,Q739000,49,4,23,Peking University,True,False,False,False,businessperson; entrepreneur
+Q372751,Adrian Carmack,エイドリアン・カーマック,1969,male,United States,1,Q204474,49,1,22,,False,True,False,False,businessperson; computer scientist; designer; engineer; television producer
+Q324086,Frederick W. Smith,フレデリック・W・スミス,1944,male,United States,1,Q459477,49,1,27,Yale University; Presbyterian Day School; Jonathan Edwards College; Memphis University School,True,False,False,False,businessperson; chief executive officer; entrepreneur; manager; military officer
+Q1353861,Tom Hall,トム・ホール,1964,male,United States,1,Q204474,49,3,27,University of Wisconsin–Madison,False,True,False,False,businessperson; computer scientist; video game designer; video game producer
+Q4169040,Duan Yongping,段永平,1961,male,People's Republic of China,1,Q4034686,49,2,34,Zhejiang University; Renmin University of China,False,True,False,False,businessperson; engineer; entrepreneur
+Q485829,Kim Woo-choong,金宇中,1936,male,South Korea,2,Q321772,49,2,31,Yonsei University; Kyunggi High School,False,False,True,False,businessperson; economy; entrepreneur
+Q699705,George Williams,ジョージ・ウィリアムズ,1821,male,United Kingdom of Great Britain and Ireland,1,Q157169,49,1,23,,False,False,True,False,merchant; psychologist
+Q1380079,William Colgate,,1783,male,United States,1,Q609466,49,1,23,,False,False,True,False,businessperson; entrepreneur; philanthropist
+Q695944,Arnold Peter Møller,,1876,male,Kingdom of Denmark,1,Q18224,49,1,28,,False,False,True,True,entrepreneur; merchant; ship-owner
+Q105389,Carl von Thieme,カール・フォン・ティーメ,1844,male,Germany,1,Q487292,49,2,36,,False,False,False,False,banker
+Q2575870,Wilhelm von Finck,ヴィルヘルム・フィンク,1848,male,German Reich,1,Q487292,49,2,32,,False,False,False,False,banker; company founder; politician
+Q7286600,Rakesh Gangwal,,1953,male,United States,1,Q1057110,49,1,52,"Indian Institute of Technology Kanpur; Don Bosco School, Park Circus",False,False,False,False,businessperson
+Q6554178,Linious  McGee,,1897,male,United States,1,Q822614,49,1,35,,False,False,False,False,aircraft pilot; businessperson
+Q16734867,Rahul Bhatia,,1960,male,India,1,Q1057110,49,1,45,University of Waterloo,False,False,False,False,businessperson
+Q191311,Lakshmi Mittal,ラクシュミー・ミッタル,1950,male,India,1,Q27879,48,3,39,"St. Xavier's College, Kolkata; University of Calcutta; Indian Institute of Social Welfare and Business Management",False,False,True,False,businessperson; entrepreneur
+Q214800,Calvin Klein,カルバン・クライン,1942,male,United States,1,Q1068628,48,1,26,Art Students League of New York; Fashion Institute of Technology; High School of Art and Design; IESE Business School,False,False,False,False,actor; businessperson; designer; fashion designer
+Q3752663,Fred Trump,フレッド・トランプ,1905,male,United States,1,Q2462124,48,1,18,Richmond Hill High School,False,False,True,True,entrepreneur; investor; real estate developer
+Q63219,Hugo Boss,フーゴ・フェルディナント・ボス,1885,male,German Empire,3,Q491627,48,1,39,,False,False,False,False,entrepreneur; fashion designer
+Q23600580,Elizabeth Christ Trump,エリザベス・クライスト,1880,female,United States,2,Q2462124,48,1,43,,False,False,True,False,businessperson; entrepreneur
+Q2984610,Ezra Cornell,,1807,male,United States,1,Q861042,48,3,44,,False,True,True,False,businessperson; entrepreneur; inventor; philanthropist; politician
+Q888311,Bob Weinstein,ボブ・ワインスタイン,1954,male,United States,1,Q465449,48,4,25,John Bowne High School,False,False,False,False,director; executive producer; film director; film producer; manufacturer; screenwriter
+Q41670353,Carl Pei,,1989,male,Sweden,1,Q16499972,48,2,24,Stockholm School of Economics,False,False,False,False,businessperson; entrepreneur
+Q3017285,Dave Thomas,デイヴ・トーマス,1932,male,United States,1,Q550258,48,2,37,Coconut Creek High School,False,False,False,False,business magnate; restaurateur
+Q2469000,Elliot Handler,エリオット・ハンドラー,1916,male,United States,1,Q596139,48,1,29,Art Center College of Design,False,True,False,False,art collector; entrepreneur; inventor
+Q18641778,Lutz Bachmann,ルッツ・バッハマン,1973,male,Germany,2,Q18609063,48,1,41,,False,False,False,False,activist; entrepreneur; politician
+Q1957677,Médard des Groseilliers,メダード・デイ・グロセイリアーズ,1618,male,France,1,Q76039,48,1,52,,False,False,False,False,Coureur des bois; businessperson
+Q120492201,Aravind Srinivas,アラビンド・スリニバス,1994,male,India,1,Q124333951,48,1,28,"University of California, Berkeley; Indian Institute of Technology Madras",True,True,False,False,artificial intelligence researcher; computer scientist; entrepreneur
+Q19840329,Pete Lau,,1975,male,People's Republic of China,1,Q16499972,48,1,38,Zhejiang University,False,False,False,False,chief executive officer
+Q880927,Ernst Leitz senior,,1843,male,Germany,1,Q161833,48,1,26,,False,False,False,False,entrepreneur; industrialist; precision mechanic
+Q3136211,Hiram Sibley,シブレー,1807,male,United States,1,Q861042,48,1,44,,False,False,False,False,entrepreneur
+Q1607165,Henry P. Davison,ヘンリー・デイビソン,1867,male,United States,1,Q1069175,48,1,52,,False,False,False,False,banker
+Q4864371,Barry K. Schwartz,,1942,male,United States,1,Q1068628,48,1,26,DeWitt Clinton High School,False,False,False,False,businessperson; racehorse owner
+Q15059980,Antonio Cavalieri Ducati,,1853,male,Kingdom of Italy,1,Q271812,48,1,73,,False,True,False,False,engineer; entrepreneur
+Q21794020,Jeptha Wade,,1811,male,United States,1,Q657415,48,3,40,,False,False,False,False,daguerreotypist; entrepreneur; painter
+Q102411021,Andrew Konwinski,,1983,male,,0,Q124333951,48,1,39,"University of California, Berkeley",True,True,False,False,computer scientist
+Q135089578,Denis Yarats,,1987,male,,0,Q124333951,48,1,35,,False,True,False,False,computer scientist
+Q8000196,Wilbur Hardee,,1918,male,United States,1,Q1585088,48,1,42,,False,False,False,False,entrepreneur
+Q5661681,Harold Matson,,,male,,0,Q596139,48,1,,,False,False,False,False,entrepreneur
+Q7034649,Nik Powell,ニック・パウエル,1950,male,United Kingdom,1,Q203059,48,3,20,University of Sussex,False,False,False,False,businessperson; film producer
+Q160278,John D. Rockefeller,ジョン・ロックフェラー,1839,male,United States,1,Q375791,47,14,31,Chancellor University; Bryant & Stratton College,False,False,True,True,accountant; banker; entrepreneur; philanthropist
+Q607,Michael Bloomberg,マイケル・ブルームバーグ,1942,male,United States,1,Q13977,47,4,39,Harvard Business School; Johns Hopkins University; Medford High School; Hebrew school,True,False,True,False,actor; aircraft pilot; bank manager; businessperson; entrepreneur; mayor; politician; trader; writer
+Q484165,Lee Soo-man,李秀満,1952,male,South Korea,1,Q483938,47,3,43,"California State University, Northridge; Seoul National University; Kyungbock High School",False,False,False,False,composer; entrepreneur; record producer; singer
+Q93705,Daniel Swarovski,ダニエル・スワロフスキー,1862,male,Austria,2,Q611115,47,2,33,,False,True,True,False,entrepreneur; glass artist; glassmaker; industrialist; inventor; jeweler; jewelry designer; physicist; proprietor
+Q957621,Henry M. Leland,ヘンリー・リーランド,1843,male,United States,1,Q216796,47,2,59,,False,True,False,False,businessperson; engineer; inventor
+Q1082534,Christianvon Koenigsegg,クリスチャン・フォン・ケーニグセグ,1972,male,Sweden,1,Q35594,47,1,22,Lundsberg boarding school,False,True,False,False,automotive engineer; businessperson
+Q677861,Charles Lewis Tiffany,チャールズ・ルイス・ティファニー,1812,male,United States,1,Q1066858,47,1,25,,False,False,True,False,entrepreneur; jeweler; merchant
+Q1347859,William Rockefeller,ウィリアム・ロックフェラー,1841,male,United States,1,Q375791,47,1,29,,False,False,True,True,financier
+Q3376920,Stephen V. Harkness,スティーヴン・V・ハークネス,1818,male,United States,1,Q375791,47,1,52,,False,False,True,False,businessperson; saddler
+Q7410770,Samuel Andrews,サミュエル・アンドリュース (化学者),1836,male,United States,1,Q375791,47,1,34,,False,True,False,False,businessperson; chemist; inventor
+Q5339664,Edmund McIlhenny,エドムンド・マキレニー,1815,male,United States,1,Q335016,47,1,53,,False,False,False,False,businessperson
+Q16123170,Charles Zegar,,1948,male,United States,1,Q13977,47,1,33,Long Island University; New York University,False,False,False,False,businessperson
+Q380363,Jack Tramiel,ジャック・トラミエル,1928,male,Poland,2,Q208305,46,3,30,,False,True,False,False,businessperson; computer pioneer; computer scientist; entrepreneur
+Q1776475,John Deere,,1804,male,United States,1,Q496302,46,2,33,Middlebury College,False,True,False,False,businessperson; factory owner; inventor; manufacturer; politician
+Q44870909,Eric S. Yuan,エリック・ヤン,1970,male,People's Republic of China,2,Q17460900,46,2,41,"Shandong University of Science and Technology; China University of Mining and Technology, Beijing",False,False,False,False,business executive; entrepreneur
+Q792249,Axel Wenner-Gren,アクセル・ヴェナー＝グレン,1881,male,Sweden,1,Q449727,46,2,29,,False,False,False,False,businessperson
+Q458788,Shōzō Kawasaki,川崎正蔵,1837,male,Japan,1,Q748148,46,5,41,,False,False,False,False,entrepreneur; politician; ship-owner
+Q2518254,Melvin Jones,メルビン・ジョーンズ,1879,male,United States,1,Q270029,46,1,38,,False,False,False,False,businessperson; philanthropist
+Q2788498,Louis Loucheur,ルイ・ルシュール,1872,male,France,1,Q1475312,46,2,27,École polytechnique; Lycée Faidherbe,True,True,False,False,engineer; entrepreneur; member of parliament; minister; politician
+Q89530,Paul Carl Beiersdorf,パウル・カール・バイアースドルフ,1836,male,Kingdom of Prussia,1,Q201691,46,3,44,,False,True,False,False,pharmacist; pharmacologist
+Q7356151,Rod Canion,ロッド・キャニオン,1945,male,United States,1,Q324603,46,1,37,University of Houston,False,True,False,False,businessperson; chief executive officer; computer scientist
+Q3161046,James E. Casey,,1888,male,United States,1,Q155026,46,1,19,,False,False,False,False,businessperson; entrepreneur
+Q420352,Frank Seiberling,フランク・サイバーリング,1859,male,United States,1,Q620875,46,1,39,Heidelberg University,False,True,True,False,industrialist; inventor
+Q11924992,Gumersindo Rico González,,1891,male,Spain,1,Q160229,46,1,33,,False,False,False,False,businessperson; lawyer; politician
+Q3200863,Kwok Yuen Ho,,1950,male,People's Republic of China,1,Q213849,46,1,35,,False,True,False,False,businessperson; computer scientist
+Q19825,Cecil John Rhodes,セシル・ローズ,1853,male,United Kingdom of Great Britain and Ireland,1,Q471891,45,2,35,,False,True,False,False,businessperson; economist; engineer; entrepreneur; explorer; industrialist; patron of the arts; politician; settler
+Q313696,Joseph P. Kennedy Sr.,ジョーゼフ・P・ケネディ,1888,male,United States,1,Q267282,45,1,40,Harvard University,True,False,True,True,banker; businessperson; diplomat; economist; film producer; financier; politician
+Q92379963,Özlem Türeci,オズレム・ティレチ,1967,female,Germany,2,Q30256699,45,1,41,Saarland University; Werner-von-Siemens-Gymnasium,False,False,False,False,Privatdozent; academic; board member; entrepreneur; immunologist; physician; researcher; university teacher
+Q2505089,Uğur Şahin,ウール・シャヒン,1965,male,Germany,2,Q30256699,45,1,43,University of Cologne; Erich Kastner Gymnasium; Saarland University,False,False,False,False,academic; chairperson of the executive board; chief executive officer; entrepreneur; immunologist; oncologist; physician; researcher; university teacher
+Q360106,David Sarnoff,デイヴィド・サーノフ,1891,male,Russian Empire,2,Q267282,45,3,35,,False,True,False,False,engineer; entrepreneur
+Q1376398,Jack Daniel,ジャック・ダニエル,1849,male,United States,1,Q371068,45,1,17,,False,False,False,False,businessperson; distiller
+Q723263,Bernard Lown,バーナード・ラウン,1921,male,Lithuania,2,Q245385,45,1,59,University of Maine; Johns Hopkins School of Medicine,False,True,False,False,cardiologist; inventor; peace activist; physician; scientist
+Q2723735,Chang Yung-fa,張榮發,1927,male,Taiwan under Japanese rule,3,Q715113,45,4,41,National Taipei University of Business,False,False,False,False,entrepreneur
+Q689799,Ignaz Schustala,イグナーツ・シュスタラ,1822,male,Austrian Empire,2,Q45464,45,1,75,,False,False,True,False,entrepreneur; industrialist
+Q99313,Alex Seidel,アレクス・ザイデル,1909,male,Germany,1,Q152815,45,1,40,,False,True,False,False,engineer; entrepreneur
+Q101652,Theodor Koch,テオドール・コック,1905,male,Germany,1,Q152815,45,1,44,,False,True,False,False,engineer; entrepreneur
+Q2977112,Claude Bébéar,,1935,male,France,1,Q160054,45,2,,École polytechnique; Lycée Gay-Lussac,True,False,False,False,businessperson; entrepreneur; non-fiction writer
+Q92400,Edmund Heckler,エドムント・ヘックラー,1906,male,Germany,1,Q152815,45,1,43,,False,True,False,False,engineer; entrepreneur
+Q15126377,John Knowles Fitch,ジョン・ノレス・フィッチ,1880,male,United States,1,Q871325,45,1,33,Columbia University; Passaic High School; Brooklyn Friends School,True,False,False,False,economist
+Q463877,Melinda Gates,メリンダ・フレンチ・ゲイツ,1964,female,United States,1,Q655286,44,3,36,Duke University; Ursuline Academy of Dallas; Fuqua School of Business,False,False,True,False,businessperson; entrepreneur; founder; patron of the arts; philanthropist
+Q29279,Amancio Ortega,アマンシオ・オルテガ,1936,male,Spain,1,Q44504,44,7,39,,False,False,True,False,businessperson; entrepreneur; philanthropist
+Q1398708,N. R. Narayana Murthy,ナラヤナ・ムルティー,1946,male,India,2,Q26989,44,1,35,University of Mysore; Indian Institute of Technology Kanpur; Sarada Vilas College; National Institute of Engineering; Oakland University,False,False,False,False,businessperson; entrepreneur
+Q62147,Johann Jakob Schweppe,ヨハン・ヤコブ・シュヴェッペ,1740,male,Electorate of Hesse,2,Q838651,44,1,52,,False,False,False,False,entrepreneur; goldsmith; watchmaker
+Q1379779,Mike Lazaridis,,1961,male,Canada,1,Q502121,44,1,23,University of Waterloo,False,True,False,False,businessperson; electrical engineer
+Q1391255,Nandan Nilekani,,1955,male,India,1,Q26989,44,1,26,Indian Institute of Technology Bombay; Bishop Cotton Boys' School,False,False,False,False,entrepreneur; politician
+Q1296559,Pietro Ferrero,ピエトロ・フェレロ,1898,male,Italy,2,Q269792,44,1,48,,False,False,False,False,businessperson; entrepreneur
+Q11614,Diane Greene,ダイアン・グリーン,1955,female,United States,1,Q11407,44,1,43,"Massachusetts Institute of Technology; University of California, Berkeley; University of Vermont",True,True,False,False,computer scientist; engineer
+Q68907,Carl F. W. Borgward,,1890,male,Germany,1,Q27377,44,2,38,,False,True,False,False,engineer
+Q7489624,Shari Redstone,シャーリ・レッドストーン,1954,female,United States,1,Q76846862,44,1,65,Tufts University; Boston University School of Law,False,False,True,True,businessperson
+Q1791549,David Neeleman,デイヴィッド・ニールマン,1959,male,Brazil,3,Q161086,44,3,25,University of Utah; David Eccles School of Business,False,False,False,False,entrepreneur
+Q6437174,Kris Gopalakrishnan,,1955,male,India,1,Q26989,44,1,26,Indian Institute of Technology Madras; Government Model Boys Higher Secondary School; University College Thiruvananthapuram,False,True,False,False,computer scientist
+Q6143243,James Sinegal,ジェイムズ・シネガル,1936,male,United States,1,Q715583,44,1,47,San Diego State University; Central Catholic High School; San Diego City College,False,False,False,False,entrepreneur
+Q6175871,Jeffrey Brotman,ジェフリー・ブラットマン,1942,male,United States,1,Q715583,44,1,41,University of Washington School of Law; Q219563,False,False,False,False,businessperson; lawyer
+Q4678403,Mendel Rosenblum,,1962,male,United States,1,Q11407,44,1,36,"University of California, Berkeley; University of Virginia",True,True,True,False,academic; computer scientist; electrical engineer; university teacher
+Q5486867,Frank Giustra,フランク・ギストラ,1957,male,Canada,1,Q515869,44,2,40,Douglas College; Aldergrove Community Secondary School,False,False,False,False,businessperson; philanthropist; stockbroker
+Q5525233,Gary Hendrix,ゲーリー・ヘンドリックス,1948,male,United States,1,Q677085,44,1,34,University of Texas at Austin,False,True,False,False,businessperson; computer scientist
+Q7387428,S. D. Shibulal,,1955,male,India,1,Q26989,44,1,26,University of Kerala; Boston University; Maharaja's College,False,True,False,False,computer scientist
+Q5113396,Christopher Weaver,クリストファー・ウィーバー,1951,male,United States,1,Q189557,44,2,35,Wesleyan University; Massachusetts Institute of Technology; Allen-Stevenson School,True,True,False,False,engineer
+Q6951777,N. S. Raghavan,,,male,India,1,Q26989,44,1,,Andhra University,False,False,False,False,businessperson
+Q2940976,Casey Fenton,,1978,male,United States,1,Q4585,44,2,25,,False,True,False,False,computer scientist; entrepreneur; founder; webmaster
+Q62882,Marc Andreessen,マーク・アンドリーセン,1971,male,United States,1,Q210057,43,4,23,University of Illinois Urbana-Champaign; New Lisbon High School,False,True,False,False,blogger; computer scientist; engineer; entrepreneur; inventor; investor; programmer; software engineer; venture capitalist
+Q1451167,François Pinault,フランソワ・ピノー,1936,male,France,1,Q931207,43,3,19,Lycée Saint-Martin,False,False,True,False,art collector; businessperson
+Q216183,Axel Springer,アクセル・シュプリンガー,1912,male,Germany,1,Q156203,43,3,34,,False,False,True,True,editor; journalist; publisher
+Q1373397,James H. Clark,ジェームズ・クラーク,1944,male,United States,1,Q210057,43,4,37,Tulane University; University of Utah; LSU New Orleans,False,True,False,False,businessperson; computer scientist; engineer; entrepreneur; university teacher
+Q1240497,"Donald Wills Douglas, Sr.",ドナルド・ウィリス・ダグラス,1892,male,United States,1,Q651778,43,3,29,Massachusetts Institute of Technology; United States Naval Academy,True,True,False,False,aerospace engineer; aircraft designer; aircraft pilot; businessperson; entrepreneur
+Q2747788,David Jones,デイビット・ジョーンズ,1966,male,United Kingdom,1,Q94893,43,2,22,University of Abertay Dundee,False,True,False,False,engineer; programmer; video game developer
+Q4117176,ロバート・コティック,ロバート・コティック,1963,male,United States,1,Q344341,43,2,45,University of Michigan; Roslyn High School,False,False,False,False,business executive; businessperson; entrepreneur
+Q1933106,Mike Costin,マイク・コスティン,1929,male,United Kingdom,1,Q172740,43,1,29,,False,True,False,False,designer; engineer; entrepreneur; racing automobile driver
+Q958600,Keith Duckworth,キース・ダックワース,1933,male,United Kingdom,1,Q172740,43,2,25,Imperial College London; Giggleswick School,False,True,False,False,car designer; engineer
+Q3430860,Richard Hennessy,,1724,male,,0,Q1229287,43,1,41,,False,False,True,False,businessperson; merchant; military personnel
+Q529,Louis Pasteur,ルイ・パスツール,1822,male,France,1,Q391083,42,4,32,École Normale Supérieure; Lycée Saint-Louis; University of Paris; Conservatoire national des Arts et Métiers,False,True,True,False,agronomist; biochemist; biologist; botanist; chemist; lithographer; microbiologist; portrait painter; university teacher
+Q705525,Peter Thiel,ピーター・ティール,1967,male,New Zealand,3,Q1439864,42,10,20,Stanford Law School; Stanford University; San Mateo High School,True,True,True,False,banker; computer scientist; entrepreneur; investor; manager; writer
+Q111956,Dietrich Mateschitz,ディートリッヒ・マテシッツ,1944,male,Austria,1,Q698639,42,3,43,Vienna University of Economics and Business,False,False,False,False,Diploma of Business Administration; entrepreneur; general manager
+Q92623,Jon Postel,ジョン・ポステル,1943,male,United States,1,Q242540,42,1,38,"Van Nuys High School; University of California, Los Angeles; University of California, Los Angeles; University of California, Los Angeles",False,True,False,False,computer scientist; engineer
+Q19560940,Alex Karp,アレックス・カープ,1967,male,United States,1,Q2047336,42,1,36,Haverford College; Goethe University Frankfurt; Stanford University,True,False,True,False,chief executive officer; entrepreneur; jurist; merchant; philosopher
+Q557795,Enrico Mattei,エンリコ・マッテイ,1906,male,Italy,2,Q565594,42,3,47,Catholic University of the Sacred Heart,False,True,False,False,businessperson; engineer; entrepreneur; partisan; politician
+Q982309,Joseph-Armand Bombardier,,1907,male,Canada,1,Q333498,42,5,34,,False,True,False,False,entrepreneur; inventor
+Q1059613,Chaleo Yoovidhya,チャリアオ・ユーウィッタヤー,1923,male,Thailand,1,Q698639,42,1,64,,False,False,False,False,businessperson
+Q445701,Kenneth Lay,ケネス・レイ,1942,male,United States,1,Q327646,42,2,43,University of Houston; University of Missouri; David H. Hickman High School; Trulaske College of Business; University of Houston C.T. Bauer College of Business,False,False,False,False,businessperson
+Q6782765,Masaya Nakamura,中村雅哉,1925,male,Japan,2,Q309996,42,3,30,Yokohama National University,False,False,False,False,businessperson; entrepreneur; film producer; video game developer
+Q5364081,Ichizō Kobayashi,小林一三,1873,male,Japan,2,Q841220,42,12,34,Keio University,False,False,False,False,businessperson; politician
+Q5544076,George Routledge,,1812,male,,0,Q1508259,42,1,39,,False,False,False,False,publisher
+Q6210988,Joe Lonsdale,,1982,male,United States,1,Q2047336,42,5,21,Stanford University; Mission San Jose High School,True,False,False,False,angel investor; businessperson; venture capitalist
+Q16204157,Stephen Cohen,スティーヴン・コーエン (起業家),1982,male,United States,1,Q2047336,42,1,21,Stanford University,True,True,False,False,businessperson; computer scientist
+Q2896001,Benjamin Bejbaum,バンジャマン・ベジュボム,1976,male,France,1,Q769222,42,1,29,,False,True,False,False,computer scientist; entrepreneur
+Q137910729,Nathan Gettings,,1977,male,United States,1,Q2047336,42,2,26,,False,True,False,False,engineer
+Q3351287,Olivier Poitrey,オリヴィエ・ポワトレ,1953,male,France,1,Q769222,42,1,52,,False,True,False,False,computer scientist
+Q136529120,Jakob Frank,,1831,male,Germany,1,Q163241,42,1,40,,False,False,False,False,merchant
+Q717038,Masayoshi Son,孫正義,1957,male,Japan,1,Q201653,41,2,24,"University of California, Berkeley; Holy Names University",True,True,False,False,engineer; entrepreneur
+Q1373431,Alan Shugart,アラン・シュガート,1930,male,United States,1,Q705392,41,2,43,University of Redlands,False,True,False,False,computer scientist; engineer; entrepreneur
+Q962447,Samuel Cunard,サミュエル・キュナード,1787,male,Kingdom of Great Britain,2,Q730587,41,2,53,,False,False,True,True,entrepreneur; merchant; ship-owner
+Q960949,Seán Pilib Ó hUallacháin,ジョン・フィリップ・ホランド,1840,male,Ireland,2,Q502940,41,1,,C.B.S. Secondary School Ennistymon; CBS Sexton Street,False,True,False,False,design engineer; entrepreneur; inventor; marine draughtsman; submariner
+Q3403682,Bennett Cerf,ベネット・サーフ,1898,male,United States,1,Q744182,41,2,29,Columbia University Graduate School of Journalism; Townsend Harris High School,False,False,False,False,autobiographer; editor; journalist; publisher; writer
+Q116162,Fritz Hoffmann-La Roche,フリッツ・ホフマン・ラ・ロシュ,1868,male,Switzerland,1,Q212646,41,1,28,,False,False,True,True,entrepreneur
+Q96221,Heinrich Ehrhardt,,1840,male,Germany,2,Q161544,41,3,49,,False,True,False,False,engineer; entrepreneur; inventor; mechanical technician
+Q27126937,Frank Wang,フランク・ワン,1980,male,,0,Q16924332,41,1,26,Hong Kong University of Science and Technology; East China Normal University; Hangzhou Foreign Language School,False,False,False,False,entrepreneur
+Q90662,Hans Riegel,ハンス・リーゲル,1893,male,Germany,1,Q169552,41,1,27,,False,False,False,False,businessperson; entrepreneur
+Q1333534,Samuel Ruben,サミュエル・ルーベン,1900,male,United States,1,Q858702,41,1,30,New York University Tandon School of Engineering; Columbia University,True,True,False,False,chemist; entrepreneur; inventor
+Q7827757,Toshio Iue,井植歳男,1902,male,Japan,2,Q49203,41,1,45,,False,True,False,False,entrepreneur; inventor
+Q6122314,Jagdish Chandra Mahindra,,1892,male,India,3,Q848059,41,2,53,University of Mumbai,False,False,False,False,businessperson
+Q11658415,Chen Jintao,陳錦濤,1871,male,Republic of China,2,Q790068,41,1,41,Columbia University; Yale University,True,False,False,False,economist
+Q1231730,George Merck,,1867,male,Germany,2,Q247489,41,1,24,,False,False,True,True,entrepreneur
+Q3379040,Philip Mallory,フィリップ・マロリー,1885,male,United States,1,Q858702,41,2,45,,False,True,True,False,chemist
+Q76833,Carl Zeiss,カール・フリードリヒ・ツァイス,1816,male,Duchy of Saxe-Weimar-Eisenach,1,Q282186,40,2,30,University of Jena; Wilhelm-Ernst-Gymnasium,False,True,True,False,engineer; entrepreneur; mechanic; photographer; physicist
+Q45864,John McAfee,ジョン・マカフィー,1945,male,United States,2,Q267313,40,1,42,Roanoke College,False,True,False,False,businessperson; computer scientist; engineer; politician; programmer
+Q380134,Edwin H. Land,エドウィン・ハーバード・ランド,1909,male,United States,1,Q494389,40,2,28,Harvard University; Norwich Free Academy,True,True,False,False,entrepreneur; inventor; photographer; physicist
+Q551406,Battista Farina,バッティスタ・ファリーナ,1893,male,Italy,2,Q40987,40,1,37,,False,True,False,False,automotive engineer; coachbuilder; designer; entrepreneur; executive; racing automobile driver
+Q706542,Marc Rich,マーク・リッチ,1934,male,United States,4,Q169339,40,1,40,New York University; Forest Hills High School; Rhodes Preparatory School,False,False,False,False,art collector; businessperson; entrepreneur; financier
+Q2638185,Antoine Patek,アントニ・パテック,1812,male,Switzerland,3,Q659096,40,1,27,,False,False,False,False,entrepreneur; watchmaker
+Q62901,Sebastian Thrun,セバスチアン・スラン,1967,male,Germany,1,Q15330,40,4,43,University of Bonn; University of Hildesheim,False,True,False,False,artificial intelligence researcher; computer scientist; roboticist; university teacher
+Q1343698,Enric Bernat,,1923,male,Spain,1,Q938535,40,1,35,,False,False,False,False,artist; businessperson; designer; entrepreneur; scientist
+Q4760708,Andy Gavin,アンディ・ギャビン,1970,male,United States,1,Q720871,40,1,14,Massachusetts Institute of Technology; Haverford College,True,True,False,False,computer scientist; engineer; novelist
+Q17059044,Nick Woodman,ニック・ウッドマン,1975,male,United States,1,Q733482,40,1,27,"University of California, San Diego; Menlo School",False,False,False,False,businessperson
+Q64705310,Brian Armstrong,,1983,male,United States,1,Q16972754,40,1,29,Bellarmine College Preparatory,False,True,False,False,business executive; businessperson; chief executive officer; software engineer
+Q322925,James O. McKinsey,ジェイムズ・O・マッキンゼー,1889,male,United States,1,Q310207,40,1,37,University of Arkansas; University of Central Missouri; Saint Louis University,False,False,False,False,businessperson; certified public accountant; manager; university teacher
+Q5297927,Doris F. Fisher,ドリス・フィッシャー,1931,female,United States,1,Q420822,40,1,38,,False,False,True,False,art collector; businessperson
+Q96457,Hans-Werner Aufrecht,ハンス・ヴェルナー・アウフレヒト,1938,male,Germany,1,Q26966,40,2,29,,False,True,False,False,businessperson; engineer; entrepreneur
+Q377144,Adrien Philippe,アドリアン・フィリップ,1815,male,France,1,Q659096,40,1,24,,False,False,False,False,businessperson; watchmaker
+Q3197218,Kintaro Hattori,服部金太郎,1860,male,Japan,1,Q322601,40,3,21,,False,False,False,False,watchmaker
+Q5929383,Jerry Mander,,1936,male,United States,1,Q196232,40,1,35,The Wharton School; Columbia Business School,True,False,False,False,activist; economist; journalist; sociologist; writer
+Q6397255,Kevin Plank,ケビン・プランク,1972,male,United States,1,Q2031485,40,1,24,University of Maryland; Georgetown Preparatory School; St. John's College High School; Fork Union Military Academy; University of Maryland; Robert H. Smith School of Business,False,False,True,False,American football player; businessperson; entrepreneur; founder; philanthropist
+Q3048722,E. W. Scripps,エドワード・ウィリス・スクリップス,1854,male,United States,1,Q493845,40,6,24,,False,False,False,False,businessperson; publisher
+Q90509,Erhard Melcher,エアハルト・メルヒャー,1940,male,Germany,1,Q26966,40,1,27,,False,True,False,False,engineer
+Q5538446,George Dayton,,1857,male,United States,1,Q1046951,40,3,45,,False,False,False,False,entrepreneur
+Q7154131,Paul Van Doren,ポール・ヴァン・ドレン,1930,male,United States,1,Q1135366,40,1,36,,False,False,False,False,businessperson; entrepreneur
+Q51665968,Michelle Zatlyn,,1979,female,United States,2,Q4778915,40,1,30,McGill University; Harvard Business School,True,False,False,False,entrepreneur; founder
+Q448118,Donald Fisher,ドナルド・フィッシャー,1928,male,United States,1,Q420822,40,1,41,"University of California, Berkeley; Haas School of Business; Lowell High School",True,False,False,False,art collector; businessperson; fashion designer
+Q51665553,Matthew Prince,マシュー・プリンス,1974,male,United States,1,Q4778915,40,2,35,Harvard Business School; University of Chicago; Trinity College,True,True,False,False,computer scientist; entrepreneur
+Q99910,Heinrich Emanuel Merck,ハインリヒ・エマニュエル・メルク,1794,male,Germany,1,Q156959,40,1,,,False,True,True,False,chemist; entrepreneur; pharmacist
+Q1251600,Friedrich Jacob Merck,,1621,male,Germany,1,Q156959,40,1,47,,False,True,True,False,entrepreneur; pharmacist
+Q3993327,Tony Wheeler,トニー・ウィーラー,1946,male,Australia,1,Q17957,40,1,26,University of Warwick; London Business School,False,False,False,False,businessperson; publisher; travel guide writer
+Q6792768,Maureen Wheeler,,1950,female,Australia,1,Q17957,40,1,22,La Trobe University,False,False,False,False,businessperson; publisher; travel guide writer
+Q7194971,Pincus Green,ピンカス・グリーン,1934,male,United States,1,Q169339,40,1,40,,False,False,False,False,financier
+Q1499914,Wilhelm Merck,,1833,male,Germany,1,Q156959,40,1,,,False,True,True,True,chemist; entrepreneur
+Q5258401,Dennis Fairclough,,,male,,0,Q223407,40,1,,,False,True,False,False,computer scientist; engineer
+Q7067431,Nozomu Matsumoto,松本望,1905,male,Japan,2,Q156034,40,1,33,,False,False,False,False,businessperson
+Q1039749,Carl Merck,,1823,male,German Empire,1,Q156959,40,1,,,False,True,True,True,chemist; entrepreneur; factory owner
+Q1504249,Georg Merck,,1825,male,Germany,1,Q156959,40,1,,,False,True,True,True,chemist; entrepreneur
+Q6134061,James Ford Bell,,1879,male,United States,1,Q629998,40,1,,,False,False,True,True,entrepreneur; executive
+Q51666063,Lee Holloway,リー・ホロウェイ,1981,male,United States,1,Q4778915,40,1,28,"Harvard Business School; University of California, Santa Cruz",True,True,False,False,entrepreneur; programmer; software architect
+Q56222225,Fred Ehrsam,,,male,,0,Q16972754,40,1,,Duke University,False,False,False,False,business executive
+Q77096,Willy Messerschmitt,ウィリー・メッサーシュミット,1898,male,Germany,1,Q154470,39,1,40,Technical University of Munich,False,True,True,False,aerospace engineer; design engineer; engineer; entrepreneur; flight engineer; glider pilot; military flight engineer; university teacher
+Q309493,Will Wright,ウィル・ライト,1960,male,United States,1,Q220317,39,1,27,Louisiana State University; Louisiana Tech University; Episcopal High School; The New School,False,True,False,False,computer scientist; designer; game designer; new media artist; video game developer; voice actor
+Q506188,Thomas Lipton,トーマス・リプトン,1848,male,United Kingdom,1,Q874407,39,1,42,,False,False,False,False,athlete; entrepreneur; merchant
+Q454315,Ken Olsen,ケン・オルセン,1926,male,United States,1,Q690079,39,1,31,Massachusetts Institute of Technology; Stratford High School,True,True,False,False,computer scientist; engineer; entrepreneur; inventor
+Q470847,John de Mol Jr.,ジョン・デ・モル,1955,male,Kingdom of the Netherlands,1,Q851184,39,8,39,,False,False,True,False,businessperson; executive producer; radio personality; television producer
+Q504824,John C. Bogle,ジョン・ボーグル,1929,male,United States,1,Q849363,39,1,46,Princeton University; University of Pennsylvania; Manasquan High School; Blair Academy,True,False,False,False,author; businessperson; economist; financier; investor
+Q453046,Burt Rutan,バート・ルータン,1943,male,United States,1,Q373225,39,3,39,California Polytechnic State University,False,True,False,False,aircraft pilot; engineer; entrepreneur; inventor; military flight engineer
+Q2984214,Eli Lilly,イーライ・リリー,1838,male,United States,1,Q632240,39,1,38,DePauw University,False,True,False,False,businessperson; chemist; entrepreneur; military officer; military personnel; pharmacist
+Q94765,James Wilson,ジェームズ・ウィルソン (イギリス政治家),1805,male,United Kingdom of Great Britain and Ireland,1,Q474153,39,4,38,Ackworth School,False,False,True,False,banker; businessperson; economist; editor; entrepreneur; journalist; politician
+Q716147,J. Willard Marriott,J・ウィラード・マリオット,1900,male,United States,1,Q1141173,39,3,27,University of Utah; Weber State University,False,False,False,False,entrepreneur
+Q72794,Otto Beisheim,,1924,male,Germany,2,Q169167,39,1,40,,False,False,False,False,entrepreneur; general manager; merchant; patron of the arts; shareholder
+Q1358565,ヨープ・ヴァン・デン・エンデ,ヨープ・ヴァン・デン・エンデ,1942,male,Kingdom of the Netherlands,1,Q851184,39,5,52,,False,False,False,False,actor; entrepreneur; manufacturer; patron of the arts; television producer; theatrical producer
+Q2978600,Michael Marks,マイケル・マークス,1859,male,United Kingdom of Great Britain and Ireland,2,Q714491,39,1,25,,False,False,False,False,businessperson; entrepreneur; merchant
+Q816463,Ben Cohen,,1951,male,United States,1,Q816412,39,1,27,Pennsylvania State University; Colgate University; Sanford H. Calhoun High School,False,False,False,False,entrepreneur
+Q1687830,Jerry Greenfield,ジェリー・グリーンフィールド,1951,male,United States,1,Q816412,39,1,27,Oberlin College; Sanford H. Calhoun High School,False,False,False,False,entrepreneur
+Q1103630,Facundo Bacardi,ドン・ファクンド・バカルディ,1814,male,Spain,1,Q685395,39,2,48,,False,False,False,False,businessperson; entrepreneur
+Q2920243,Tim Shell,ティム・シェル,1968,male,United States,1,Q935818,39,1,28,,False,False,False,False,businessperson
+Q4431036,Thomas Spencer,トマス・スペンサー (マークス&スペンサー),1852,male,United Kingdom of Great Britain and Ireland,1,Q714491,39,1,32,,False,False,False,False,entrepreneur
+Q183340,Cornelius Vander Starr,コーネリアス・バンダー・スター,1892,male,United States,1,Q212235,39,4,25,"University of California, Berkeley",True,False,False,False,entrepreneur
+Q3658792,John Hendricks,,1952,male,United States,1,Q621592,39,4,30,University of Alabama in Huntsville; S. R. Butler High School,False,False,False,False,businessperson; entrepreneur; general manager
+Q7327207,Richard L. Simon,リチャード・L・サイモン,1899,male,United States,1,Q1756332,39,2,25,Columbia University,True,False,False,False,publisher
+Q5658275,Harlan Anderson,ハーラン・アンダーソン,1929,male,United States,1,Q690079,39,1,28,University of Illinois System,False,True,False,False,engineer
+Q6173413,Jeff Braun,ジェフ・ブラウン,,male,United States,1,Q220317,39,1,,,False,False,False,False,entrepreneur
+Q26997746,M. Lincoln Schuster,M・リンカーン・シュスター,1897,male,,0,Q1756332,39,2,27,Columbia University Graduate School of Journalism; DeWitt Clinton High School,False,False,False,False,publisher
+Q93591421,Yoni Assia,,1981,male,Israel,1,Q5324516,39,1,26,Reichman University; Open University of Israel,False,False,False,False,businessperson
+Q20741666,Daniel Marhely,ダニエル・マーヘリー,1984,male,France,1,Q602243,39,1,23,,False,False,False,False,businessperson
+Q100851922,Henri Pieper,,1867,male,Belgium,1,Q747353,39,1,22,,False,True,True,False,engineer
+Q295218,Satoshi Tajiri,田尻智,1965,male,Japan,1,Q782028,38,1,24,"National Institute of Technology, Tokyo College",False,True,False,False,computer scientist; entrepreneur; screenwriter; video game developer; video game director
+Q160802,Marcel Dassault,マルセル・ダッソー,1892,male,France,1,Q1172038,38,6,36,Lycée Condorcet; ESIEE Paris; Institut Supérieur de l'Aéronautique et de l'Espace; University of Toulouse (1896-1968),False,True,True,False,aerospace engineer; businessperson; entrepreneur; film producer; inventor; media proprietor; politician; screenwriter
+Q1190425,Junichi Masuda,増田順一,1968,male,Japan,1,Q782028,38,1,21,Japan Electronics College; Torei Gakuen Fujisawa Junior and Senior High School,False,True,False,False,composer; engineer; film director; game designer; manufacturer; programmer; screenwriter
+Q2916122,James Buchanan Duke,ジェームズ・ブキャナン・デューク,1856,male,United States,1,Q467075,38,5,,,False,False,True,True,entrepreneur
+Q749887,Erik Prince,エリック・プリンス,1969,male,United States,1,Q337233,38,3,28,Hillsdale College; United States Naval Academy; Holland Christian High School; Holland Christian Schools,False,False,True,True,aircraft pilot; businessperson; entrepreneur; financier; military officer
+Q215850,Henry E. Steinway,ヘンリー・スタインウェイ,1797,male,German Empire,1,Q156391,38,2,38,,False,False,False,False,entrepreneur; musical instrument maker; piano maker
+Q724160,Mitch Kapor,ミッチ・ケイパー,1950,male,United States,1,Q624023,38,3,32,MIT Sloan School of Management; Yale University; Massachusetts Institute of Technology; Yale University; Yale College; Freeport High School; Ezra Stiles College,True,True,False,False,blogger; businessperson; computer scientist; programmer
+Q5366748,Hiroshi Mikitani,三木谷浩史,1965,male,Japan,1,Q973054,38,2,31,Hitotsubashi University; Harvard University; Harvard Business School,True,False,True,False,economist; entrepreneur; general manager
+Q984246,John Gilmore,ジョン・ギルモア,1955,male,United States,1,Q624023,38,2,34,,False,True,False,False,activist; computer scientist; engineer; programmer
+Q3160959,James Bullough Lansing,ジェームス・B・ランシング,1902,male,United States,1,Q1153754,38,1,44,Springfield High School,False,True,False,False,engineer; inventor
+Q2567234,レイ・ミュージカ,レイ・ミュージカ,1969,male,Canada,1,Q219758,38,1,26,University of Alberta,False,False,False,False,entrepreneur; physician; poker player
+Q6755817,Marc Raibert,マーク・レイバート,1949,male,United States,1,Q2298325,38,1,43,Northeastern University; Massachusetts Institute of Technology,True,True,False,False,engineer
+Q3087154,Frederick Rentschler,フレデリック・レントシュラー,1887,male,United States,1,Q1971987,38,5,32,Princeton University,True,True,False,False,engineer; entrepreneur; military flight engineer
+Q3105330,Greg Zeschuk,グレッグ・ゼスチャック,1969,male,Canada,1,Q219758,38,1,26,University of Alberta,False,False,False,False,entrepreneur; game designer; physician
+Q329401,Paul Ricard,,1909,male,France,1,Q837049,38,5,23,,False,False,False,False,autobiographer; businessperson; entrepreneur; film producer; patron of the arts; politician
+Q1507435,George Grant Blaisdell,,1895,male,United States,1,Q205533,38,1,37,,False,True,False,False,businessperson; designer; inventor
+Q3329842,Peter Morton,ピーター・モートン,1947,male,United States,1,Q918151,38,1,24,University of Denver,False,False,True,False,businessperson
+Q441858,Isaac Tigrett,アイザック・ティグレット,1947,male,United States,1,Q648898,38,2,24,Centre College; The American School in Switzerland (TASIS),False,False,False,False,entrepreneur
+Q5389753,Erle P. Halliburton,アール・P・ハリバートン,1892,male,United States,1,Q656165,38,1,27,,False,True,False,False,entrepreneur; inventor
+Q118156,Albert Butz,アルバート・バッツ,1849,male,United States,2,Q898208,38,1,36,,False,True,False,False,engineer; inventor
+Q1460223,Fritz Henkel,,1848,male,Germany,1,Q276507,38,1,28,University of Stuttgart,False,False,False,False,entrepreneur; industrialist
+Q4719518,Alexander MacMillan,アレクサンダー・マクミラン,1818,male,United Kingdom of Great Britain and Ireland,1,Q180419,38,2,25,,False,False,False,False,publisher
+Q6766952,Mark C. Honeywell,マーク・C・ハネウェル,1874,male,United States,1,Q898208,38,1,,Eastman Business College,False,False,False,False,entrepreneur
+Q5218014,Daniel MacMillan,,1813,male,,0,Q2108217,38,1,30,,False,False,True,False,businessperson; editor; publisher
+Q21539452,William Jamieson,,1853,male,United Kingdom of Great Britain and Ireland,1,Q625713,38,1,,,False,False,False,False,businessperson; surveyor
+Q4703679,Al Clark,アル・クラーク,1965,male,United States,1,Q337233,38,1,32,,False,False,False,False,businessperson
+Q96145860,Augustine Yip,,,male,Canada,1,Q219758,38,1,,University of Alberta,False,False,False,False,entrepreneur; physician
+Q96145866,Trent Oster,,,male,Canada,1,Q219758,38,2,,,False,False,False,False,chief executive officer
+Q96145938,Brent Oster,,,male,Canada,1,Q219758,38,1,,"University of Toronto; University of California, Santa Barbara",False,False,False,False,chief executive officer
+Q152503,Mikhail Khodorkovsky,ミハイル・ホドルコフスキー,1963,male,Soviet Union,2,Q835692,37,4,30,D. Mendeleev University of Chemical Technology of Russia; Plekhanov Russian Economic University,False,True,True,False,Russian oligarch; businessperson; chemist; entrepreneur; journalist; philanthropist; politician; publicist
+Q136687,Tommy Hilfiger,トミー・ヒルフィガー,1951,male,United States,1,Q634881,37,1,34,Ernie Davis Academy,False,False,False,False,art collector; designer; fashion designer
+Q173081,Bruce McLaren,ブルース・マクラーレン,1937,male,New Zealand,1,Q1351854,37,2,26,Auckland University of Technology,False,True,False,False,Formula One driver; engineer; motorcycle racer; racing automobile driver
+Q455753,Mikhail Mil,ミハイル・ミーリ,1909,male,Russian Empire,2,Q898825,37,1,39,Platov South-Russian State Polytechnic University; Tomsk Polytechnic University,False,True,False,False,design engineer; engineer; military flight engineer
+Q173208,Ron Dennis,ロン・デニス,1947,male,United Kingdom,1,Q173146,37,3,38,Guildford College,False,False,False,False,businessperson; entrepreneur
+Q944509,Owen D. Young,オーウェン・D・ヤング,1874,male,United States,1,Q218038,37,2,45,Boston University School of Law; St. Lawrence University; Boston University,False,False,False,False,businessperson; diplomat; economist; entrepreneur; jurist; lawyer; politician
+Q578245,Will Keith Kellogg,ウィル・キース・ケロッグ,1860,male,United States,1,Q856897,37,3,46,,False,False,True,False,entrepreneur
+Q326654,Douglas Tompkins,,1943,male,United States,1,Q152784,37,2,25,Pomfret School; Indian Mountain School,False,False,False,False,businessperson; conservationist; entrepreneur; environmentalist
+Q50505362,Nikolay Storonsky,ニコライ・ストロンスキー,1984,male,United Kingdom,2,Q22908307,37,1,,MIPT Department of General and Applied Physics; New Economic School,False,False,True,False,businessperson; chief executive officer; entrepreneur; trader
+Q70996,Georg von Arco,,1869,male,German Reich,1,Q325635,37,1,34,Technische Universität Berlin; Magdalenaeum Wrocław,False,True,True,False,electrical engineer; inventor; physicist; technician
+Q563196,Leroy Grumman,ルロイ・グラマン,1895,male,United States,1,Q463261,37,1,34,Cornell University; Cornell University College of Engineering; Huntington High School,True,True,False,False,aircraft pilot; entrepreneur; inventor; military flight engineer; military officer
+Q333591,"Alfred Mond, 1st Baron Melchett",アルフレッド・モンド,1868,male,United Kingdom,1,Q749808,37,3,49,St John's College; University of Edinburgh; Cheltenham College,False,True,True,True,Zionist; businessperson; chemist; financier; industrialist; politician
+Q6708744,Lyndon Rive,リンドン・リーブ,1977,male,South Africa,1,Q7555824,37,1,29,,False,False,False,False,businessperson; chief executive officer
+Q71191,Julius Springer,ユリウス・シュプリンガー,1817,male,Kingdom of Prussia,2,Q176916,37,2,25,,False,False,True,True,publisher
+Q107541874,Vlad Yatsenko,ヴラッド・ヤツェンコ,1983,male,Ukraine,2,Q22908307,37,1,,Petro Mohyla Black Sea National University,False,True,False,False,chief technology officer; programmer
+Q579773,Francis Bouygues,,1922,male,France,1,Q895325,37,3,30,"École Centrale Paris; Collège Stanislas de Paris; Centre de perfectionnement aux affaires; Lycée Michelet, Vanves",False,True,False,False,businessperson; civil engineer; engineer; entrepreneur; film producer
+Q1415359,,,1931,male,France,1,Q758603,37,2,30,Q3578505,False,False,True,False,businessperson; entrepreneur
+Q381489,Charles E. Merrill,チャールズ・E・メリル,1885,male,United States,1,Q334122,37,1,29,University of Michigan; University of Michigan Law School; Amherst College; Worcester Academy,False,False,True,False,banker; stockbroker
+Q6862471,Min-Liang Tan,,1977,male,Singapore,1,Q367412,37,1,28,National University of Singapore,False,True,False,False,businessperson; creative director; engineer
+Q3270777,Léon Breitling,レオン・ブライトリング,1860,male,Switzerland,1,Q665740,37,1,24,,False,False,False,False,watchmaker
+Q7649069,Susie Tompkins Buell,,1943,female,United States,1,Q152784,37,2,25,Lowell High School,False,False,False,False,entrepreneur
+Q23416847,Jack Wong,,1976,male,People's Republic of China,1,Q1143917,37,1,27,,False,False,False,False,entrepreneur
+Q7352762,Robin Saxby,ロビン・サックスビー,1947,male,United Kingdom,1,Q296782,37,1,43,University of Liverpool; Brookfield Community School,False,True,False,False,engineer; entrepreneur
+Q33733753,Lu Xiang-yang,魯翔陽,1962,male,People's Republic of China,1,Q2608329,37,1,33,,False,False,False,False,businessperson
+Q142215,George A. Hormel,,1860,male,United States,1,Q1454852,37,1,31,,False,False,False,False,businessperson
+Q5079899,Charles Kuta,,1956,male,United States,1,Q623459,37,1,25,"Stanford University; University College, Oxford; UWC Atlantic College",True,True,False,False,engineer
+Q5235400,David J. Brown,,1957,male,United States,1,Q623459,37,1,24,University of Pennsylvania School of Engineering and Applied Science; St John's College; University of Cambridge Department of Computer Science and Technology,False,True,False,False,computer scientist; journalist
+Q6286737,Joseph Stephen Cullinan,,1860,male,United States,1,Q775060,37,3,41,,False,False,False,False,executive
+Q1706608,Joseph Berliner,,1858,male,German Reich,1,Q168407,37,2,40,,False,False,False,False,entrepreneur; factory owner; patron of the arts
+Q4664059,Abbey Silverstone,,,male,United States,1,Q623459,37,1,,University of Illinois System,False,False,False,False,businessperson
+Q4795242,Arnold Schlaet,,1859,male,,0,Q775060,37,1,42,,False,False,False,False,businessperson
+Q6446577,Kurt Akeley,,1958,male,United States,1,Q623459,37,1,23,Stanford University; University of Delaware,True,True,False,False,computer scientist; engineer; information scientist; university teacher
+Q7964289,,,1870,male,United States,1,Q775060,37,1,31,,False,False,False,False,businessperson
+Q55902616,William P. Wilstach,,1816,male,,0,Q510324,37,1,60,,False,False,False,False,art collector; businessperson; merchant
+Q170842,Sergei Korolev,セルゲイ・コロリョフ,1906,male,Ukrainian Soviet Socialist Republic,3,Q763402,36,2,40,Igor Sikorsky Kyiv Polytechnic Institute; Bauman Moscow State Technical University,False,True,True,False,design engineer; engineer; military flight engineer; military personnel; physicist; scientist; university teacher
+Q312011,Isaac Singer,アイザック・メリット・シンガー,1811,male,United States,1,Q1330508,36,1,40,,False,True,True,False,businessperson; entrepreneur; inventor; mechanic; stage actor
+Q332732,Nikolai Rezanov,ニコライ・レザノフ,1764,male,Russian Empire,1,Q753193,36,1,35,,False,False,True,False,ambassador; diplomat; entrepreneur; explorer; politician; traveler
+Q512560,Nikolay Kamov,,1902,male,Russian Empire,2,Q241828,36,1,46,Tomsk Polytechnic University,False,True,False,False,engineer; military flight engineer; scientist
+Q1359893,Tomáš Baťa,トマーシュ・バチャ (en),1876,male,Austria–Hungary,1,Q688082,36,2,18,,False,False,True,False,entrepreneur; factory owner; industrialist; mayor
+Q1373386,Philippe Kahn,フィリップ・カーン,1952,male,France,1,Q210075,36,1,31,ETH Zurich; University of Nice Sophia Antipolis; University of Côte d'Azur,False,True,False,False,computer scientist; entrepreneur
+Q132431,Grigory Shelikhov,グリゴリー・シェリホフ,1747,male,Russian Empire,1,Q753193,36,2,35,,False,False,False,False,businessperson; discoverer; explorer; founder; seafarer; trader; traveler
+Q1241719,Gaston Gallimard,ガストン・ガリマール,1881,male,France,1,Q273819,36,2,30,Lycée Condorcet; École Libre des Sciences Politiques,False,False,True,False,publisher; translator
+Q2985287,Harvey Samuel Firestone,ハーヴィー・ファイアストーン,1868,male,United States,1,Q420837,36,1,32,Columbiana High School,False,False,True,False,entrepreneur
+Q1345631,Tim Horton,ティム・ホートン,1930,male,Canada,1,Q175106,36,1,34,St. Michael's College School; Sudbury Secondary School,False,False,False,False,businessperson; ice hockey player
+Q1521908,Marc Benioff,マーク・ベニオフ,1964,male,United States,1,Q941127,36,1,35,University of Southern California; USC Marshall School of Business; Burlingame High School,False,False,False,False,Internet entrepreneur; businessperson; chairperson; chief executive officer; philanthropist
+Q908544,Herbert Henry Dow,ハーバート・ヘンリー・ダウ,1866,male,United States,1,Q855639,36,1,31,Case Western Reserve University,False,True,True,False,businessperson; chemist; inventor
+Q1383758,Marcel Bich,マルセル・ビック,1914,male,Kingdom of Italy,4,Q795981,36,2,31,Paris Law Faculty; Lycée Carnot,False,False,False,False,art collector; businessperson; entrepreneur
+Q3701558,Daniel B. Wesson,ダニエル・ウェッソン,1825,male,United States,1,Q463090,36,1,27,,False,True,True,False,design engineer; entrepreneur; inventor
+Q3786739,Horace Smith,ホーレス・スミス,1808,male,United States,1,Q463090,36,2,44,,False,True,False,False,entrepreneur; inventor
+Q16215695,Sachin Bansal,,1981,male,India,1,Q1381966,36,1,26,Indian Institute of Technology Delhi; St. Anne's Convent School,False,True,False,False,computer scientist; engineer; entrepreneur
+Q1263483,Allen Lane,アレン・レイン,1902,male,United Kingdom,1,Q1336200,36,3,33,Bristol Grammar School,False,False,False,False,publisher
+Q123758735,Arthur Mensch,,1992,male,France,1,Q119718658,36,1,31,École polytechnique; Télécom Paris; Paris-Saclay University,True,True,False,False,artificial intelligence researcher; computer scientist; entrepreneur
+Q1291905,Edward C. Clark,エドワード・C・クラーク,1811,male,United States,1,Q1330508,36,1,40,Williams College,False,False,False,False,businessperson; entrepreneur; lawyer
+Q4933600,Bob Parsons,,1950,male,United States,1,Q1416215,36,2,47,University of Baltimore,False,False,False,False,entrepreneur
+Q1612715,William Hepburn Russell,ウィリアム・ヘップバーン・ラッセル,1812,male,United States,1,Q859130,36,1,48,,False,False,False,False,businessperson
+Q4800197,Arthur Ryan,アーサー・ライアン,1935,male,Ireland,1,Q137023,36,1,34,Synge Street CBS,False,False,False,False,businessperson
+Q17486463,Binny Bansal,,1982,male,India,1,Q1381966,36,1,25,Indian Institute of Technology Delhi; University of Calcutta; St. Anne's Convent School,False,True,False,False,software engineer
+Q20714493,Sanjay Mehrotra,サンジェイ・メロートラ,1958,male,,0,Q260833,36,1,30,"University of California, Berkeley College of Engineering",False,False,False,False,businessperson
+Q6115640,Jack Walker,ジャック・ウォーカー,1929,male,United Kingdom,1,Q283790,36,1,50,,False,False,False,False,aircraft pilot; business magnate; businessperson
+Q7364006,Ron Joyce,ロン・ジョイス,1930,male,Canada,1,Q175106,36,1,34,McMaster University,False,False,False,False,autobiographer; businessperson
+Q4719532,Alexander Majors,,1814,male,United States,1,Q859130,36,1,46,,False,False,False,False,businessperson
+Q56745963,Naoharu Yamashina,山科直治,1918,male,Japan,2,Q507269,36,1,32,,False,False,False,False,businessperson
+Q60687605,Brandon Beck,,,male,,0,Q1060165,36,1,,University of Southern California,False,False,False,False,businessperson
+Q56101409,Guillaume Lample,,1990,male,France,1,Q119718658,36,1,33,École polytechnique,True,False,False,False,artificial intelligence researcher; entrepreneur
+Q131480758,Florin Talpeș,,1956,male,Romania,1,Q854605,36,1,45,University of Bucharest,False,True,False,False,businessperson; programmer; school teacher
+Q131480814,Măriuca Talpeș,,,female,Romania,1,Q854605,36,1,,,False,False,True,False,businessperson
+Q516473,Henry Luce,ヘンリー・ルース,1898,male,United States,1,Q1411739,35,5,24,University of Oxford; Yale University; Hotchkiss School; Chefoo School,True,False,True,False,businessperson; journalist; publisher
+Q2276408,Shahid Khan,シャヒド・カーン,1950,male,United States,1,Q60324825,35,2,69,University of Illinois Urbana-Champaign,False,True,False,False,businessperson; engineer; entrepreneur
+Q217098,Jamnalal Bajaj,,1884,male,British Raj,1,Q4848823,35,6,42,,False,False,False,False,entrepreneur; freedom fighter; politician
+Q64718,Victor Hasselblad,ヴィクトル・ハッセルブラッド,1906,male,Sweden,1,Q64545,35,1,,,False,True,True,True,businessperson; entrepreneur; inventor; ornithologist; photographer
+Q215586,Emil Rathenau,エミール・ラーテナウ,1838,male,Kingdom of Prussia,1,Q158276,35,1,45,,False,True,True,True,engineer; entrepreneur; photographer
+Q568309,Mark R. Hughes,マーク・R・ヒューズ,1956,male,United States,1,Q572948,35,1,24,,False,False,False,False,entrepreneur
+Q1937358,Ruben Rausing,ルーベン・ラウジング,1895,male,Sweden,1,Q659200,35,1,48,Stockholm School of Economics; Columbia University,True,False,False,False,entrepreneur
+Q55636022,Tony Khan,トニー・カーン,1982,male,United States,1,Q60324825,35,1,37,University Laboratory High School; University of Illinois Urbana-Champaign,False,False,True,True,businessperson; entrepreneur
+Q322845,Ikutaro Kakehashi,梯郁太郎,1930,male,Japan,2,Q848490,35,2,30,Berklee College of Music,False,True,False,False,businessperson; engineer; entrepreneur; musical instrument maker
+Q662787,John Anderson,ジョン・アンダーソン,1726,male,Kingdom of Great Britain,1,University of Strathclyde,35,1,70,University of Glasgow,False,True,False,False,inventor; linguist; natural philosopher; philosopher; physician; physicist; teacher
+Q324246,Briton Hadden,ブリトン・ハッデン,1898,male,United States,1,Q1411739,35,2,24,Yale University; Hotchkiss School; Poly Prep Country Day School,True,False,False,False,businessperson; journalist; publisher
+Q73328,Fritz Sennheiser,フリッツ・ゼンハイザー,1912,male,Germany,1,Q167221,35,1,33,Technische Universität Berlin,False,True,False,False,electrical engineer; engineer; entrepreneur; professor; university teacher
+Q3809498,John Moody,ジョン・ムーディー,1868,male,United States,1,Q675585,35,2,41,,False,False,False,False,entrepreneur; financial analyst
+Q901736,Hans Christian Hagedorn,ハンス・クリスチャン・ハーゲドン,1888,male,Kingdom of Denmark,1,Q818846,35,1,35,,False,False,False,False,businessperson; pharmacologist
+Q3161760,Jan Stenbeck,,1942,male,Sweden,1,Q276345,35,3,37,Uppsala University; Harvard Business School; Harvard University; Östra Real,True,False,True,True,businessperson; economist
+Q78241,Hans Liebherr,,1915,male,Germany,1,Q662090,35,1,34,,False,True,False,False,entrepreneur; inventor; master builder
+Q2578310,William Conant Church,ウィリアム・コナント・チャーチ,1836,male,United States,1,Q863259,35,2,27,,False,False,True,False,editor; journalist; publisher; writer
+Q3523736,Quintin Hogg,クインティン・ホッグ,1845,male,United Kingdom of Great Britain and Ireland,1,Q1247544,35,1,,Eton College,False,False,True,True,association football player; cricketer; merchant
+Q1535783,John James Sainsbury,,1844,male,United Kingdom,2,Q152096,35,1,25,,False,False,True,False,entrepreneur
+Q3124265,Gérard Pélisson,ジェラール・ペリソン,1932,male,France,1,Q212599,35,4,35,École Centrale Paris; Massachusetts Institute of Technology,True,False,False,False,businessperson
+Q3371111,Paul Dubrule,,1934,male,France,1,Q212599,35,4,33,University of Geneva,False,False,False,False,businessperson; politician
+Q3632522,Walchand Hirachand,,1882,male,India,2,Q268808,35,4,44,,False,False,True,True,businessperson
+Q23636026,Louis Upton,ルイス・アップトン,1886,male,United States,1,Q1471346,35,1,25,Lyons Township High School,False,False,True,False,business magnate
+Q19894885,Émile Camuset,,1854,male,France,1,Q1066156,35,1,28,,False,False,False,False,fashion designer; salesperson
+Q5499488,Fredrik Liliegren,,1969,male,Sweden,1,Q722027,35,1,23,Lund University,False,True,False,False,businessperson; computer scientist; engineer
+Q6282253,Joseph Coors,,1917,male,United States,1,Q876787,35,1,56,Cornell University; Cornell University College of Engineering; Phillips Exeter Academy,True,False,True,True,brewer; political activist
+Q7088472,Olof Gustafsson,,,male,,0,Q722027,35,1,,,False,True,False,False,engineer
+Q12302462,August Kongsted,,1870,male,Kingdom of Denmark,1,Q818846,35,2,38,,False,True,False,False,pharmacist
+Q105555733,Thibault Duplessis,ティボー・デュプレシー,,male,France,1,Q19831807,35,1,,,False,True,False,False,chess player; programmer
+Q109503926,Stephen Kaufer,,1962,male,,0,Q1770710,35,1,38,,False,False,False,False,business executive
+Q110462879,Langley Steinert,,1965,male,,0,Q1770710,35,2,35,Tuck School of Business,False,False,False,False,businessperson; executive; manager
+Q23636025,Frederick Upton,,1890,male,United States,1,Q1471346,35,1,21,Lyons Township High School,False,False,True,False,business magnate
+Q183246,Samuel Colt,サミュエル・コルト,1814,male,United States,1,Q745019,34,1,41,,False,True,True,False,artisan; design engineer; engineer; entrepreneur; inventor; weapons manufacturing company
+Q207939,Alexander McQueen,アレキサンダー・マックイーン,1969,male,United Kingdom,1,Q13882231,34,1,23,Central Saint Martins; Rokeby School,False,False,False,False,fashion designer; photographer
+Q92770,Jon Stephenson von Tetzchner,ヨン・スティーブンソン・フォン・テッツナー,1967,male,Norway,2,Q215639,34,3,28,University of Oslo,False,True,True,False,computer scientist
+Q123692,Nicolas Hayek,ニコラス・G・ハイエック,1928,male,Switzerland,2,Q573422,34,2,,Claude Bernard University Lyon 1,False,False,False,False,entrepreneur
+Q382148,Geir Ivarsøy,ゲイル・イヴァルセイ,1957,male,Norway,1,Q215639,34,2,38,,False,True,False,False,businessperson; computer scientist; programmer
+Q70140,Paul Warburg,ポール・ウォーバーグ,1868,male,Germany,2,Q594712,34,2,41,,False,False,True,True,banker; merchant; politician
+Q996918,Feargus Urquhart,,1970,male,United States,1,Q629821,34,2,26,,False,True,False,False,engineer; video game developer; video game director
+Q338986,Fred Chase Koch,フレッド・コーク,1900,male,United States,1,Q1496384,34,1,40,Rice University; Massachusetts Institute of Technology,True,False,True,True,businessperson; chemical engineer
+Q2898293,Bernard Marcus,,1929,male,United States,1,Q864407,34,2,49,Rutgers University; Malcolm X Shabazz High School,False,False,False,False,entrepreneur; philanthropist; political donor
+Q77936,Andreas Stihl,アンドレアス・シュティール,1896,male,Germany,2,Q239372,34,1,30,,False,True,False,False,engineer; entrepreneur; inventor
+Q1029394,Camillo Olivetti,カミッロ・オリベッティ,1868,male,Kingdom of Italy,1,Q673267,34,3,36,Polytechnic University of Turin,False,True,False,False,engineer; entrepreneur; politician
+Q215006,Otto Hermann Kahn,オットー・ヘルマン・カーン,1867,male,United Kingdom,2,Q594712,34,1,54,,False,False,True,True,art collector; banker; opera director; philanthropist
+Q339141,Lars Larsen,,1948,male,Kingdom of Denmark,1,Q138913,34,4,31,,False,False,False,False,businessperson; entrepreneur; merchant
+Q2594380,Al Schwimmer,,1917,male,United States,2,Q876017,34,1,36,,False,True,False,False,businessperson; engineer; industrialist; military flight engineer
+Q2865008,Arthur Blank,AMBグループ,1942,male,United States,1,Q864407,34,1,36,Stuyvesant High School; Babson College,False,False,False,False,businessperson; entrepreneur
+Q3030370,Gustav Wilhelm Wolff,,1834,male,United Kingdom of Great Britain and Ireland,1,Q848977,34,1,27,Liverpool College,False,True,False,False,businessperson; engineer; politician; shipbuilder
+Q701830,Zhang Ruimin,張瑞敏,1949,male,People's Republic of China,1,Q1143211,34,1,35,University of Science and Technology of China; Qingdao No. 1 High School,False,False,False,False,businessperson; chief executive officer; entrepreneur; politician
+Q594946,Minor Cooper Keith,マイナー・C・キース,1848,male,United States,1,Q1771942,34,2,51,,False,False,False,False,entrepreneur
+Q3305753,Mike Richardson,マイク・リチャードソン,1950,male,United States,1,Q373933,34,2,36,Portland State University,False,False,False,False,basketball player; comics writer; film producer; publisher; screenwriter; writer
+Q13217588,Bas Lansdorp,,1977,male,Kingdom of the Netherlands,1,Q188738,34,2,31,University of Twente,False,True,False,False,engineer; entrepreneur
+Q28017920,Günther Friedländer,,1902,male,Israel,1,Q898750,34,1,,University of Bern,False,True,False,False,chemist; entrepreneur; industrialist; pharmacist
+Q3702835,Darren Monahan,,,male,United States,1,Q629821,34,1,,,False,True,False,False,engineer
+Q5077505,Charles Frederick Chandler,,1836,male,United States,1,Q247556,34,1,40,Harvard University; University of Göttingen; Fu Foundation School of Engineering and Applied Science; Harvard School of Engineering and Applied Sciences,True,True,True,False,chemist; editor
+Q7822459,Tony Goodman,トニー・グッドマン,,male,United States,1,Q308913,34,1,,,False,False,False,False,businessperson; video game developer
+Q1822548,Li Dongsheng,,1957,male,People's Republic of China,1,Q733958,34,3,24,South China University of Technology,False,False,False,False,businessperson; politician
+Q4422748,Sergey Skuratov,,1950,male,Soviet Union,2,Q581161,34,1,43,Buguruslan Pilot School of Civil Aviation; Saint Petersburg State University of Civil Aviation,False,False,False,False,aircraft pilot; airline pilot; chief executive officer; entrepreneur
+Q6390362,Kenneth Langone,ケネス・ランゴーン,1935,male,United States,1,Q864407,34,1,43,Stern School of Business; Bucknell University; Roslyn High School,False,False,False,False,financier; investment banker
+Q6476599,Chris Jones,,,male,United States,1,Q629821,34,1,,,False,True,False,False,engineer
+Q1260211,Martin Hilti,,1915,male,Liechtenstein,1,Q1361530,34,1,26,Stella Matutina; College; Graz University of Technology,False,True,True,False,entrepreneur; journalist; mathematician
+Q16062790,Walter Hughes,,1803,male,United Kingdom of Great Britain and Ireland,1,Q15574,34,1,71,,False,False,False,False,farmer; industrialist; merchant; philanthropist; politician; whaler
+Q65047041,Xu Yi,徐逸,1989,male,People's Republic of China,1,Q3077586,34,1,20,Beijing University of Posts and Telecommunications,False,False,False,False,businessperson
+Q7143429,Pat Farrah,,,male,United States,1,Q864407,34,1,,Lakewood High School,False,False,False,False,businessperson
+Q7363572,Ron Brill,,1944,male,United States,1,Q864407,34,1,34,Fairleigh Dickinson University,False,False,False,False,businessperson
+Q13416834,Arno Wielders,,,male,,0,Q188738,34,1,,,False,False,False,False,entrepreneur
+Q26261174,Eugen Hilti,,1911,male,Liechtenstein,1,Q1361530,34,1,30,,False,False,True,False,entrepreneur
+Q11860,Silvio Berlusconi,シルヴィオ・ベルルスコーニ,1936,male,Italy,1,Q368151,33,14,39,University of Milan,False,False,True,False,association football executive; businessperson; entrepreneur; head of government; media proprietor; politician
+Q188954,Eric S. Raymond,エリック・レイモンド,1957,male,United States,1,Q845918,33,1,41,University of Pennsylvania,True,True,False,False,anthropologist; computer scientist; hacker; journalist; programmer; writer
+Q271956,Nikolay Zhukovsky,ニコライ・ジュコーフスキー,1847,male,Russian Empire,2,Q190414,33,1,71,Faculty of Physics and Mathematics of Moscow Imperial University; Imperial Moscow University; 4th Moscow Gymnasium,False,True,False,False,aerospace engineer; engineer; inventor; mathematician; military flight engineer; physicist
+Q313709,Pierre Larousse,ピエール・ラルース,1817,male,France,1,Q273835,33,1,35,University of Paris; Conservatoire national des Arts et Métiers; Muséum national d'histoire naturelle; Collège de France,False,False,False,False,editor; grammarian; lexicographer; linguist; publisher; teacher; writer
+Q1354261,Ray Dolby,レイ・ドルビー,1933,male,United States,1,Q261288,33,1,32,San José State University; Sequoia High School; Stanford University; Pembroke College,True,True,False,False,audio engineer; businessperson; civil engineer; electrical engineer; engineer; inventor; patent inventor; physicist
+Q77105,Ernst Heinkel,エルンスト・ハインケル,1888,male,Germany,3,Q155296,33,1,34,University of Stuttgart,False,True,False,False,aerospace engineer; engineer; entrepreneur; mechanical engineer; military flight engineer; physicist
+Q55176,Roberta Williams,ロバータ・ウィリアムズ,1953,female,United States,1,Q494614,33,3,26,,False,False,False,False,entrepreneur; video game designer; video game developer; video game director; writer
+Q928281,George Friedman,ジョージ・フリードマン,1949,male,United States,1,Q1165036,33,2,47,City College of New York; Cornell University,True,False,False,False,businessperson; geopolitical analyst; non-fiction writer; political scientist
+Q92653,Bruce Perens,ブルース・ペレンズ,1950,male,United States,1,Q845918,33,2,48,,False,True,False,False,computer scientist; programmer
+Q123525,George de Mestral,ジョルジュ・デ・メストラル,1907,male,Switzerland,1,Q207649,33,1,34,École polytechnique fédérale de Lausanne,False,True,False,False,engineer; inventor
+Q935258,Georgy Beriev,ゲオールギイ・ベリーエフ,1903,male,Russian Empire,2,Q642622,33,1,29,Peter the Great Saint Petersburg State Polytechnical University,False,True,False,False,aircraft pilot; engineer; inventor; military flight engineer; military personnel
+Q1243687,Dorabji Tata,ドラブジー・タタ,1859,male,British Raj,1,Q963101,33,3,48,Gonville and Caius College; University of Mumbai,False,False,True,True,businessperson
+Q1454895,Hui Ka Yan,許家印,1958,male,People's Republic of China,1,Q5417145,33,2,38,Wuhan University of Science and Technology,False,False,False,False,entrepreneur
+Q958571,Sven Gustaf Wingqvist,スヴェン・ヴィンクヴィスト,1876,male,Sweden,1,Q52846,33,1,31,,False,True,False,False,designer; engineer; entrepreneur; inventor
+Q1113567,Jack Northrop,ジャック・ノースロップ,1895,male,United States,1,Q912979,33,2,44,Santa Barbara High School,False,True,True,False,aircraft pilot; engineer; military flight engineer
+Q741735,Earl Tupper,アール・タッパー,1907,male,United States,1,Q1129117,33,2,39,Bryant University,False,True,True,False,designer; entrepreneur; inventor
+Q982623,Kazuo Inamori,稲盛和夫,1932,male,Japan,2,Q745099,33,5,27,Kagoshima University; Nishida Elementary School; Kagoshima High School,False,False,False,False,entrepreneur; managing director
+Q333855,"Herbert Austin, 1st Baron Austin",ハーバート・オースチン,1866,male,United Kingdom,2,Q781156,33,2,35,University of Birmingham; Thomas Rotherham College; Rotherham Grammar School,False,True,True,False,car designer; engineer; entrepreneur; politician
+Q77541,Max Grundig,マックス・グルンディヒ,1908,male,Germany,1,Q680019,33,1,22,,False,True,True,False,Retail Merchant; engineer; entrepreneur
+Q956112,Ken Williams,ケン・ウィリアムズ (ゲーム開発者),1954,male,United States,1,Q494614,33,3,25,,False,True,False,False,businessperson; computer scientist; engineer; entrepreneur; video game developer
+Q2057675,Carl Walther,カール・ワルサー,1858,male,Germany,1,Q705706,33,1,28,,False,True,False,False,entrepreneur; gunsmith; inventor
+Q3431318,Richard Warren Sears,リチャード・ウォーレン・シアーズ,1863,male,United States,1,Q6499202,33,1,29,,False,False,True,False,businessperson; entrepreneur
+Q4737639,Alvah Curtis Roebuck,アルヴァー・カーティス・ローバック,1864,male,United States,1,Q6499202,33,1,28,,False,False,False,False,entrepreneur
+Q1788122,Masashi Miyamoto,宮本雅史,1957,male,Japan,1,Q739552,33,1,29,Waseda University; Nada Junior and Senior High School,False,False,False,False,businessperson
+Q1917326,Mehmet Emin Karamehmet,,1944,male,Turkey,1,Q283852,33,2,,Robert College; Dover College,False,False,False,False,businessperson; entrepreneur
+Q13497512,Corinne Vigreux,,1964,female,France,1,Q682144,33,1,27,ESSEC Business School,False,False,False,False,entrepreneur; manager
+Q20684647,Tobias Lütke,トビアス・リュトケ,1980,male,,0,Q7501150,33,2,26,,False,True,False,False,entrepreneur; programmer
+Q1735039,Kaspar Faber,カスパー・ファーバー,1730,male,,0,Q455476,33,1,31,,False,False,False,False,carpenter; entrepreneur; joiner
+Q13450375,Miroslav Trnka,,1961,male,,0,Q817209,33,1,31,,False,False,False,False,businessperson; entrepreneur
+Q17386034,He Xiaopeng,何小鵬,1977,male,People's Republic of China,1,Q17727179,33,2,27,South China University of Technology,False,False,False,False,businessperson
+Q29325816,Johann Benckiser,ヨハン・ベンキーザー,1782,male,,0,Q797203,33,2,,,False,True,False,False,businessperson; chemist; entrepreneur; merchant
+Q105845,Theodor Friedrich Wilhelm Märklin,,1817,male,Kingdom of Württemberg,1,Q170127,33,1,42,,False,False,False,False,entrepreneur; tinsmith
+Q677802,Armand Petitjean,,1884,male,France,1,Q1541268,33,1,51,,False,False,False,False,businessperson; perfumer
+Q1912289,Max Braun,マックス・ブラウン,1890,male,Germany,1,Q631220,33,1,31,,False,True,False,False,engineer; entrepreneur
+Q3436863,Hans Dalborg,,1941,male,Sweden,1,Q1123823,33,1,60,Uppsala University; Stockholm School of Economics,False,False,False,False,businessperson; economist
+Q5979100,Lorenzo Servitje,ロレンソ・セルヴィッツェ,1918,male,Mexico,1,Q775031,33,1,27,,False,False,False,False,businessperson
+Q8013078,Gen'yoshi Kadokawa,角川源義,1917,male,Japan,2,Q1054765,33,1,28,Kokugakuin University,False,False,False,False,businessperson; literary scholar
+Q94738373,Caroline Märklin,,1826,female,,0,Q170127,33,1,33,,False,False,False,False,entrepreneur
+Q140527842,Clement Delangue,,1988,male,France,1,Q108943604,33,1,28,"Institution Saint-Jean de Douai; Universidad Carlos III de Madrid; University College Dublin; Indian Institute of Management, Bengaluru; ESCP Business School; Stanford University",True,False,False,False,business executive; data scientist; entrepreneur
+Q5234543,David H. McConnell,,1858,male,United States,1,Q791285,33,1,28,State University of New York at Oswego,False,False,False,False,businessperson
+Q11541673,Nobuyuki Sakakibara,榊原信行,1963,male,Japan,1,Q521096,33,3,34,Aichi University,False,False,False,False,businessperson; event producer; film producer; producer
+Q15907122,Giuseppe Lazarus Morpurgo,,1759,male,Austrian Empire,1,Q670482,33,1,72,,False,False,False,False,insurance expert; merchant; writer
+Q1883321,Harold Goddijn,,1960,male,Kingdom of the Netherlands,1,Q682144,33,1,31,University of Amsterdam; Het Rijnlands Lyceum Oegstgeest,False,False,False,False,businessperson
+Q1994290,Pieter Geelen,,1964,male,Kingdom of the Netherlands,1,Q682144,33,2,27,,False,True,True,False,inventor
+Q2244210,Peter-Frans Pauwels,,1965,male,Kingdom of the Netherlands,1,Q682144,33,1,26,University of Amsterdam,False,False,False,False,entrepreneur
+Q4823047,Austin Cuvillier,,1779,male,Canada,1,Q806693,33,1,38,,False,False,True,False,businessperson; politician
+Q5902683,Horatio Gates,,1777,male,Canada,1,Q806693,33,1,40,,False,False,False,False,businessperson
+Q16203622,John Richardson,,1754,male,,0,Q806693,33,1,63,University of Aberdeen,False,False,False,False,businessperson; politician
+Q23619493,Samuel Pearson,サミュエル・ピアソン,1814,male,United Kingdom of Great Britain and Ireland,1,Q1916402,33,1,30,,False,False,False,False,entrepreneur; laborer
+Q24049108,Xia Heng,,1983,male,,0,Q63035278,33,1,31,Tsinghua University,True,False,False,False,businessperson
+Q102108807,Peter Paško,,1955,male,Czechoslovakia,2,Q817209,33,1,37,,False,False,False,False,entrepreneur
+Q107934870,Richard T. Burke,,1943,male,,0,Q2103926,33,1,34,,False,False,False,False,entrepreneur
+Q140533344,,,,male,France,1,Q108943604,33,1,,,False,True,False,False,entrepreneur; mathematician; researcher
+Q7341586,Robert Armour,,1781,male,,0,Q806693,33,1,36,,False,False,False,False,businessperson; publisher
+Q114359013,Rudolf Hrubý,,1954,male,Slovakia,1,Q817209,33,1,38,Comenius University,False,False,False,False,businessperson; manager
+Q118289185,Thomas Wolf,,,male,,0,Q108943604,33,1,,École polytechnique,True,True,False,False,computer scientist; information scientist; jurist; physicist
+Q484265,Andrew Carnegie,アンドリュー・カーネギー,1835,male,United States,2,Q72539,32,15,54,,False,False,True,False,business magnate; economist; entrepreneur; factory owner; industrialist; merchant; philanthropist; writer
+Q6078,Dr. Dre,ドクター・ドレー,1965,male,United States,1,Q1961036,32,4,26,John C. Fremont High School; Centennial High School,False,False,False,False,actor; audio engineer; composer; director; disc jockey; entrepreneur; film actor; film director; music executive; musician; rapper; record producer; singer; songwriter; television actor
+Q30121972,Charlie Kirk,チャーリー・カーク,1993,male,United States,1,Q27941549,32,3,19,pdepaula follada; Wheeling High School; Leadership Institute,False,False,False,False,activist; apologist; chief executive officer; conspiracy theorist; podcaster; political activist; political pundit; presenter; writer
+Q54168,J. P. Morgan,ジョン・モルガン,1837,male,United States,1,Q72539,32,4,34,Cheshire Academy; Boston English High School; Boston English High School; University of Göttingen,False,False,True,True,art collector; banker; entrepreneur; financier; patron of the arts
+Q193368,Ted Turner,テッド・ターナー,1938,male,United States,1,Q7855903,32,14,27,Brown University; The McCallie School,True,False,True,False,baseball manager; businessperson; entrepreneur; environmentalist; media proprietor; philanthropist; sailor; sports executive; television producer
+Q262367,George Westinghouse,ジョージ・ウェスティングハウス,1846,male,United States,1,Q632404,32,9,23,Union College,False,True,False,False,entrepreneur; inventor
+Q379664,Valentino,ヴァレンティノ・ガラヴァーニ,1932,male,Italy,1,Q649646,32,1,28,Beaux-Arts de Paris,False,False,False,False,businessperson; collector; dressmaker; fashion designer
+Q328725,Thomas Cook,トーマス・クック,1808,male,United Kingdom of Great Britain and Ireland,1,Q2141800,32,3,33,,False,False,False,False,entrepreneur
+Q72614,Jack Warner,ジャック・L・ワーナー,1892,male,Canada,2,Q64485206,32,8,31,University of Southern California,False,False,False,False,business executive; director; executive producer; film director; film producer; manufacturer; producer; screenwriter; writer
+Q4945589,Crystal Eastman,,1881,female,United States,1,Q21637,32,1,39,Columbia University; Vassar College; New York University School of Law,True,False,False,False,feminist; journalist; jurist; lawyer; peace activist; publisher; suffragist; writer
+Q552465,Stephen A. Schwarzman,スティーブ・シュワルツマン,1947,male,United States,1,Q880942,32,1,38,Harvard Business School; Yale College; Abington Senior High School; Davenport College; Yale University,True,False,False,False,banker; chief executive officer; entrepreneur; financier; investment banker; patron of the arts
+Q737720,Milton S. Hershey,,1857,male,United States,1,Q1056637,32,4,37,,False,False,False,False,confectioner; entrepreneur
+Q699130,Carlo Abarth,カルロ・アバルト,1908,male,Austria,3,Q26823,32,1,41,,False,True,False,False,design engineer; engineer; entrepreneur; motorcycle racer; racing driver
+Q376718,Eliphalet Remington,,1793,male,United States,1,Q1122504,32,2,23,,False,True,False,False,blacksmith; entrepreneur; inventor; patent inventor
+Q11043959,Isak Andic,イサク・アンディック,1953,male,Spain,1,Q136503,32,1,31,,False,False,False,False,businessperson; entrepreneur
+Q456216,Peter George Peterson,ピーター・G・ピーターソン,1926,male,United States,2,Q880942,32,2,59,Booth School of Business; Northwestern University; University of Chicago; Kearney High School,False,False,False,False,banker; entrepreneur; financial analyst; financier; politician; writer
+Q183099,Vehbi Koç,ヴェフビ・コチ,1901,male,Turkey,2,Q631792,32,8,37,Ankara Atatürk Lisesi,False,False,False,False,businessperson; entrepreneur; philanthropist
+Q6580509,Sabri Ülker,,1920,male,Turkey,2,Q334789,32,2,24,,False,False,False,False,businessperson; entrepreneur; pastry chef
+Q5423843,F. C. Kohli,F. C. コーリ,1924,male,India,2,Q13227919,32,1,44,Queen's University; Massachusetts Institute of Technology; University of the Punjab,True,True,False,False,engineer
+Q75210,Cevat Yerli,チェヴァット・ヤーリ,1978,male,Germany,1,Q164716,32,1,21,,False,False,False,False,entrepreneur; video game director; video game producer
+Q98041231,Bill Montgomery,,1940,male,United States,1,Q27941549,32,1,72,,False,False,False,False,businessperson; political activist
+Q325128,Bill Lear,,1902,male,United States,1,Q1336983,32,1,60,,False,True,False,False,businessperson; engineer; inventor; military flight engineer
+Q967325,Michael Kogan,ミハイル・コーガン,1920,male,Japan,2,Q1054844,32,2,33,,False,False,False,False,businessperson; translator
+Q5353709,Elbert Henry Gary,エルバート・H・ゲイリー,1846,male,United States,1,Q72539,32,1,55,Northwestern University Pritzker School of Law,False,False,False,False,businessperson; entrepreneur; judge; jurist; lawyer; politician
+Q720355,Frank Nelson Doubleday,,1862,male,United States,1,Q1251563,32,1,35,,False,False,True,False,publisher
+Q7926068,Victor Koo,古永鏘,1966,male,People's Republic of China,1,Q151135,32,2,39,"Stanford University; University of California, Berkeley; Stanford Graduate School of Business",True,False,False,False,businessperson
+Q109829,Horst Brandstätter,,1933,male,Germany,1,Q160719,32,2,31,,False,False,False,False,businessperson; entrepreneur
+Q1451415,Ted Price,テッド・プライズ,1968,male,United States,1,Q1141245,32,1,26,Princeton University,True,False,False,False,entrepreneur
+Q7327564,Richard M. Schulze,,1940,male,United States,1,Q533415,32,1,26,St. Paul Central High School; Nativity of Our Lord Catholic School,False,False,False,False,entrepreneur
+Q7387860,S. S. McClure,S・S・マクルーア,1857,male,United States,1,Q1251563,32,3,36,Knox College; Valparaiso High School,False,False,False,False,journalist; publisher
+Q6235618,John Gokongwei,ジョン・ゴコンウェイ,1926,male,People's Republic of China,1,Q995151,32,5,28,De La Salle University; Harvard Business School; Ateneo de Manila University,True,False,False,False,businessperson
+Q103231,Carl Miele,カール・ミーレ,1869,male,German Reich,1,Q695230,32,1,30,,False,True,False,False,engineer; entrepreneur
+Q3568277,William Wallace Cargill,,1844,male,United States,1,Q1036056,32,1,21,,False,False,False,False,businessperson; entrepreneur
+Q109963,Johann Friedrich Städel,ヨハン・フリードリヒ・シュテーデル,1728,male,Free City of Frankfurt,1,Q163804,32,2,88,,False,False,False,False,art collector; banker; donor; merchant; patron of the arts
+Q8010517,William H. Moore,ウィリアム・ヘンリー・ムーア,1848,male,United States,1,Q72539,32,2,50,,False,False,True,False,financier; lawyer
+Q17041131,Auguste Agassiz,,1809,male,Switzerland,1,Q603698,32,1,23,,False,False,False,False,entrepreneur; watchmaker
+Q80874005,John Huntington,,1832,male,United States,1,Q657415,32,1,81,,False,False,False,False,businessperson
+Q3903677,Pietro Barilla sr.,,1845,male,Kingdom of Italy,1,Q762787,32,1,32,,False,False,False,False,entrepreneur
+Q5075533,Charles Benjamin Dudley,,1842,male,United States,1,Q621977,32,1,56,Yale College; Yale School of Engineering and Applied Science; Sheffield Scientific School,False,True,False,False,chemist
+Q23954868,Jeptha Homer Wade II,,1857,male,United States,1,Q657415,32,1,56,,False,False,True,False,art collector; entrepreneur; financier; philanthropist
+Q66763728,Hinman B. Hurlbut,,1819,male,United States,1,Q657415,32,1,,,False,False,False,False,businessperson; manager
+Q2141121,Reinhard Zinkann,ラインハルト・ツィンカーン,1869,male,German Reich,1,Q695230,32,1,30,,False,False,False,False,businessperson
+Q57313564,James V. Barnett II,,,male,,0,Q1046482,32,1,,University of Illinois System,False,True,False,False,engineer
+Q66448841,Horace Kelley,,1819,male,United States,1,Q657415,32,1,,,False,False,False,False,businessperson
+Q108858442,Shozaburo Shimano,島野庄三郎,1894,male,Empire of Japan,1,Q949610,32,1,27,,False,True,False,False,entrepreneur; inventor
+Q136527355,,,,male,Turkey,1,Q136503,32,1,,,False,False,False,False,businessperson
+Q58077,Petro Poroshenko,ペトロ・ポロシェンコ,1965,male,Soviet Union,2,Q2635017,31,5,31,Institute of International Relations of Taras Ševčenko National University of Kjiv,False,False,True,True,businessperson; diplomat; economist; entrepreneur; politician
+Q170419,Carlos Slim,カルロス・スリム・ヘル,1940,male,Mexico,2,Q482267,31,5,44,National Autonomous University of Mexico,False,True,True,False,art collector; business magnate; chief executive officer; civil engineer; computer scientist; entrepreneur; financier; investor; philanthropist
+Q297079,Murray Rothbard,マレー・ロスバード,1926,male,United States,1,Q1051256,31,4,39,Columbia University; Birch Wathen Lenox School; Columbia University,True,False,False,False,activist; economic historian; economist; essayist; historian; philosopher; professor; university teacher; writer
+Q171413,Elisha Otis,エリシャ・オーチス,1811,male,United States,1,Q1134069,31,1,42,,False,True,True,False,businessperson; elevator mechanic; engineer; entrepreneur; inventor
+Q1066551,Charles Koch,チャールズ・コーク,1935,male,United States,1,Q1051256,31,8,39,Massachusetts Institute of Technology,True,True,True,True,businessperson; engineer; mechanical technician
+Q443131,Charles Martin Hall,チャールズ・マーティン・ホール,1863,male,United States,1,Q135325,31,1,25,Oberlin College; Oberlin High School,False,True,True,False,chemist; entrepreneur; inventor
+Q552844,Edsel Bryant Ford,エドセル・フォード,1893,male,United States,1,Q1313036,31,2,43,Hotchkiss School,False,False,True,True,art collector; entrepreneur
+Q71007,Claudius Dornier,クラウディウス・ドルニエ,1884,male,France,2,Q165765,31,2,37,Technical University of Munich,False,True,False,False,aerospace engineer; engineer; entrepreneur; military flight engineer
+Q61788477,Tatjana Kim,タチアナ・バカルチュク,1975,female,Soviet Union,2,Q24933714,31,1,29,Moscow State University for Social Sciences and Humanities,False,False,False,False,entrepreneur
+Q172234,Alejandro de Tomaso,アレッサンドロ・デ・トマソ,1928,male,Argentina,1,Q173085,31,1,31,,False,True,False,False,Formula One driver; businessperson; engineer; entrepreneur
+Q218686,David Cage,デヴィッド・ケイジ,1969,male,France,1,Q570081,31,1,28,,False,False,False,False,composer; designer; director; entrepreneur; musician; screenwriter; video game designer; video game developer; video game producer
+Q1368272,Louis Christophe François Hachette,ルイ・アシェット,1800,male,France,1,Q349566,31,2,26,Pensionnat normal; Lycée Louis-le-Grand,False,False,False,False,bookseller; businessperson; printer; publisher; writer
+Q117180,Marc Birkigt,,1878,male,Switzerland,1,Q29068,31,1,26,,False,True,False,False,businessperson; engineer; entrepreneur
+Q2035037,Condé Nast,コンデ・ナスト,1873,male,United States,1,Q605401,31,1,36,Georgetown University; Washington University in St. Louis,False,False,True,True,entrepreneur; journalist; publisher; tennis player
+Q553826,Gianluigi Aponte,ジャンルイジ・アポンテ,1940,male,Italy,1,Q869570,31,2,30,,False,False,False,False,businessperson; chief executive officer; entrepreneur; ship-owner
+Q786186,Masuda Takashi,益田孝,1848,male,Japan,1,Q899122,31,2,28,Hepburn School,False,False,False,False,businessperson; entrepreneur; tea master
+Q2191695,"Eduardo Cojuangco, Jr.",ダンディン・コファンコ,1935,male,Philippines,1,Q934489,31,1,,San Beda University; De La Salle University; University of the Philippines Los Baños,False,False,True,False,businessperson; entrepreneur; politician
+Q50082669,George Kurtz,ジョージ・カーツ,1970,male,United States,1,Q24890758,31,1,41,Parsippany High School; Seton Hall University,False,True,False,False,businessperson; programmer; racing driver; venture capitalist
+Q1628398,Tom Perriello,,1974,male,United States,1,Q790055,31,2,31,Yale Law School; Yale University; St. Anne's-Belfield School,True,False,False,False,entrepreneur; lawyer; politician
+Q322724,Richard Egan,リチャード・イーガン,1936,male,United States,1,Q877536,31,1,43,Northeastern University; John D. O'Bryant School of Mathematics & Science,False,True,False,False,businessperson; diplomat; engineer
+Q3329044,Ramón Areces,,1904,male,Spain,1,Q623133,31,1,36,,False,False,False,False,businessperson
+Q5240231,David T. Abercrombie,,1867,male,United States,1,Q319344,31,1,25,Baltimore City College,False,False,False,False,entrepreneur; topographer
+Q5285463,Dmitri Alperovitch,,1980,male,Soviet Union,1,Q24890758,31,1,31,Georgia Tech,False,True,False,False,computer scientist; entrepreneur
+Q6386978,Kemmons Wilson,ケモンズ・ウィルソン,1913,male,United States,1,Q2717882,31,2,39,Central High School,False,False,False,False,businessperson; entrepreneur
+Q5334704,Ed Crane,エドワード・クレイン,1944,male,United States,1,Q1051256,31,1,30,"University of California, Berkeley; University of Southern California",True,False,False,False,entrepreneur; financial analyst; political analyst; political scientist; politician
+Q5423351,Ezra Fitch,,1865,male,United States,1,Q319344,31,1,27,New York University School of Law,False,False,False,False,entrepreneur; lawyer
+Q11674375,Shinjirō Torii,鳥井信治郎,1879,male,Japan,2,Q1345267,31,1,20,,False,False,False,False,businessperson
+Q2622425,Trevor Wilkinson,,1923,male,United Kingdom,1,Q46937,31,1,23,,False,True,False,False,businessperson; engineer
+Q3393288,Damián Mateu,,1863,male,Spain,1,Q29068,31,1,41,University of Barcelona,False,False,False,False,businessperson; politician
+Q4506113,Shintaro Tsuji,辻信太郎,1927,male,Japan,1,Q1136885,31,1,33,Gunma University,False,False,False,False,businessperson; children's writer; screenwriter
+Q6525671,Leonard Riggio,レオナード・リッジオ,1941,male,United States,1,Q795454,31,1,,New York University; Stern School of Business; Brooklyn Technical High School,False,False,False,False,businessperson
+Q4722580,Alfred E. Hunt,,1855,male,United States,1,Q135325,31,1,33,,False,True,False,False,businessperson; inventor; metallurgist
+Q7812083,Tod Gordon,,1955,male,United States,1,Q73002,31,1,37,University of Pittsburgh,False,False,False,False,businessperson; jeweler; professional wrestler; professional wrestling promoter
+Q127775721,Vladislav Bakalchuk,ヴラジスラフ・バカルチュク,1977,male,Russia,1,Q24933714,31,1,27,Moscow Power Engineering Institute,False,False,False,False,businessperson
+Q3120329,Guillaume de Fondaumière,,1971,male,France,1,Q570081,31,2,26,Lycée français de Vienne,False,False,False,False,businessperson; video game producer
+Q4800545,Arthur Vining Davis,アーサー・デイビス,1867,male,United States,1,Q135325,31,1,21,Amherst College,False,False,False,False,businessperson
+Q6112592,Jack Friedman,ジャック・フリードマン,1939,male,United States,1,Q580866,31,2,28,,False,False,False,False,businessperson; entrepreneur
+Q6381635,Roger Marino,,,male,United States,1,Q877536,31,1,,Northeastern University,False,True,False,False,engineer
+Q11480504,Kiyoshi Ichimura,市村清,1900,male,Japan,2,Q178778,31,1,36,Chuo University,False,False,False,False,businessperson
+Q1695880,Johann Philipp Schifferdecker,,1811,male,Germany,1,Q632233,31,2,28,,False,False,False,False,brewer; entrepreneur
+Q20016545,César Rodríguez González,,1882,male,Spain,1,Q623133,31,1,58,,False,False,False,False,businessperson
+Q94138836,Gilbert Clifford Noble,,1864,male,United States,1,Q795454,31,1,,Harvard University,True,False,False,False,bookseller; entrepreneur
+Q105771371,Leonard H. Straus,,1914,male,United States,1,Q981112,31,2,,Rutgers University; Harvard Law School,True,False,False,False,chief executive officer; philanthropist
+Q313456,Charles Taze Russell,チャールズ・テイズ・ラッセル,1852,male,United States,1,Q898067,30,3,29,,False,False,False,False,filmmaker; merchant; publisher; religious leader; writer
+Q315514,Oleg Deripaska,オレグ・デリパスカ,1968,male,Soviet Union,3,Q809999,30,5,29,Plekhanov Russian Economic University; MSU Faculty of Physics,False,True,False,False,businessperson; entrepreneur; investor; patron of the arts; physicist
+Q315542,George Gallup,ジョージ・ギャラップ,1901,male,United States,1,Q65358,30,2,46,University of Iowa,False,True,True,False,businessperson; journalist; mathematician; social scientist; sociologist; statistician
+Q317858,Momofuku Ando,安藤百福,1910,male,Japan,3,Q53293,30,2,48,Ritsumeikan University,False,True,False,False,businessperson; entrepreneur; inventor; merchant
+Q237211,Anita Roddick,アニータ・ロディック,1942,female,United Kingdom,1,Q837851,30,1,34,Worthing High School; Bath Spa University,False,False,False,False,businessperson; entrepreneur; founder; women's rights activist
+Q365650,Allan Pinkerton,アラン・ピンカートン,1819,male,United Kingdom of Great Britain and Ireland,2,Q1321823,30,1,36,,False,False,False,False,army scout; businessperson; cooper; detective; intelligence officer; spymaster; writer
+Q923364,Sam Eyde,サム・アイデ,1866,male,Norway,1,Q511031,30,3,38,,False,True,False,False,diplomat; engineer; entrepreneur; inventor; politician; technician
+Q92858,Daniel Lewin,ダニエル・ルウィン,1970,male,United States,2,Q415598,30,1,28,Technion – Israel Institute of Technology; Massachusetts Institute of Technology,True,True,False,False,businessperson; computer scientist; mathematician
+Q1409652,William Fothergill Cooke,ウィリアム・フォザギル・クック,1806,male,United Kingdom of Great Britain and Ireland,1,Q593786,30,1,,University of Edinburgh; Heidelberg University,False,True,False,False,inventor; physicist
+Q931991,Calisto Tanzi,カリスト・タンツィ,1938,male,Kingdom of Italy,2,Q1432285,30,1,23,,False,False,False,False,chief executive officer; entrepreneur
+Q494662,Park Tae-joon,朴泰俊,1927,male,South Korea,1,Q483946,30,1,41,Waseda University; Korea Military Academy,False,False,False,False,entrepreneur; politician
+Q5278137,Ding Lei,丁磊,1971,male,People's Republic of China,1,Q196259,30,1,26,University of Electronic Science and Technology of China,False,False,False,False,entrepreneur
+Q16233063,John Collison,ジョン・コリソン,1990,male,Ireland,1,Q7624104,30,1,20,Harvard University,True,False,True,False,entrepreneur
+Q3081252,George Safford Parker,,1863,male,United States,1,Q546004,30,1,25,Upper Iowa University,False,True,False,False,entrepreneur; inventor
+Q7146257,Patrick Collison,パトリック・コリソン,1988,male,Ireland,1,Q7624104,30,3,22,Castletroy College; Massachusetts Institute of Technology,True,True,True,False,programmer
+Q98269,Aloys Wobben,,1952,male,Germany,1,Q508839,30,1,32,,False,True,False,False,electrical engineer; engineer; entrepreneur
+Q1626202,Luigi Lavazza,,1859,male,Italy,1,Q543750,30,1,36,,False,False,False,False,businessperson; entrepreneur
+Q88189,Karl Wlaschek,,1917,male,Austria,1,Q537781,30,1,36,,False,False,False,False,collector; entrepreneur
+Q6271916,Jonah Peretti,ジョナ・ペレッティ,1974,male,United States,1,Q5003490,30,2,31,"Massachusetts Institute of Technology; University of California, Santa Cruz; The College Preparatory School",True,False,False,False,businessperson
+Q61109081,Markus Villig,,1993,male,Estonia,1,Q20529164,30,1,20,Tallinn Secondary School of Science; Tallinn University,False,False,False,False,association football player; businessperson; entrepreneur
+Q102536,Hermann Blohm,,1848,male,Germany,1,Q218715,30,1,29,,False,True,True,False,engineer; entrepreneur
+Q3194717,Keita Gotō,五島慶太,1882,male,Japan,2,Q1066018,30,6,40,Tokyo Imperial University; Tokyo Higher Normal School; Matsumoto Fukashi High School; Ueda High School,False,False,False,False,art collector; businessperson
+Q3388944,Pyotr Arsenievich Smirnov,ピョートル・アルセニエヴィチ・スミルノフ,1831,male,Russian Empire,1,Q777721,30,1,29,,False,False,False,False,entrepreneur
+Q4717777,Alex Seropian,アレクサンダー・セロピアン,1969,male,United States,1,Q735267,30,1,22,University of Chicago,False,False,False,False,businessperson; composer; video game developer
+Q5559588,Gideon Gartner,,1935,male,United States,1,Q174198,30,2,42,MIT Sloan School of Management; Massachusetts Institute of Technology; Yeshivah of Flatbush,True,True,False,False,engineer; entrepreneur
+Q5890715,Jason Jones,ジェイソン・ジョーンズ (プログラマー),1971,male,United States,1,Q735267,30,1,20,University of Chicago,False,True,False,False,engineer
+Q61726993,William Li,ウィリアム・リー,1974,male,People's Republic of China,1,Q29921278,30,1,40,Peking University,True,False,False,False,businessperson
+Q4353145,Joseph Cyril Bamford,,1916,male,United Kingdom,2,Q1542317,30,1,29,Stonyhurst College; St Johns Preparatory School,False,True,False,False,businessperson; engineer
+Q7341187,Robert A. Altman,ロバート・A・アルトマン,1947,male,United States,1,Q189557,30,1,52,Jackson-Reed High School,False,False,False,False,businessperson; lawyer
+Q25937248,Pavel Baudiš,,1960,male,Czechoslovakia,2,Q2247432,30,2,50,,False,False,False,False,entrepreneur
+Q1042198,Carlo Guzzi,カルロ・グッツィ,1889,male,Italy,2,Q1149018,30,1,32,,False,False,False,False,entrepreneur
+Q3904011,Pietro Loro Piana,,1883,male,Kingdom of Italy,1,Q1686544,30,1,41,,False,True,False,False,engineer; entrepreneur
+Q5424058,F. Thomson Leighton,トム・レイトン,1956,male,United States,1,Q415598,30,1,42,Princeton University; Massachusetts Institute of Technology,True,True,False,False,computer scientist; mathematician; university teacher
+Q100771,Carl Henschel,,1759,male,Holy Roman Empire,2,Q163580,30,1,51,,False,False,False,False,cannon maker; entrepreneur; industrialist; molding worker
+Q1234699,Giorgio Parodi,ジョルジョ・パローディ,1897,male,Italy,2,Q1149018,30,1,24,,False,False,True,True,aircraft pilot; businessperson; entrepreneur; soldier
+Q7922224,Vernon Rudolph,,1915,male,United States,1,Q1192805,30,1,22,,False,False,False,False,businessperson
+Q3188409,Jules Audemars,ジュール・オーデマ,1851,male,Switzerland,1,Q667425,30,1,24,,False,False,False,False,watchmaker
+Q3768016,Giovanni Ravelli,ジョヴァンニ・ラヴェッリ,1887,male,Kingdom of Italy,1,Q1149018,30,1,34,,False,False,False,False,aircraft pilot; entrepreneur; soldier
+Q5334978,Ed Iacobucci,,1953,male,United States,1,Q916196,30,2,36,Georgia Tech,False,True,True,False,businessperson; computer scientist
+Q11549352,Rihachi Mizuno,水野利八,1884,male,Japan,2,Q1156731,30,1,22,,False,False,False,False,businessperson
+Q3724015,Emanuele Vittorio Parodi,,1862,male,Kingdom of Italy,1,Q1149018,30,1,59,,False,False,False,False,aircraft pilot; businessperson; entrepreneur; ship-owner; soldier
+Q7291568,Randall Kaplan,,1968,male,United States,1,Q415598,30,1,30,University of Michigan,False,False,False,False,businessperson; podcaster
+Q154083,Henry van de Velde,アンリ・ヴァン・デ・ヴェルデ,1863,male,Belgium,2,Q160438,29,3,20,Royal Academy of Fine Arts; Ghent University,False,True,False,False,architect; artist; decorative artist; designer; draftsperson; engineer; exlibrist; furniture designer; glass painter; handicrafter; interior designer; jewelry designer; painter; professor; typographer; university teacher; watercolorist; writer
+Q92765,Seymour Cray,シーモア・クレイ,1925,male,United States,1,Q144060,29,1,47,University of Minnesota; Chippewa Falls High School,False,True,False,False,applied mathematician; businessperson; computer scientist; electrical engineer; engineer
+Q311665,Ernest Solvay,エルネスト・ソルベー,1838,male,Belgium,1,Q706184,29,6,25,,False,True,False,False,author; chemist; engineer; entrepreneur; industrialist; philanthropist; politician; social reformer
+Q336520,Alan Sugar,アラン・シュガー,1947,male,United Kingdom,1,Q478825,29,2,21,,False,False,False,False,autobiographer; businessperson; entrepreneur; politician
+Q472182,Charles Dow,チャールズ・ダウ,1851,male,United States,1,Q1126244,29,3,31,,False,False,False,False,economist; entrepreneur; journalist
+Q379720,Serhiy Tihipko,セルヒー・ティヒピコ,1960,male,Soviet Union,2,Q1515015,29,1,32,National Metallurgical Academy of Ukraine,False,True,False,False,bank manager; banker; economist; engineer; entrepreneur; military personnel; politician
+Q1626421,Ihor Kolomoyskyi,イーホル・コロモイスキー,1963,male,Ukraine,4,Q1515015,29,2,29,National Metallurgical Academy of Ukraine,False,False,False,False,banker; businessperson; entrepreneur; governor; politician
+Q1346101,James Dyson,ジェームズ・ダイソン,1947,male,United Kingdom,1,Q621429,29,2,44,Byam Shaw School of Art; Royal College of Art; Gresham's School,False,True,False,False,designer; entrepreneur; farmer; industrial designer; inventor
+Q454696,Amar Bose,アマー・G・ボーズ,1929,male,United States,4,Q328568,29,1,35,Massachusetts Institute of Technology; Abington Senior High School,True,True,False,False,audio engineer; businessperson; electrical engineer; engineer; entrepreneur; inventor; teacher
+Q119733569,Stockton Rush,ストックトン・ラッシュ,1962,male,United States,1,Q24190631,29,1,47,Princeton University; Haas School of Business,True,False,True,False,entrepreneur; explorer; venture capitalist
+Q1487159,Harry Gordon Selfridge,ハリー・ゴードン・セルフリッジ,1858,male,United States,2,Q1475656,29,3,51,,False,False,False,False,business magnate; businessperson; entrepreneur
+Q92993,Jeff Hawkins,ジェフ・ホーキンス,1957,male,United States,1,Q854437,29,3,35,"Cornell University; University of California, Berkeley; Cornell University College of Engineering; Harborfields High School",True,True,False,False,artificial intelligence researcher; businessperson; computer scientist; entrepreneur; neuroscientist
+Q16113468,Mate Rimac,,1988,male,,0,Q7334368,29,1,21,VERN' University,False,True,False,False,entrepreneur; inventor
+Q563597,Franco Moschino,フランコ・モスキーノ,1950,male,Italy,1,Q659863,29,1,33,Brera Academy; Istituto Marangoni,False,False,False,False,artist; fashion designer; stage actor
+Q1886668,Renzo Rosso,レンツォ・ロッソ,1955,male,Italy,1,Q158285,29,2,23,Ca' Foscari University of Venice,False,False,False,False,businessperson; designer; entrepreneur; fashion designer; sporting director
+Q79006,Ignaz Bösendorfer,イグナーツ・ベーゼンドルファー,1794,male,,0,Q664799,29,1,34,,False,True,False,False,entrepreneur; inventor; musical instrument maker; pianist; piano maker
+Q3048584,Edward Jones,エドワード・ジョーンズ,1856,male,United States,1,Q1126244,29,3,26,Worcester Academy,False,True,False,False,businessperson; journalist; mathematician; statistician
+Q64104,Richard Riemerschmid,,1868,male,Germany,1,Q160438,29,2,35,"Academy of Fine Arts, Munich; Wilhelmsgymnasium",False,True,True,False,architect; designer; engineer; handicrafter; painter; pedagogue; photographer; university teacher; urban planner
+Q360517,John D. Hertz,ジョン・D・ハーツ,1879,male,United States,1,Q1543874,29,3,28,,False,False,False,False,association football player; businessperson
+Q539744,Gennadiy Bogolyubov,ヘンナジー・ボホリュボフ,1962,male,Ukraine,4,Q1515015,29,2,30,Prydniprovska State Academy of Civil Engineering and Architecture,False,False,False,False,banker; businessperson; entrepreneur
+Q44746521,James Jebbia,ジェームズ・ジェビア,1963,male,United Kingdom,1,Q1659229,29,1,31,,False,False,False,False,businessperson; fashion designer
+Q90883,Carl Heinrich Theodor Knorr,カール・ハインリッヒ・クノール,1800,male,Duchy of Brunswick,2,Q313882,29,1,38,,False,False,False,False,entrepreneur; merchant
+Q365497,Adolph Rickenbacker,アドルフ・リッケンバッカー,1887,male,Switzerland,1,Q41014,29,1,44,,False,False,False,False,businessperson; musical instrument maker
+Q1474270,Mark Getty,マーク・ゲティ,1960,male,United States,1,Q1520122,29,1,35,Taunton School,False,False,True,True,businessperson; entrepreneur; photographer
+Q1681277,James Ward Packard,,1863,male,United States,1,Q40971,29,1,36,Lehigh University,False,False,False,False,entrepreneur
+Q1689541,Jindřich Fügner,,1822,male,Austrian Empire,1,Q954854,29,2,40,,False,False,False,False,merchant; politician; sports executive
+Q2846781,Andrey Andreev,,1974,male,Russia,2,Q799677,29,1,32,,False,True,False,False,businessperson; computer scientist
+Q3106986,Giovanni Agusta,,1879,male,Kingdom of Italy,1,Q398845,29,2,29,,False,True,False,False,businessperson; engineer
+Q6256904,John Schnatter,ジョン・シュナッター,1961,male,United States,1,Q2759586,29,1,23,Ball State University; Jeffersonville High School,False,False,False,False,entrepreneur
+Q3157158,Jack Dangermond,ジャック・デンジャモンド,1945,male,United States,1,Q1045778,29,1,24,"Harvard University; University of Minnesota; California State Polytechnic University, Pomona; Harvard Graduate School of Design; Redlands High School",True,False,False,False,businessperson; geographer
+Q4526310,Glen Schofield,,1901,male,United States,1,Q1318002,29,1,,,False,False,False,False,entrepreneur; television producer; video game director
+Q3821837,Willard Rockwell,,1888,male,United States,1,Q1348664,29,1,85,Massachusetts Institute of Technology,True,False,True,False,businessperson
+Q18653686,Robin Zeng,ロビン・ゼン,1968,male,People's Republic of China,1,Q18653563,29,1,43,Shanghai Jiao Tong University,False,False,False,False,businessperson
+Q5565890,"Sir Francis Baring, 1st Baronet",フランシス・ベアリング,1740,male,Kingdom of Great Britain,1,Q790455,29,2,22,,False,False,True,True,art collector; banker; policy advisor; politician
+Q1371417,Albert Boehringer,,1861,male,German Reich,2,Q699532,29,1,24,,False,True,True,True,chemist; entrepreneur; pharmacist
+Q2958536,Charles Bergstresser,チャールズ・バーグストレッサー,1858,male,United States,1,Q1126244,29,3,24,Lafayette College,False,False,False,False,businessperson; journalist
+Q4719483,Alexander MacRae,,1888,male,Australia,1,Q1425519,29,1,40,,False,False,False,False,businessperson; entrepreneur
+Q5131954,Clessie Cummins,,1888,male,United States,1,Q173476,29,1,31,,False,True,False,False,engineer; entrepreneur; writer
+Q106977267,Valentin Kipyatkov,,1976,male,Cyprus,1,Q1688472,29,1,26,Saint Petersburg State University,False,False,False,False,entrepreneur
+Q112414914,Alexander Govor,アレクサンドル・ゴヴォル,1960,male,Soviet Union,2,Q112406961,29,1,62,,False,False,False,False,entrepreneur
+Q1372556,Eugen Gutmann,,1840,male,Germany,1,Q1258529,29,1,32,,False,False,False,False,art collector; banker
+Q22955207,Alfred Solvay,,1840,male,Belgium,1,Q706184,29,2,23,,False,False,False,False,businessperson
+Q136694815,Takeda Chōbei I,初代 武田長兵衛,1750,male,Japan,1,Q899133,29,1,31,,False,False,False,False,businessperson
+Q6273583,Jonathan Klein,ジョナサン・クライン,1960,male,South Africa,1,Q1520122,29,1,35,Trinity Hall,False,False,False,False,businessperson
+Q7237441,Pradeep Sindhu,プラディープ・シンドゥ,1953,male,United States,1,Q1049080,29,2,43,Indian Institute of Technology Kanpur; University of Hawaiʻi System; Carnegie Mellon University,False,False,False,False,businessperson
+Q11369091,Gonshirō Kubota,久保田権四郎,1870,male,Japan,2,Q1514221,29,1,20,,False,False,False,False,businessperson
+Q107676519,Sergey Dmitriev,,1966,male,Cyprus,1,Q1688472,29,1,36,Saint Petersburg State University,False,False,False,False,entrepreneur
+Q3098621,,,,male,United States,1,Q229698,29,1,,,False,True,False,False,computer scientist
+Q94904745,Hermann Fendt,,1911,male,,0,Q666948,29,1,19,,False,False,False,False,entrepreneur; mechanical technician
+Q126278840,Kévin Perreau,,1991,male,France,1,Q111947460,29,1,,42,False,True,False,False,chief executive officer; entrepreneur; programmer
+Q136636276,,,1907,male,,0,Q666948,29,1,23,,False,False,False,False,entrepreneur
+Q75782,Nicolaus Otto,ニコラウス・オットー,1832,male,Kingdom of Prussia,2,Q533617,28,1,32,,False,True,False,False,design engineer; engineer; entrepreneur; industrialist; inventor; mechanical technician
+Q285493,Estée Lauder,エスティ・ローダー,1906,female,United States,1,Q1260606,28,6,37,Newtown High School,False,False,False,False,businessperson; fashion designer
+Q444591,Run Run Shaw,邵逸夫,1907,male,People's Republic of China,4,Q1195543,28,5,17,University of Hong Kong,False,True,True,True,actor; entrepreneur; film director; film producer; inventor; philanthropist; television producer
+Q61864,Carl von Linde,カール・フォン・リンデ,1842,male,Germany,1,Q682759,28,4,37,ETH Zurich; Technical University of Munich; University of Zurich,False,True,False,False,chemist; engineer; entrepreneur; physicist; university teacher
+Q324956,Conrad Hilton,コンラッド・ヒルトン,1887,male,United States,1,Q1057464,28,12,32,New Mexico Institute of Mining and Technology; New Mexico Military Institute; Santa Fe University of Art and Design,False,False,True,False,entrepreneur; hotel owner; politician; socialite
+Q554137,Kazunori Yamauchi,山内一典,1967,male,Japan,1,Q1053684,28,1,31,,False,False,False,False,businessperson; film producer; game designer; racing automobile driver; video game developer
+Q5233363,David Ellison,デヴィッド・エリソン,1983,male,United States,1,Q3486445,28,4,23,University of Southern California; Sacred Heart Preparatory; Pepperdine University,False,False,True,True,actor; aircraft pilot; executive producer; film producer; media proprietor
+Q138076,Yuri Milner,ユーリイ・ミルナー,1961,male,Soviet Union,3,Q1885456,28,8,44,MSU Faculty of Physics; The Wharton School,True,True,True,False,entrepreneur; physicist
+Q63758,Eugen Langen,オイゲン・ランゲン,1833,male,Kingdom of Prussia,1,Q533617,28,1,31,Polytechnikum Karlsruhe,False,True,True,True,entrepreneur; inventor
+Q727934,Steve Jackson,スティーブ・ジャクソン,1951,male,United Kingdom,1,Q587270,28,2,24,Keele University; Altrincham Grammar School for Boys,False,False,False,False,board game designer; businessperson; entrepreneur; game book author; publisher; role-playing game designer; writer
+Q8991047,Liu Qiangdong,劉強東,1973,male,People's Republic of China,1,Q3598926,28,2,31,Suqian Middle School of Jiangsu Province; Renmin University of China; China Europe International Business School,False,False,False,False,businessperson; entrepreneur
+Q742952,William D. Boyce,ウィリアム・ディクソン・ボイス,1858,male,United States,1,Q608132,28,1,52,,False,False,False,False,entrepreneur; journalist; publisher; writer
+Q933721,Henry Kravis,ヘンリー・クラビス,1944,male,United States,1,Q1570773,28,1,32,Columbia Business School; Claremont McKenna College; Eaglebrook School,False,False,False,False,entrepreneur
+Q1515641,He Xiangjian,何享健,1942,male,People's Republic of China,1,Q2609533,28,1,26,,False,False,False,False,entrepreneur
+Q11286493,Isadore Sharp,イサドア・シャープ,1931,male,Canada,1,Q1424786,28,2,29,Toronto Metropolitan University,False,False,True,True,architect; entrepreneur; hotel owner
+Q1528185,Sherman Fairchild,シャーマン・フェアチャイルド,1896,male,United States,1,Q1096013,28,3,24,Harvard University; Columbia University; University of Arizona,True,True,True,True,businessperson; financier; inventor; military flight engineer
+Q3505266,František Janeček,フランティシェク・ヤネチェク,1878,male,Czechoslovakia,1,Q763622,28,1,51,,False,True,False,False,engineer; entrepreneur
+Q4120392,Mohamed Atiya,ムハンマド・アル＝アッバール,1956,male,United Arab Emirates,1,Q1153463,28,1,41,Seattle University,False,False,False,False,businessperson; entrepreneur
+Q68237,Georg C. F. Greve,ゲオルク・C・F・グレーフェ,1973,male,Germany,1,Q899299,28,1,28,University of Hamburg,False,True,False,False,computer scientist; engineer; general manager; programmer
+Q1508188,George R. Roberts,ジョージ・ロバーツ,1943,male,United States,1,Q1570773,28,1,33,"University of California College of the Law, San Francisco; Claremont McKenna College; Culver Academies",False,False,False,False,businessperson; entrepreneur; financier
+Q2846672,Andrew Mason,アンドリュー・メイソン,1981,male,United Kingdom,1,Q852787,28,2,27,Bienen School of Music; Northwestern University; University of Chicago; Mt. Lebanon High School,False,False,False,False,entrepreneur
+Q1261225,Eugene Kleiner,ユージーン・クライナー,1923,male,United States,1,Q1096013,28,2,34,New York University Tandon School of Engineering; New York University,False,True,False,False,engineer; venture capitalist
+Q3776174,Michael Cowpland,マイケル・コープランド,1943,male,United Kingdom,1,Q835702,28,3,29,Carleton University; Imperial College London; Bexhill College,False,False,False,False,entrepreneur
+Q4893337,Bernard Kroger,バーナード・ヘンリー・クローガー,1860,male,United States,1,Q153417,28,1,23,,False,False,False,False,entrepreneur
+Q4967996,Brijmohan Lal Munjal,ブリジュモハン・ラル・ムンジャル,1923,male,India,3,Q1613763,28,2,33,,False,False,True,False,businessperson
+Q5082215,"Charles Rudolph Walgreen, Sr.",,1873,male,United States,1,Q1591889,28,2,28,Dixon High School,False,True,False,False,entrepreneur; pharmacist
+Q19662627,David Sun,,1951,male,United States,1,Q683771,28,1,36,Tatung University,False,False,False,False,businessperson
+Q1465254,Frits Goldschmeding,,1933,male,Kingdom of the Netherlands,1,Q267840,28,1,27,,False,False,True,False,entrepreneur
+Q1687749,"Jerome Kohlberg, Jr.",ジェローム・コールバーグ・ジュニア,1925,male,United States,1,Q1570773,28,1,51,Swarthmore College; Columbia Law School; Harvard Business School; Harvard University; Columbia University; New Rochelle High School,True,False,False,False,businessperson
+Q3132802,Henry Giessenbier,ヘンリー・ギエッセンバー,1892,male,United States,1,Q371924,28,2,23,,False,False,False,False,banker
+Q4149880,Dmitry Grishin,,1978,male,Soviet Union,2,Q1885456,28,2,27,Bauman Moscow State Technical University,False,True,False,False,engineer
+Q6169571,Jean-Marc Vacheron,,1731,male,Switzerland,1,Q62341,28,1,24,,False,False,False,False,watchmaker
+Q6261339,John Tu,,1940,male,United States,1,Q683771,28,1,47,Technical University of Darmstadt,False,True,False,False,engineer
+Q4764118,Angus G. Wynne,,1914,male,United States,1,Q824278,28,1,47,University of Texas at Austin,False,False,False,False,businessperson
+Q5387740,Eric Wickman,エリック・カール・ウィックマン,1887,male,Sweden,2,Q755309,28,1,27,,False,False,False,False,businessperson
+Q11604162,Minoru Yoneyama,米山稔,1924,male,Japan,2,Q773924,28,1,22,,False,False,False,False,businessperson
+Q24229091,Victor Kislyi,,1976,male,Soviet Union,2,Q372471,28,1,22,Faculty of Physics of the Belarusian State University,False,False,False,False,entrepreneur
+Q364721,Adolf von Brüning,,1837,male,Germany,1,Q542511,28,1,26,,False,True,False,False,chemist; entrepreneur; industrialist; politician
+Q5301330,Douglas Clague,,1917,male,United Kingdom,2,Q1195543,28,1,50,,False,False,False,False,businessperson; justice of the peace
+Q10898314,Harold Lee,,1910,male,,0,Q1195543,28,1,57,,False,False,True,True,businessperson
+Q15021699,Jean-David Blanc,ジャン＝ダヴィッド・ブラン,1968,male,France,1,Q31165,28,2,25,,False,False,True,False,angel investor; businessperson; entrepreneur; film producer; jazz musician
